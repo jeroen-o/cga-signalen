@@ -20,6 +20,7 @@ Keuzes, teksten en foto's worden per ronde bewaard in de browser (IndexedDB) en 
 | Bestand | Functie |
 | --- | --- |
 | `index.html` | De tool: één standalone bestand, zonder build-stap of externe bibliotheken. De artikelen staan in het blok `<script id="cga-data">`. |
+| `bronnen.html` | Bronnenoverzicht: alle bronnen, hun koppeling, gewicht en het resultaat van de laatste ronde. Wordt bij elke ronde bijgewerkt. |
 | `bronnen.json` | Bronnen, trefwoorden met gewicht (afgeleid van de CGA-doelstellingen), uitsluitingen en de cyclus van vier weken. |
 | `scripts/verzamel.py` | Haalt feeds, nieuwspagina's en sitemaps op, scoort en kiest het aantal artikelen uit `bronnen.json` (nu 20). Alleen Python-standaardbibliotheek. |
 | `data/artikelen.json` | De huidige selectie. |

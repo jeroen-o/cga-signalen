@@ -278,7 +278,9 @@ def main():
 
     kandidaten, gezien, status = [], set(), []
     for bron, items in resultaten:
-        status.append({"naam": bron["naam"], "ok": items is not None, "aantal": len(items or [])})
+        status.append({"naam": bron["naam"], "ok": items is not None, "aantal": len(items or []), "site": bron["site"],
+                       "koppeling": bron["type"], "adres": bron["url"], "gewicht": bron.get("gewicht", 1),
+                       "max": bron.get("max", CONFIG["max_per_bron"]), "gekozen": 0})
         per_bron = []
         for it in items or []:
             k = sleutel(it["url"])
@@ -353,6 +355,8 @@ def main():
         "jaar": jaar, "week": week,
         "artikelen": artikelen, "cga": cga, "bronstatus": status,
     }
+    for st in status:
+        st["gekozen"] = sum(1 for a in keuze if a["bron"] == st["naam"])
     for a in artikelen:
         print(f"  {a['score']:>5}  {a['bron']:<26} {a['titel'][:70]}")
     if len(artikelen) < CONFIG["aantal_artikelen"]:
@@ -367,12 +371,17 @@ def main():
     for a in artikelen:
         historie[sleutel(a["url"])] = dt.date.today().isoformat()
     pad_hist.write_text(json.dumps(historie, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    zet_in_html(uit)
-    print("Klaar: data/artikelen.json, data/historie.json en index.html bijgewerkt.")
+    zet_in_html(ROOT / "index.html", uit)
+    zet_in_html(ROOT / "bronnen.html", {
+        "gegenereerd": uit["gegenereerd"], "volgende_ronde": uit["volgende_ronde"], "bronnen": status,
+        "trefwoorden": {k: v for k, v in CONFIG["trefwoorden"].items() if not k.startswith("_")},
+        "uitsluiten": CONFIG["uitsluiten"],
+        "instellingen": {k: CONFIG[k] for k in ("aantal_artikelen", "max_per_bron", "max_leeftijd_dagen", "voorkeur_leeftijd_dagen", "cyclus_weken")},
+    })
+    print("Klaar: data/artikelen.json, data/historie.json, index.html en bronnen.html bijgewerkt.")
 
 
-def zet_in_html(data):
-    pad = ROOT / "index.html"
+def zet_in_html(pad, data):
     if not pad.exists():
         return
     doc = pad.read_text(encoding="utf-8")
@@ -380,7 +389,7 @@ def zet_in_html(data):
     nieuw, n = re.subn(r'(<script id="cga-data" type="application/json">).*?(</script>)',
                        lambda m: m.group(1) + blok + m.group(2), doc, count=1, flags=re.S)
     if n != 1:
-        sys.exit("index.html: datablok <script id=\"cga-data\"> niet gevonden.")
+        sys.exit(pad.name + ": datablok <script id=\"cga-data\"> niet gevonden.")
     pad.write_text(nieuw, encoding="utf-8")
 
 

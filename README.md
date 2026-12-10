@@ -5,13 +5,15 @@ Live: https://jeroen-o.github.io/cga-signalen/
 
 ## Werkwijze
 
-1. Elke vier weken (maandagochtend) verzamelt GitHub Actions 15 nieuwe artikelen en zet ze in `index.html`.
+1. Elke vier weken (maandagochtend) verzamelt GitHub Actions 20 nieuwe artikelen en zet ze in `index.html`.
 2. Open de tool, vink de artikelen aan, pas titel en samenvatting aan en bepaal de volgorde.
 3. Download de nieuwsbrief als **PDF**, **Word (.docx)** of **Mailchimp-HTML** (in Mailchimp: nieuw e-mailontwerp → *Plak je code*).
 
 Per artikel zijn er deelknoppen voor LinkedIn, Facebook en WhatsApp. Onder *Van de CGA* staan VIP Congres, Pitchstraat en Serviceproviderscongres; met *+ Eigen artikel* voeg je zelf een bericht toe.
 
-De tool bewaart niets: keuzes en teksten staan alleen in het geheugen van de browser en zijn weg na verversen. Download dus voordat je de pagina sluit.
+Bij elk artikel kun je onder *Bewerken* een eigen foto toevoegen (komt in PDF en Word) of een afbeelding-URL invullen (komt ook in de Mailchimp-HTML).
+
+Keuzes, teksten en foto's worden per ronde bewaard in de browser (IndexedDB) en staan er na verversen nog. Ze blijven op dat ene apparaat en in die ene browser; collega's zien ze niet. *Opnieuw beginnen* wist alles.
 
 ## Bestanden
 
@@ -19,7 +21,7 @@ De tool bewaart niets: keuzes en teksten staan alleen in het geheugen van de bro
 | --- | --- |
 | `index.html` | De tool: één standalone bestand, zonder build-stap of externe bibliotheken. De artikelen staan in het blok `<script id="cga-data">`. |
 | `bronnen.json` | Bronnen, trefwoorden met gewicht (afgeleid van de CGA-doelstellingen), uitsluitingen en de cyclus van vier weken. |
-| `scripts/verzamel.py` | Haalt feeds, nieuwspagina's en sitemaps op, scoort en kiest 15 artikelen. Alleen Python-standaardbibliotheek. |
+| `scripts/verzamel.py` | Haalt feeds, nieuwspagina's en sitemaps op, scoort en kiest het aantal artikelen uit `bronnen.json` (nu 20). Alleen Python-standaardbibliotheek. |
 | `data/artikelen.json` | De huidige selectie. |
 | `data/historie.json` | Eerder aangeboden artikelen; die komen niet opnieuw voorbij. |
 | `.github/workflows/verzamel.yml` | Planning. *Actions → Verzamel artikelen → Run workflow* haalt direct een nieuwe ronde op. |

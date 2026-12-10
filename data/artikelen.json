@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-10T07:07:13+00:00",
+  "gegenereerd": "2026-12-10T07:28:09+00:00",
   "volgende_ronde": "2027-01-04",
   "jaar": 2026,
   "week": 50,
@@ -13,7 +13,7 @@
       "samenvatting": "AI-ontwikkelaars kunnen vanaf vandaag bij toezichthouders terecht voor deskundige begeleiding bij de ontwikkeling van innovatieve AI-systemen. Staatssecretaris Willemijn Aerdts van Digitale Economie en Soevereiniteit heeft vandaag de Dutch AI Regulatory Sandbox (DARS) geopend.",
       "datum": "2026-12-09",
       "beeld": "https://www.autoriteitpersoonsgegevens.nl/uploads/styles/auto_1600/public/2026-12/Dutch%20AI%20Regulatory%20Sandbox_%28DARS%29.png.webp",
-      "score": 40.0,
+      "score": 39.8,
       "labels": [
         "ai-verordening",
         "soevereiniteit",
@@ -248,6 +248,84 @@
       "score": 24.5,
       "labels": [
         "cyberbeveiligingswet"
+      ]
+    },
+    {
+      "id": 16,
+      "bron": "Computable",
+      "site": "https://www.computable.nl",
+      "titel": "Alarmmelding Microsoft Exchange Server en meerdere SAP-producten",
+      "url": "https://www.computable.nl/2026/12/09/alarmmelding-microsoft-exchange-server-en-meerdere-sap-producten/",
+      "samenvatting": "Het Nationaal Cyber Security Centrum waarschuwt voor een kwetsbaarheid (CVE-2026-145693) in Microsoft Exchange Server, specifiek in Outlook on the web. De schade kan mogelijk hoog uitvallen, terwijl de kans op misbruik als middelmatig wordt gekwalificeerd. Ook SAP-software kent kwetsbaarheden.",
+      "datum": "2026-12-09",
+      "beeld": "https://www.computable.nl/wp-content/uploads/2025/10/shutterstock_2619831637.jpg",
+      "score": 23.8,
+      "labels": [
+        "software",
+        "kwetsbaarheid",
+        "kwetsbaarheden",
+        "microsoft"
+      ]
+    },
+    {
+      "id": 17,
+      "bron": "Verbond van Verzekeraars",
+      "site": "https://www.verzekeraars.nl",
+      "titel": "Zoekservice Levensverzekeringen wordt vernieuwd",
+      "url": "https://www.verzekeraars.nl/publicaties/actueel/zoekservice-levensverzekeringen-wordt-vernieuwd",
+      "samenvatting": "De Zoekservice Levensverzekeringen wordt technisch vernieuwd. Vanaf 4 januari 2027 draait de zoekservice op een vernieuwd platform. De service blijft op hetzelfde adres bereikbaar ( https://zoekservice.vanatotzekerheid.nl ), maar achter de schermen is het systeem volledig vernieuwd.",
+      "datum": "2027-01-04",
+      "beeld": "https://www.verzekeraars.nl/publicaties/actueel/zoekservice-levensverzekeringen-wordt-vernieuwdmedia/xjqnehab/zoekservice-shutterstock_1896349939.jpg?rxy=0.49756840142803177,0.46754881511430763&width=1024&height=512&v=1daa5e1992f00b0",
+      "score": 23.6,
+      "labels": [
+        "verzekeraars"
+      ]
+    },
+    {
+      "id": 18,
+      "bron": "AFM",
+      "site": "https://www.afm.nl",
+      "titel": "Opvragen informatieregisters over ICT-aanbieders in januari",
+      "url": "https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-uitvraag-dora-informatieregister",
+      "samenvatting": "De Autoriteit Financiële Markten (AFM) vraagt in januari opnieuw de DORA-informatieregisters op bij een deel van de financiële ondernemingen. De informatieregisters bevatten alle contractuele overeenkomsten met ICT-dienstverleners. Alleen ondernemingen die onder DORA vallen hoeven het informatieregister aan te leveren.",
+      "datum": "2026-11-30",
+      "beeld": "https://www.afm.nl/~/profmedia/images/nieuwsfoto/vragenlijst-invullen-vrouwen.jpg",
+      "score": 23.1,
+      "labels": [
+        "dora",
+        "toezicht"
+      ]
+    },
+    {
+      "id": 19,
+      "bron": "NCSC",
+      "site": "https://www.ncsc.nl",
+      "titel": "Kwetsbaarheden verholpen in Mitel MiCollab",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0514",
+      "samenvatting": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de Audio, Web en Video Conferencing component, voor versies tot en met 10.3.0.18. De kwetsbaarheden bevinden zich in de Audio, Web en Video Conferencing component van Mitel MiCollab.",
+      "datum": "2026-12-01",
+      "beeld": "",
+      "score": 22.8,
+      "labels": [
+        "kwetsbaarheid",
+        "kwetsbaarheden",
+        "actief misbruik"
+      ]
+    },
+    {
+      "id": 20,
+      "bron": "AFM",
+      "site": "https://www.afm.nl",
+      "titel": "Consultatie nieuwe leidraad voor niet-centrale clearingactiviteiten geopend",
+      "url": "https://www.afm.nl/nl-nl/sector/actueel/2026/nov/sb-consultatie-leidraad",
+      "samenvatting": "De AFM consulteert de markt over een nieuwe leidraad voor niet-centrale clearingactiviteiten (NCC). Met deze leidraad wil de AFM meer duidelijkheid bieden over haar toezicht op deze activiteiten. Daarbij staat centraal dat vergelijkbare risico’s ook op een vergelijkbare manier worden beoordeeld, ongeacht de vorm van clearing.",
+      "datum": "2026-11-19",
+      "beeld": "https://www.afm.nl/~/profmedia/images/nieuwsfoto/koersen-cijfers.jpg",
+      "score": 22.2,
+      "labels": [
+        "toezicht",
+        "leidraad",
+        "consultatie"
       ]
     }
   ],

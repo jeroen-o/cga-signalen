@@ -22,7 +22,16 @@
     {"naam": "Legalz", "type": "rss", "url": "https://www.legalz.nl/blog/rss.xml", "site": "https://www.legalz.nl", "gewicht": 3},
     {"naam": "Computable", "type": "rss", "url": "https://www.computable.nl/feed/", "site": "https://www.computable.nl", "gewicht": 1},
     {"naam": "Security.NL", "type": "rss", "url": "https://www.security.nl/rss/headlines.xml", "site": "https://www.security.nl", "gewicht": 1},
-    {"naam": "InFinance", "type": "rss", "url": "https://www.infinance.nl/rss", "site": "https://www.infinance.nl", "gewicht": 2}
+    {"naam": "InFinance", "type": "rss", "url": "https://www.infinance.nl/rss", "site": "https://www.infinance.nl", "gewicht": 2},
+    {"naam": "AMweb", "type": "rss", "url": "https://www.amweb.nl/rss.xml", "site": "https://www.amweb.nl", "gewicht": 2},
+    {"naam": "Findinet", "type": "rss", "url": "https://www.findinet.nl/feed/", "site": "https://www.findinet.nl", "gewicht": 2},
+    {"naam": "NVHP", "type": "rss", "url": "https://www.nvhp.nl/feed/", "site": "https://www.nvhp.nl", "gewicht": 2},
+    {"naam": "Banken.nl", "type": "html", "url": "https://www.banken.nl/nieuws", "patroon": "/nieuws/\\d+/[a-z0-9-]+", "site": "https://www.banken.nl", "gewicht": 2},
+    {"naam": "Fox-IT", "type": "html", "url": "https://www.fox-it.com/nl/", "patroon": "/nl/newsroom/[a-z0-9-]{12,}/?", "site": "https://www.fox-it.com", "gewicht": 2},
+    {"naam": "AIVD", "type": "sitemap", "url": "https://www.aivd.nl/news/sitemap.xml", "patroon": "/actueel/nieuws/20\\d\\d/", "site": "https://www.aivd.nl", "gewicht": 2},
+    {"naam": "Digitale Overheid", "type": "rss", "url": "https://www.digitaleoverheid.nl/feed/", "site": "https://www.digitaleoverheid.nl", "gewicht": 2},
+    {"naam": "Emerce", "type": "rss", "url": "https://www.emerce.nl/nieuws/feed", "site": "https://www.emerce.nl", "gewicht": 1},
+    {"naam": "NU.nl Tech", "type": "rss", "url": "https://www.nu.nl/rss/tech", "site": "https://www.nu.nl", "gewicht": 1}
   ],
   "cga_sites": [
     {"naam": "VIP Congres", "url": "https://www.vipcongres.nl"},

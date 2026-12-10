@@ -1,0 +1,364 @@
+{
+  "gegenereerd": "2026-12-10T07:07:13+00:00",
+  "volgende_ronde": "2027-01-04",
+  "jaar": 2026,
+  "week": 50,
+  "artikelen": [
+    {
+      "id": 1,
+      "bron": "Autoriteit Persoonsgegevens",
+      "site": "https://www.autoriteitpersoonsgegevens.nl",
+      "titel": "Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling",
+      "samenvatting": "AI-ontwikkelaars kunnen vanaf vandaag bij toezichthouders terecht voor deskundige begeleiding bij de ontwikkeling van innovatieve AI-systemen. Staatssecretaris Willemijn Aerdts van Digitale Economie en Soevereiniteit heeft vandaag de Dutch AI Regulatory Sandbox (DARS) geopend.",
+      "datum": "2026-12-09",
+      "beeld": "https://www.autoriteitpersoonsgegevens.nl/uploads/styles/auto_1600/public/2026-12/Dutch%20AI%20Regulatory%20Sandbox_%28DARS%29.png.webp",
+      "score": 40.0,
+      "labels": [
+        "ai-verordening",
+        "soevereiniteit",
+        "toezichthouders",
+        "persoonsgegevens"
+      ]
+    },
+    {
+      "id": 2,
+      "bron": "AFM",
+      "site": "https://www.afm.nl",
+      "titel": "FSC: 'Financiële én operationele weerbaarheid nodig bij oplopende kwetsbaarheden'",
+      "url": "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/pb-fsc-verslag-november",
+      "samenvatting": "Financiële instellingen moeten financiële schokken kunnen opvangen én hun kritieke dienstverlening kunnen voortzetten bij digitale verstoringen. Gemeenschappelijke digitale afhankelijkheden kunnen meerdere instellingen tegelijk raken.",
+      "datum": "2026-12-02",
+      "beeld": "https://www.afm.nl/~/profmedia/images/nieuwsfoto/bankbiljetten.jpg",
+      "score": 33.5,
+      "labels": [
+        "kunstmatige intelligentie",
+        "weerbaarheid",
+        "kwetsbaarheden",
+        "ai"
+      ]
+    },
+    {
+      "id": 3,
+      "bron": "Autoriteit Persoonsgegevens",
+      "site": "https://www.autoriteitpersoonsgegevens.nl",
+      "titel": "Blog: ‘Van gluurbril naar hulpbril’",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril",
+      "samenvatting": "Artificiële intelligentie (AI) biedt geweldige kansen. Maar op dit moment valt vooral op dat AI massasurveillance enorm versnelt, met de AI-camerabril als prangend voorbeeld. Onveilige producten zouden niet op de markt moeten zijn. Dat schrijft Sven Stevenson, AI-directeur bij de Autoriteit Persoonsgegevens (AP), in zijn eerste blog.",
+      "datum": "2026-12-03",
+      "beeld": "https://www.autoriteitpersoonsgegevens.nl/uploads/styles/auto_1600/public/2026-12/vrouw%20camerabril%20kantoor.jpg.webp",
+      "score": 29.7,
+      "labels": [
+        "ai-verordening",
+        "toezichthouders",
+        "persoonsgegevens",
+        "ai"
+      ]
+    },
+    {
+      "id": 4,
+      "bron": "Legalz",
+      "site": "https://www.legalz.nl",
+      "titel": "Nieuw handhavingsbeleid AP: wat doet u bij een AVG-overtreding?",
+      "url": "https://www.legalz.nl/blog/nieuw-handhavingsbeleid-ap-wat-doet-u-bij-een-avg-overtreding",
+      "samenvatting": "Op 30 oktober 2026 publiceerde de Autoriteit Persoonsgegevens (AP) haar nieuwe handhavingsbeleid. Daarin staat wat er gebeurt nadat de AP een overtreding heeft vastgesteld: welke instrumenten zij inzet, hoe de procedure verloopt en wat u als organisatie zelf kunt doen.",
+      "datum": "2026-11-26",
+      "beeld": "https://images.squarespace-cdn.com/content/v1/57718ce22e69cfd869e2f4b4/1759237918069-LWKNVFLLV07UK2GZSQPX/lock-as-symbol-for-privacy.jpg?format=1500w",
+      "score": 29.2,
+      "labels": [
+        "data act",
+        "avg",
+        "toezicht",
+        "persoonsgegevens"
+      ]
+    },
+    {
+      "id": 5,
+      "bron": "InFinance",
+      "site": "https://www.infinance.nl",
+      "titel": "Blinqx en Impact verlengen samenwerking",
+      "url": "https://infinance.nl/opleidingen/blinqx-en-impact-verlengen-samenwerking/",
+      "samenvatting": "Blinqx Verzekering & Hypotheek en Impact Financiële Opleidingen verlengen hun samenwerking voor de komende jaren. De voortzetting sluit aan op de invoering van Blinqx Hypotheekadvies bij advieskantoren. Impact begeleidt al langer kantoren die overstappen op de adviessoftware van Blinqx.",
+      "datum": "2026-12-07",
+      "beeld": "https://infinance.nl/wp-content/uploads/2026/12/Rob-Timmermans-en-Jeroen-Oversteegen.jpg",
+      "score": 28.6,
+      "labels": [
+        "adviessoftware",
+        "financieel adviseurs",
+        "hypotheek"
+      ]
+    },
+    {
+      "id": 6,
+      "bron": "Autoriteit Persoonsgegevens",
+      "site": "https://www.autoriteitpersoonsgegevens.nl",
+      "titel": "Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen",
+      "samenvatting": "Chatbots worden steeds vaker ingezet om klanten en burgers te helpen, maar de kwaliteit schiet vaak tekort. De Autoriteit Consument & Markt (ACM) en de Autoriteit Persoonsgegevens (AP) publiceren daarom een eerste versie van een leidraad voor verantwoorde en effectieve inzet van chatbots voor klantcontact .",
+      "datum": "2026-11-30",
+      "beeld": "https://www.autoriteitpersoonsgegevens.nl/uploads/styles/auto_1600/public/2023-12/Chatbot%20kunstmatige%20intelligentie%20AI.jpg.webp",
+      "score": 27.6,
+      "labels": [
+        "persoonsgegevens",
+        "leidraad",
+        "chatbots",
+        "chatbot"
+      ]
+    },
+    {
+      "id": 7,
+      "bron": "InFinance",
+      "site": "https://www.infinance.nl",
+      "titel": "SEH-deelnemers krijgen toegang tot adviessoftware Vitec Figlo",
+      "url": "https://infinance.nl/artikel/seh-deelnemers-krijgen-toegang-tot-adviessoftware-vitec-figlo/",
+      "samenvatting": "Deelnemers aan de SEH-opleiding Integraal Adviseren kunnen tijdens hun opleiding kosteloos de adviessoftware van Vitec Figlo gebruiken. De samenwerking ondersteunt het oefenen met berekeningen op basis van netto besteedbaar inkomen (NBI). Rekenen met NBI maakt al deel uit van de opleiding en het SEH-assessment.",
+      "datum": "2026-12-09",
+      "beeld": "https://infinance.nl/wp-content/uploads/2026/12/Maria-Silveira-Nathan-Brouwer.jpg",
+      "score": 27.5,
+      "labels": [
+        "adviessoftware",
+        "software"
+      ]
+    },
+    {
+      "id": 8,
+      "bron": "Legalz",
+      "site": "https://www.legalz.nl",
+      "titel": "Recruitmentsoftware en AI: wat moeten IT-leveranciers en gebruikers regelen?",
+      "url": "https://www.legalz.nl/blog/recruitmentsoftware-en-ai-wat-moeten-it-leveranciers-en-gebruikers-regelen",
+      "samenvatting": "AI is steeds vaker onderdeel van recruitmentsoftware. Applicaties kunnen cv's analyseren, kandidaten rangschikken en voorstellen doen voor de selectie. Het is van belang om aandacht te besteden aan de inrichting van dit soort software, zoals de verwerking van persoonsgegevens en de contractuele verantwoordelijkheden.",
+      "datum": "2026-11-17",
+      "beeld": "https://images.squarespace-cdn.com/content/v1/57718ce22e69cfd869e2f4b4/1717509860342-SCGVZL0TYPSPJ5YJWECI/businesspeople-in-formal-wear-sitting-on-chairs-an-2023sm.jpg?format=1500w",
+      "score": 26.3,
+      "labels": [
+        "software",
+        "persoonsgegevens",
+        "leveranciers",
+        "ai"
+      ]
+    },
+    {
+      "id": 9,
+      "bron": "NCSC",
+      "site": "https://www.ncsc.nl",
+      "titel": "NCSC en toezichthouders maken afspraken over samenwerking bij Cyberbeveiligingswet",
+      "url": "https://www.ncsc.nl/nieuws/ncsc-en-toezichthouders-maken-afspraken-over-samenwerking-bij-cyberbeveiligingswet",
+      "samenvatting": "Het Nationaal Cyber Security Centrum (NCSC) en de toezichthouders Rijksinspectie Digitale Infrastructuur (RDI), Inspectie Leefomgeving en Transport (ILT), Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS) en Nederlandse Voedsel- en Warenautoriteit (NVWA) hebben op woensdag 7 oktober tijdens de ONE Conference, officieel hun…",
+      "datum": "2026-10-07",
+      "beeld": "https://www.ncsc.nl/images/NCSC-logo.png",
+      "score": 26.0,
+      "labels": [
+        "cyberbeveiligingswet",
+        "weerbaarheid",
+        "toezichthouders",
+        "digitale"
+      ]
+    },
+    {
+      "id": 10,
+      "bron": "NVGA",
+      "site": "https://nvga.org",
+      "titel": "Verbond en NVGA updaten VSV en VPV",
+      "url": "https://nvga.org/nieuws/verbond-en-nvga-updaten-vsv-en-vpv",
+      "samenvatting": "De NVGA en het Verbond van verzekeraars hebben de huidige Voorbeeld Samenwerkingsovereenkomst Volmacht (VSV) en de Voorbeeld Poolovereenkomst Volmacht (VPV) uit 2023 vernieuwd en geactualiseerd.",
+      "datum": "",
+      "beeld": "https://backend.nvga.org/app/uploads/2026/04/image3-1.png",
+      "score": 26.0,
+      "labels": [
+        "dora",
+        "volmacht",
+        "informatiebeveiliging",
+        "verzekeraars"
+      ]
+    },
+    {
+      "id": 11,
+      "bron": "RDI",
+      "site": "https://www.rdi.nl",
+      "titel": "De speerpunten van het RDI-toezicht op digitale weerbaarheid in de energiesector in 2027",
+      "url": "https://www.rdi.nl/actueel/nieuws/2026/12/08/speerpunten-toezicht-digitale-weerbaarheid-energiesector-2027",
+      "samenvatting": "De RDI houdt risicogericht toezicht op de digitale weerbaarheid van organisaties in de energiesector. Lees onze speerpunten.",
+      "datum": "2026-12-08",
+      "beeld": "https://www.rdi.nl/openGraphImage/%2Factueel%2Fnieuws%2F2026%2F12%2F08%2Fspeerpunten-toezicht-digitale-weerbaarheid-energiesector-2027.png",
+      "score": 25.8,
+      "labels": [
+        "weerbaarheid",
+        "toezicht",
+        "digitale"
+      ]
+    },
+    {
+      "id": 12,
+      "bron": "Legalz",
+      "site": "https://www.legalz.nl",
+      "titel": "Uw klant valt onder de Cyberbeveiligingswet. Wat betekent dat voor uw ICT-contract?",
+      "url": "https://www.legalz.nl/blog/uw-klant-valt-onder-de-cyberbeveiligingswet-wat-betekent-dat-voor-uw-ict-contract",
+      "samenvatting": "Sinds 15 augustus 2026 is de Cyberbeveiligingswet (Cbw) van kracht. Daarmee is de Europese NIS2-richtlijn in Nederland geïmplementeerd. Organisaties die als essentiële of belangrijke entiteit onder de wet vallen, moeten onder meer voldoen aan een zorgplicht voor hun cyberbeveiliging.",
+      "datum": "2026-09-17",
+      "beeld": "https://images.squarespace-cdn.com/content/v1/57718ce22e69cfd869e2f4b4/1789633706477-IO26OODVY6H8U083Y8Z6/cyber+matrix.jpg?format=1500w",
+      "score": 25.5,
+      "labels": [
+        "cyberbeveiligingswet",
+        "nis2",
+        "zorgplicht"
+      ]
+    },
+    {
+      "id": 13,
+      "bron": "NCSC",
+      "site": "https://www.ncsc.nl",
+      "titel": "Cybersecuritybeeld 2026: AI versnelt en vergroot de dreiging",
+      "url": "https://www.ncsc.nl/nieuws/cybersecuritybeeld-2026-ai-versnelt-en-vergroot-de-dreiging",
+      "samenvatting": "De capaciteiten en activiteiten van statelijke actoren en cybercriminelen nemen verder toe, terwijl de digitale weerbaarheid van Nederlandse organisaties hierbij achterblijft. Dat concludeert de Nationaal Coördinator Terrorismebestrijding en Veiligheid (NCTV) in het vandaag verschenen Cybersecuritybeeld Nederland (CSBN) 2026.",
+      "datum": "2026-11-06",
+      "beeld": "https://www.ncsc.nl/images/NCSC-logo.png",
+      "score": 24.5,
+      "labels": [
+        "kunstmatige intelligentie",
+        "cyberaanvallen",
+        "weerbaarheid",
+        "ai"
+      ]
+    },
+    {
+      "id": 14,
+      "bron": "NCSC",
+      "site": "https://www.ncsc.nl",
+      "titel": "Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+      "samenvatting": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET.",
+      "datum": "2026-12-09",
+      "beeld": "",
+      "score": 24.5,
+      "labels": [
+        "kwetsbaarheid",
+        "kwetsbaarheden",
+        "microsoft"
+      ]
+    },
+    {
+      "id": 15,
+      "bron": "NCTV",
+      "site": "https://www.nctv.nl",
+      "titel": "Terugkijken: Webinar 9 de Cyberbeveiligingswet en complexe bedrijfsmodellen",
+      "url": "https://www.nctv.nl/actueel/nieuws/2026/12/09/terugkijken-webinar-9-de-cyberbeveiligingswet-en-complexe-bedrijfsmodellen",
+      "samenvatting": "Op dinsdag 1 december 2026 organiseerden het NCSC en de NCTV een negende webinar over de Cyberbeveiligingswet én complexe bedrijfsmodellen. Heeft je organisatie meerdere bedrijfsonderdelen of vestigingen in verschillende landen? Dan kan het lastig",
+      "datum": "2026-12-09",
+      "beeld": "https://www.nctv.nl/openGraphImage/%2Factueel%2Fnieuws%2F2026%2F12%2F09%2Fterugkijken-webinar-9-de-cyberbeveiligingswet-en-complexe-bedrijfsmodellen.png",
+      "score": 24.5,
+      "labels": [
+        "cyberbeveiligingswet"
+      ]
+    }
+  ],
+  "cga": [
+    {
+      "naam": "VIP Congres",
+      "url": "https://www.vipcongres.nl",
+      "titel": "Ben jij ook van de partij op het VIP Congres re:Invent op 7 september 2027?",
+      "samenvatting": "Meld je aan - Het AFAS Theater in Leusden opent opnieuw haar deuren voor dé ontmoetingsplek van het jaar: het VIP Congres - lees meer",
+      "beeld": "https://www.vipcongres.nl/images/layout/vipcongres-open_graph.png"
+    },
+    {
+      "naam": "Pitchstraat",
+      "url": "https://www.pitchstraat.nl",
+      "titel": "Home",
+      "samenvatting": "Pitch jouw innovatie en win € 5.000,- en maak een onvergetelijke entree op het VIP Congres",
+      "beeld": "https://www.pitchstraat.nl/assets/files/websites-dutch-media-lab-03-02-2026-08-48.jpg"
+    },
+    {
+      "naam": "Serviceproviderscongres",
+      "url": "https://www.serviceproviderscongres.nl",
+      "titel": "Serviceproviders Congres 2027 - Onderhoud & Nazorg",
+      "samenvatting": "Bezoek het Serviceproviders Congres 2027 - Onderhoud & Nazorg, op 18 maart 2027 in Zwolle. Ontdek hoe je slimmer werkt, je marge gezond houdt en direct groeit. Meld je nu kosteloos aan!",
+      "beeld": "https://www.serviceproviderscongres.nl/assets/files/serviceproviders-congres-18-maart-2027.webp"
+    }
+  ],
+  "bronstatus": [
+    {
+      "naam": "AFM",
+      "ok": true,
+      "aantal": 50
+    },
+    {
+      "naam": "DNB",
+      "ok": true,
+      "aantal": 0
+    },
+    {
+      "naam": "Autoriteit Persoonsgegevens",
+      "ok": true,
+      "aantal": 10
+    },
+    {
+      "naam": "NCSC",
+      "ok": true,
+      "aantal": 422
+    },
+    {
+      "naam": "NCSC Beveiligingsadvies",
+      "ok": true,
+      "aantal": 25
+    },
+    {
+      "naam": "Digital Trust Center",
+      "ok": true,
+      "aantal": 310
+    },
+    {
+      "naam": "SIVI",
+      "ok": true,
+      "aantal": 1
+    },
+    {
+      "naam": "HDN",
+      "ok": true,
+      "aantal": 10
+    },
+    {
+      "naam": "Verbond van Verzekeraars",
+      "ok": true,
+      "aantal": 8
+    },
+    {
+      "naam": "Adfiz",
+      "ok": true,
+      "aantal": 5
+    },
+    {
+      "naam": "NVGA",
+      "ok": true,
+      "aantal": 8
+    },
+    {
+      "naam": "RDI",
+      "ok": true,
+      "aantal": 2
+    },
+    {
+      "naam": "NCTV",
+      "ok": true,
+      "aantal": 1
+    },
+    {
+      "naam": "Legalz",
+      "ok": true,
+      "aantal": 20
+    },
+    {
+      "naam": "Computable",
+      "ok": true,
+      "aantal": 10
+    },
+    {
+      "naam": "Security.NL",
+      "ok": true,
+      "aantal": 50
+    },
+    {
+      "naam": "InFinance",
+      "ok": true,
+      "aantal": 20
+    }
+  ]
+}

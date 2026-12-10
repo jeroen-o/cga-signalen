@@ -1,0 +1,46 @@
+{
+  "aantal_artikelen": 15,
+  "max_per_bron": 3,
+  "max_leeftijd_dagen": 90,
+  "voorkeur_leeftijd_dagen": 28,
+  "cyclus_weken": 4,
+  "cyclus_startdatum": "2026-12-07",
+  "bronnen": [
+    {"naam": "AFM", "type": "rss", "url": "https://www.afm.nl/nl-nl/rss-feed/nieuws-professionals", "site": "https://www.afm.nl", "gewicht": 3},
+    {"naam": "DNB", "type": "html", "url": "https://www.dnb.nl/algemeen-nieuws/", "patroon": "/algemeen-nieuws/[a-z0-9-]+-20\\d\\d/[a-z0-9-]+/?", "site": "https://www.dnb.nl", "gewicht": 3},
+    {"naam": "Autoriteit Persoonsgegevens", "type": "rss", "url": "https://www.autoriteitpersoonsgegevens.nl/rss", "site": "https://www.autoriteitpersoonsgegevens.nl", "gewicht": 3},
+    {"naam": "NCSC", "type": "rss", "url": "https://feeds.ncsc.nl/nieuws.rss", "site": "https://www.ncsc.nl", "gewicht": 3},
+    {"naam": "NCSC Beveiligingsadvies", "type": "rss", "url": "https://advisories.ncsc.nl/rss/advisories", "site": "https://www.ncsc.nl", "gewicht": 2, "alleen_titel_met": "[H/H]", "max": 2},
+    {"naam": "Digital Trust Center", "type": "rss", "url": "https://www.digitaltrustcenter.nl/rss.xml", "site": "https://www.digitaltrustcenter.nl", "gewicht": 2},
+    {"naam": "SIVI", "type": "rss", "url": "https://www.sivi.org/feed/", "site": "https://www.sivi.org", "gewicht": 4},
+    {"naam": "HDN", "type": "rss", "url": "https://www.hdn.nl/feed/", "site": "https://www.hdn.nl", "gewicht": 3},
+    {"naam": "Verbond van Verzekeraars", "type": "sitemap", "url": "https://www.verzekeraars.nl/sitemap.xml", "patroon": "/publicaties/actueel/[a-z0-9-]{12,}", "site": "https://www.verzekeraars.nl", "gewicht": 3},
+    {"naam": "Adfiz", "type": "html", "url": "https://www.adfiz.nl/nieuws/", "patroon": "/nieuws/[a-z0-9-]{12,}/", "site": "https://www.adfiz.nl", "gewicht": 3},
+    {"naam": "NVGA", "type": "html", "url": "https://nvga.org/nieuws", "patroon": "/nieuws/[a-z0-9-]{12,}", "site": "https://nvga.org", "gewicht": 3},
+    {"naam": "RDI", "type": "sitemap", "url": "https://www.rdi.nl/news/sitemap.xml", "patroon": "/actueel/nieuws/20\\d\\d/\\d\\d/\\d\\d/[a-z0-9-]+", "site": "https://www.rdi.nl", "gewicht": 2},
+    {"naam": "NCTV", "type": "sitemap", "url": "https://www.nctv.nl/news/sitemap.xml", "patroon": "/actueel/nieuws/20\\d\\d/\\d\\d/\\d\\d/[a-z0-9-]+", "site": "https://www.nctv.nl", "gewicht": 2},
+    {"naam": "Legalz", "type": "rss", "url": "https://www.legalz.nl/blog/rss.xml", "site": "https://www.legalz.nl", "gewicht": 3},
+    {"naam": "Computable", "type": "rss", "url": "https://www.computable.nl/feed/", "site": "https://www.computable.nl", "gewicht": 1},
+    {"naam": "Security.NL", "type": "rss", "url": "https://www.security.nl/rss/headlines.xml", "site": "https://www.security.nl", "gewicht": 1},
+    {"naam": "InFinance", "type": "rss", "url": "https://www.infinance.nl/rss", "site": "https://www.infinance.nl", "gewicht": 2}
+  ],
+  "cga_sites": [
+    {"naam": "VIP Congres", "url": "https://www.vipcongres.nl"},
+    {"naam": "Pitchstraat", "url": "https://www.pitchstraat.nl"},
+    {"naam": "Serviceproviderscongres", "url": "https://www.serviceproviderscongres.nl"}
+  ],
+  "trefwoorden": {
+    "_toelichting": "Punten per trefwoord, afgeleid van de CGA-doelstellingen: platform voor softwareleveranciers van financieel dienstverleners, digitalisering van advies- en bedrijfsprocessen, digitale bewustwording en cybersecurity.",
+    "softwareleverancier": 6, "softwareleveranciers": 6, "advies- en bemiddelingssoftware": 8, "adviessoftware": 7,
+    "financieel adviseur": 5, "financieel adviseurs": 5, "financieel dienstverlener": 5, "financiële dienstverlening": 5, "intermediair": 4, "volmacht": 4,
+    "hypotheek": 3, "hypotheken": 3, "verzekeraar": 2, "verzekeraars": 2, "verzekeringssector": 3, "financiële sector": 4, "pensioen": 1,
+    "digitalisering": 5, "digitale": 2, "automatisering": 5, "software": 3, "ketenintegratie": 5, "standaard": 2, "standaarden": 3, "api": 3, "brondata": 6, "ockto": 4, "ivido": 4, "eherkenning": 5, "eidas": 4, "digitale identiteit": 4, "eudi": 4, "wallet": 3, "digitaal ondertekenen": 4, "gegevensuitwisseling": 4, "datadeling": 4, "open finance": 5, "fida": 5, "psd2": 3, "psd3": 3,
+    "ai": 3, "ai-verordening": 6, "ai act": 6, "kunstmatige intelligentie": 5, "algoritme": 3, "algoritmes": 3, "chatbot": 3, "chatbots": 3, "generatieve ai": 4, "robo-advies": 5,
+    "dora": 6, "nis2": 6, "cyberbeveiligingswet": 7, "cyberbeveiligingsbesluit": 7, "cyber resilience act": 5, "cra": 2, "data act": 4, "dataverordening": 4,
+    "avg": 4, "privacy": 3, "datalek": 5, "datalekken": 5, "persoonsgegevens": 3, "dpia": 4, "boete": 3, "verwerkersovereenkomst": 4,
+    "toezicht": 3, "toezichthouder": 3, "toezichthouders": 3, "wft": 4, "wwft": 3, "zorgplicht": 3, "uitbesteding": 5, "leidraad": 3, "consultatie": 2, "wetsvoorstel": 2,
+    "cybersecurity": 4, "cyberaanval": 4, "cyberaanvallen": 4, "ransomware": 4, "phishing": 3, "kwetsbaarheid": 3, "kwetsbaarheden": 3, "actief misbruik": 3, "patch": 2, "hack": 2, "gehackt": 2, "ddos": 2, "supply chain": 4, "ketenrisico": 4, "leveranciers": 3, "weerbaarheid": 3, "informatiebeveiliging": 4, "iso 27001": 4, "pentest": 3, "mfa": 2, "tweefactorauthenticatie": 2,
+    "cloud": 3, "digitale autonomie": 5, "soevereiniteit": 4, "microsoft": 2, "saas": 3, "storing": 2, "continuïteit": 3
+  },
+  "uitsluiten": ["vacature", "podcast", "market watch", "kwartaalcijfers", "jaarverslag", "benoemd tot", "woningmarkt", "koopwoningmarkt"]
+}

@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGA Signalen – redactietool</title>
+<meta name="description" content="Kies uit 15 nieuwe artikelen over digitalisering, toezicht en cybersecurity en maak de nieuwsbrief CGA Signalen van de Contactgroep Automatisering.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="Contactgroep Automatisering">
+<meta property="og:title" content="CGA Signalen – ontwikkelingen in digitalisering, toezicht en cybersecurity">
+<meta property="og:description" content="Elke vier weken 15 nieuwe artikelen voor aanbieders van advies- en bemiddelingssoftware. Een initiatief van de Stichting Contactgroep Automatisering.">
+<meta property="og:url" content="https://jeroen-o.github.io/cga-signalen/">
+<meta property="og:image" content="https://jeroen-o.github.io/cga-signalen/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Crect x='2' y='2' width='8' height='8' fill='%2386CBE9'/%3E%3Crect x='12' y='2' width='8' height='8' fill='%230086C1'/%3E%3Crect x='22' y='2' width='8' height='8' fill='%2339437B'/%3E%3Crect x='2' y='12' width='8' height='8' fill='%230086C1'/%3E%3Crect x='12' y='12' width='8' height='8' fill='%2339437B'/%3E%3Crect x='22' y='12' width='8' height='8' fill='%2386CBE9'/%3E%3Crect x='2' y='22' width='8' height='8' fill='%2339437B'/%3E%3Crect x='12' y='22' width='8' height='8' fill='%2386CBE9'/%3E%3Crect x='22' y='22' width='8' height='8' fill='%230086C1'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/cga-logo.png">
+<style>
+:root{--navy:#16438b;--blauw:#005ea9;--mid:#0086c1;--licht:#86cbe9;--waas:#eef6fb;--tekst:#202020;--grijs:#5c6670;--lijn:#d6e2ec;--wit:#fff;--ok:#1d7a46;--radius:10px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--tekst);background:#f4f8fb;font-size:15px;line-height:1.5}
+a{color:var(--blauw)}
+header.top{background:var(--wit);border-bottom:4px solid var(--blauw)}
+.wrap{max-width:1380px;margin:0 auto;padding:0 20px}
+header.top .wrap{display:flex;align-items:center;gap:24px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+header.top img{height:56px;width:auto}
+header.top h1{font-size:22px;margin:0;color:var(--navy)}
+header.top p{margin:2px 0 0;color:var(--grijs);font-size:13.5px}
+.status{margin-left:auto;text-align:right;font-size:13px;color:var(--grijs)}
+.status strong{color:var(--navy)}
+main.wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;padding-top:22px;padding-bottom:60px;align-items:start}
+@media(max-width:1050px){main.wrap{grid-template-columns:1fr}.status{margin-left:0;text-align:left}}
+h2{font-size:17px;color:var(--navy);margin:0 0 4px}
+.sub{color:var(--grijs);font-size:13.5px;margin:0 0 12px}
+.balk{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.teller{font-weight:bold;color:var(--navy);margin-right:auto}
+button,.knop{font:inherit;font-size:13.5px;border:1px solid var(--blauw);background:var(--wit);color:var(--blauw);border-radius:7px;padding:7px 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;line-height:1.2}
+button:hover,.knop:hover{background:var(--waas)}
+button.vol{background:var(--blauw);color:#fff}
+button.vol:hover{background:var(--navy)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.klein,.knop.klein{padding:4px 8px;font-size:12.5px;border-color:var(--lijn);color:var(--grijs)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--licht);outline-offset:1px}
+.groep{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--grijs);margin:20px 0 8px;font-weight:bold}
+.kaart{background:var(--wit);border:1px solid var(--lijn);border-left:5px solid var(--lijn);border-radius:var(--radius);padding:12px 14px;margin-bottom:10px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px}
+.kaart.gekozen{border-left-color:var(--blauw);box-shadow:0 1px 6px rgba(0,94,169,.13)}
+.kaart input[type=checkbox]{width:20px;height:20px;margin-top:2px;accent-color:var(--blauw);cursor:pointer}
+.meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:12.5px;color:var(--grijs)}
+.meta .bron{font-weight:bold;color:var(--navy)}
+.fav{width:16px;height:16px;border-radius:3px;background:var(--licht);color:var(--navy);font-size:10px;font-weight:bold;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex:none}
+.fav img{width:16px;height:16px;display:block}
+.label{background:var(--waas);color:var(--blauw);border-radius:20px;padding:1px 8px;font-size:11.5px}
+.nr{background:var(--blauw);color:#fff;border-radius:20px;padding:0 7px;font-size:11.5px;font-weight:bold}
+.kaart h3{font-size:15.5px;margin:4px 0 4px;color:var(--tekst);line-height:1.35}
+.kaart p.sam{margin:0 0 8px;font-size:13.5px;color:#3a424a}
+.thumb{width:132px;height:88px;object-fit:cover;border-radius:7px;border:1px solid var(--lijn);background:var(--waas)}
+@media(max-width:620px){.kaart{grid-template-columns:auto minmax(0,1fr)}.thumb{display:none}}
+.acties{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.deel{display:inline-flex;gap:4px;margin-left:auto}
+.deel a{width:28px;height:28px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none}
+.deel a svg{width:15px;height:15px;fill:#fff}
+.li{background:#0a66c2}.fb{background:#1877f2}.wa{background:#128c4a}
+.bewerk{grid-column:1/-1;display:grid;gap:8px;border-top:1px dashed var(--lijn);padding-top:10px}
+label.veld{display:grid;gap:3px;font-size:12.5px;color:var(--grijs)}
+input[type=text],input[type=url],input[type=date],textarea{font:inherit;font-size:14px;padding:7px 9px;border:1px solid #b9c7d3;border-radius:6px;width:100%;color:var(--tekst);background:#fff}
+textarea{resize:vertical;min-height:84px}
+.paneel{background:var(--wit);border:1px solid var(--lijn);border-radius:var(--radius);padding:16px;margin-bottom:16px}
+.rij{display:grid;grid-template-columns:110px 110px 1fr;gap:10px}
+@media(max-width:520px){.rij{grid-template-columns:1fr 1fr}.rij label:last-child{grid-column:1/-1}}
+.vink{display:flex;gap:8px;align-items:center;font-size:13.5px;margin-top:8px}
+.vink input{width:17px;height:17px;accent-color:var(--blauw)}
+.downloads{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 8px}
+.downloads button{justify-content:center;padding:11px 8px;font-weight:bold}
+iframe#voorbeeld{width:100%;height:760px;border:1px solid var(--lijn);border-radius:8px;background:#f4f4f4}
+.rechts{position:sticky;top:12px}
+@media(max-width:1050px){.rechts{position:static}}
+.melding{font-size:13px;color:var(--ok);min-height:19px;margin:4px 0 0}
+.leeg{background:#fff8e6;border:1px solid #ecd9a0;border-radius:var(--radius);padding:14px;font-size:14px}
+details{font-size:13px;color:var(--grijs);margin-top:10px}
+details ul{margin:6px 0 0;padding-left:18px;columns:2}
+.fout{color:#b3261e}
+footer.voet{border-top:1px solid var(--lijn);background:#fff;font-size:13px;color:var(--grijs);padding:18px 0}
+footer.voet .wrap{display:flex;gap:28px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="https://www.contactgroepautomatisering.nl/" target="_blank" rel="noopener"><img src="data:image/png;base64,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" alt="Contactgroep Automatisering"></a>
+  <div><h1>CGA Signalen – redactietool</h1><p>Kies de artikelen, werk de teksten bij en download de nieuwsbrief als PDF, Word of Mailchimp-HTML.</p></div>
+  <div class="status" id="status"></div>
+</div></header>
+
+<main class="wrap">
+  <section aria-label="Artikelen">
+    <h2>1. Kies de artikelen</h2>
+    <p class="sub">Elke vier weken staan hier 15 nieuwe artikelen, gesorteerd op relevantie voor de CGA-doelstellingen. Eerder aangeboden artikelen komen niet terug.</p>
+    <div class="balk">
+      <span class="teller" id="teller"></span>
+      <button type="button" id="top10">Top 10 kiezen</button>
+      <button type="button" id="niets">Niets kiezen</button>
+      <button type="button" id="eigen">+ Eigen artikel</button>
+    </div>
+    <div id="lijst"></div>
+    <details id="bronnen"><summary>Bronnen van deze ronde</summary><ul id="bronlijst"></ul></details>
+  </section>
+
+  <aside class="rechts" aria-label="Nieuwsbrief">
+    <div class="paneel">
+      <h2>2. Gegevens van de editie</h2>
+      <div class="rij">
+        <label class="veld">Nummer<input type="text" id="f-nr" inputmode="numeric" placeholder="bijv. 19"></label>
+        <label class="veld">Jaar<input type="text" id="f-jaar" inputmode="numeric"></label>
+        <label class="veld">Ondertitel / onderwerp<input type="text" id="f-onderwerp"></label>
+      </div>
+      <label class="veld" style="margin-top:8px">Inleiding<textarea id="f-intro" rows="3"></textarea></label>
+      <label class="vink"><input type="checkbox" id="f-deel" checked> Deelknoppen (LinkedIn, Facebook, WhatsApp) per artikel</label>
+      <label class="vink"><input type="checkbox" id="f-beeld"> Afbeelding per artikel tonen (alleen Mailchimp)</label>
+    </div>
+    <div class="paneel">
+      <h2>3. Download de nieuwsbrief</h2>
+      <div class="downloads">
+        <button type="button" class="vol" id="d-pdf">PDF</button>
+        <button type="button" class="vol" id="d-word">Word</button>
+        <button type="button" class="vol" id="d-mc">Mailchimp</button>
+      </div>
+      <div class="balk" style="margin:0">
+        <button type="button" class="klein" id="d-kopie">Kopieer Mailchimp-HTML</button>
+        <button type="button" class="klein" id="d-print">Afdrukken</button>
+      </div>
+      <p class="melding" id="melding" role="status"></p>
+    </div>
+    <div class="paneel">
+      <h2>Voorbeeld</h2>
+      <iframe id="voorbeeld" title="Voorbeeld van de nieuwsbrief" sandbox="allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </div>
+  </aside>
+</main>
+
+<footer class="voet"><div class="wrap">
+  <div><strong>Stichting Contactgroep Automatisering</strong><br><a href="https://www.google.com/maps/place/Contactgroep+Automatisering/@52.1668573,5.4656206,15z" target="_blank" rel="noopener">De Wel 14-16, 3871 MV Hoevelaken</a><br>033 - 258 04 60 · <a href="mailto:secretariaat@contactgroepautomatisering.nl">secretariaat@contactgroepautomatisering.nl</a></div>
+  <div><a href="https://www.contactgroepautomatisering.nl/" target="_blank" rel="noopener">contactgroepautomatisering.nl</a> · <a href="https://www.vipcongres.nl" target="_blank" rel="noopener">vipcongres.nl</a> · <a href="https://www.pitchstraat.nl" target="_blank" rel="noopener">pitchstraat.nl</a> · <a href="https://www.serviceproviderscongres.nl" target="_blank" rel="noopener">serviceproviderscongres.nl</a><br><a href="https://contactgroepautomatisering.us5.list-manage.com/subscribe?u=20beb436c155b831599459e50&amp;id=1c1a3e21a4" target="_blank" rel="noopener">Aanmelden voor de nieuwsbrief</a> · <a href="https://us5.campaign-archive.com/home/?u=20beb436c155b831599459e50&amp;id=1c1a3e21a4" target="_blank" rel="noopener">Archief</a></div>
+</div></footer>
+
+<script id="cga-data" type="application/json">{"gegenereerd": "2026-12-10T07:07:13+00:00", "volgende_ronde": "2027-01-04", "jaar": 2026, "week": 50, "artikelen": [{"id": 1, "bron": "Autoriteit Persoonsgegevens", "site": "https://www.autoriteitpersoonsgegevens.nl", "titel": "Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling", "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling", "samenvatting": "AI-ontwikkelaars kunnen vanaf vandaag bij toezichthouders terecht voor deskundige begeleiding bij de ontwikkeling van innovatieve AI-systemen. Staatssecretaris Willemijn Aerdts van Digitale Economie en Soevereiniteit heeft vandaag de Dutch AI Regulatory Sandbox (DARS) geopend.", "datum": "2026-12-09", "beeld": "https://www.autoriteitpersoonsgegevens.nl/uploads/styles/auto_1600/public/2026-12/Dutch%20AI%20Regulatory%20Sandbox_%28DARS%29.png.webp", "score": 40.0, "labels": ["ai-verordening", "soevereiniteit", "toezichthouders", "persoonsgegevens"]}, {"id": 2, "bron": "AFM", "site": "https://www.afm.nl", "titel": "FSC: 'Financiële én operationele weerbaarheid nodig bij oplopende kwetsbaarheden'", "url": "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/pb-fsc-verslag-november", "samenvatting": "Financiële instellingen moeten financiële schokken kunnen opvangen én hun kritieke dienstverlening kunnen voortzetten bij digitale verstoringen. Gemeenschappelijke digitale afhankelijkheden kunnen meerdere instellingen tegelijk raken.", "datum": "2026-12-02", "beeld": "https://www.afm.nl/~/profmedia/images/nieuwsfoto/bankbiljetten.jpg", "score": 33.5, "labels": ["kunstmatige intelligentie", "weerbaarheid", "kwetsbaarheden", "ai"]}, {"id": 3, "bron": "Autoriteit Persoonsgegevens", "site": "https://www.autoriteitpersoonsgegevens.nl", "titel": "Blog: ‘Van gluurbril naar hulpbril’", "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril", "samenvatting": "Artificiële intelligentie (AI) biedt geweldige kansen. Maar op dit moment valt vooral op dat AI massasurveillance enorm versnelt, met de AI-camerabril als prangend voorbeeld. Onveilige producten zouden niet op de markt moeten zijn. Dat schrijft Sven Stevenson, AI-directeur bij de Autoriteit Persoonsgegevens (AP), in zijn eerste blog.", "datum": "2026-12-03", "beeld": "https://www.autoriteitpersoonsgegevens.nl/uploads/styles/auto_1600/public/2026-12/vrouw%20camerabril%20kantoor.jpg.webp", "score": 29.7, "labels": ["ai-verordening", "toezichthouders", "persoonsgegevens", "ai"]}, {"id": 4, "bron": "Legalz", "site": "https://www.legalz.nl", "titel": "Nieuw handhavingsbeleid AP: wat doet u bij een AVG-overtreding?", "url": "https://www.legalz.nl/blog/nieuw-handhavingsbeleid-ap-wat-doet-u-bij-een-avg-overtreding", "samenvatting": "Op 30 oktober 2026 publiceerde de Autoriteit Persoonsgegevens (AP) haar nieuwe handhavingsbeleid. Daarin staat wat er gebeurt nadat de AP een overtreding heeft vastgesteld: welke instrumenten zij inzet, hoe de procedure verloopt en wat u als organisatie zelf kunt doen.", "datum": "2026-11-26", "beeld": "https://images.squarespace-cdn.com/content/v1/57718ce22e69cfd869e2f4b4/1759237918069-LWKNVFLLV07UK2GZSQPX/lock-as-symbol-for-privacy.jpg?format=1500w", "score": 29.2, "labels": ["data act", "avg", "toezicht", "persoonsgegevens"]}, {"id": 5, "bron": "InFinance", "site": "https://www.infinance.nl", "titel": "Blinqx en Impact verlengen samenwerking", "url": "https://infinance.nl/opleidingen/blinqx-en-impact-verlengen-samenwerking/", "samenvatting": "Blinqx Verzekering & Hypotheek en Impact Financiële Opleidingen verlengen hun samenwerking voor de komende jaren. De voortzetting sluit aan op de invoering van Blinqx Hypotheekadvies bij advieskantoren. Impact begeleidt al langer kantoren die overstappen op de adviessoftware van Blinqx.", "datum": "2026-12-07", "beeld": "https://infinance.nl/wp-content/uploads/2026/12/Rob-Timmermans-en-Jeroen-Oversteegen.jpg", "score": 28.6, "labels": ["adviessoftware", "financieel adviseurs", "hypotheek"]}, {"id": 6, "bron": "Autoriteit Persoonsgegevens", "site": "https://www.autoriteitpersoonsgegevens.nl", "titel": "Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen", "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen", "samenvatting": "Chatbots worden steeds vaker ingezet om klanten en burgers te helpen, maar de kwaliteit schiet vaak tekort. De Autoriteit Consument & Markt (ACM) en de Autoriteit Persoonsgegevens (AP) publiceren daarom een eerste versie van een leidraad voor verantwoorde en effectieve inzet van chatbots voor klantcontact .", "datum": "2026-11-30", "beeld": "https://www.autoriteitpersoonsgegevens.nl/uploads/styles/auto_1600/public/2023-12/Chatbot%20kunstmatige%20intelligentie%20AI.jpg.webp", "score": 27.6, "labels": ["persoonsgegevens", "leidraad", "chatbots", "chatbot"]}, {"id": 7, "bron": "InFinance", "site": "https://www.infinance.nl", "titel": "SEH-deelnemers krijgen toegang tot adviessoftware Vitec Figlo", "url": "https://infinance.nl/artikel/seh-deelnemers-krijgen-toegang-tot-adviessoftware-vitec-figlo/", "samenvatting": "Deelnemers aan de SEH-opleiding Integraal Adviseren kunnen tijdens hun opleiding kosteloos de adviessoftware van Vitec Figlo gebruiken. De samenwerking ondersteunt het oefenen met berekeningen op basis van netto besteedbaar inkomen (NBI). Rekenen met NBI maakt al deel uit van de opleiding en het SEH-assessment.", "datum": "2026-12-09", "beeld": "https://infinance.nl/wp-content/uploads/2026/12/Maria-Silveira-Nathan-Brouwer.jpg", "score": 27.5, "labels": ["adviessoftware", "software"]}, {"id": 8, "bron": "Legalz", "site": "https://www.legalz.nl", "titel": "Recruitmentsoftware en AI: wat moeten IT-leveranciers en gebruikers regelen?", "url": "https://www.legalz.nl/blog/recruitmentsoftware-en-ai-wat-moeten-it-leveranciers-en-gebruikers-regelen", "samenvatting": "AI is steeds vaker onderdeel van recruitmentsoftware. Applicaties kunnen cv's analyseren, kandidaten rangschikken en voorstellen doen voor de selectie. Het is van belang om aandacht te besteden aan de inrichting van dit soort software, zoals de verwerking van persoonsgegevens en de contractuele verantwoordelijkheden.", "datum": "2026-11-17", "beeld": "https://images.squarespace-cdn.com/content/v1/57718ce22e69cfd869e2f4b4/1717509860342-SCGVZL0TYPSPJ5YJWECI/businesspeople-in-formal-wear-sitting-on-chairs-an-2023sm.jpg?format=1500w", "score": 26.3, "labels": ["software", "persoonsgegevens", "leveranciers", "ai"]}, {"id": 9, "bron": "NCSC", "site": "https://www.ncsc.nl", "titel": "NCSC en toezichthouders maken afspraken over samenwerking bij Cyberbeveiligingswet", "url": "https://www.ncsc.nl/nieuws/ncsc-en-toezichthouders-maken-afspraken-over-samenwerking-bij-cyberbeveiligingswet", "samenvatting": "Het Nationaal Cyber Security Centrum (NCSC) en de toezichthouders Rijksinspectie Digitale Infrastructuur (RDI), Inspectie Leefomgeving en Transport (ILT), Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS) en Nederlandse Voedsel- en Warenautoriteit (NVWA) hebben op woensdag 7 oktober tijdens de ONE Conference, officieel hun…", "datum": "2026-10-07", "beeld": "https://www.ncsc.nl/images/NCSC-logo.png", "score": 26.0, "labels": ["cyberbeveiligingswet", "weerbaarheid", "toezichthouders", "digitale"]}, {"id": 10, "bron": "NVGA", "site": "https://nvga.org", "titel": "Verbond en NVGA updaten VSV en VPV", "url": "https://nvga.org/nieuws/verbond-en-nvga-updaten-vsv-en-vpv", "samenvatting": "De NVGA en het Verbond van verzekeraars hebben de huidige Voorbeeld Samenwerkingsovereenkomst Volmacht (VSV) en de Voorbeeld Poolovereenkomst Volmacht (VPV) uit 2023 vernieuwd en geactualiseerd.", "datum": "", "beeld": "https://backend.nvga.org/app/uploads/2026/04/image3-1.png", "score": 26.0, "labels": ["dora", "volmacht", "informatiebeveiliging", "verzekeraars"]}, {"id": 11, "bron": "RDI", "site": "https://www.rdi.nl", "titel": "De speerpunten van het RDI-toezicht op digitale weerbaarheid in de energiesector in 2027", "url": "https://www.rdi.nl/actueel/nieuws/2026/12/08/speerpunten-toezicht-digitale-weerbaarheid-energiesector-2027", "samenvatting": "De RDI houdt risicogericht toezicht op de digitale weerbaarheid van organisaties in de energiesector. Lees onze speerpunten.", "datum": "2026-12-08", "beeld": "https://www.rdi.nl/openGraphImage/%2Factueel%2Fnieuws%2F2026%2F12%2F08%2Fspeerpunten-toezicht-digitale-weerbaarheid-energiesector-2027.png", "score": 25.8, "labels": ["weerbaarheid", "toezicht", "digitale"]}, {"id": 12, "bron": "Legalz", "site": "https://www.legalz.nl", "titel": "Uw klant valt onder de Cyberbeveiligingswet. Wat betekent dat voor uw ICT-contract?", "url": "https://www.legalz.nl/blog/uw-klant-valt-onder-de-cyberbeveiligingswet-wat-betekent-dat-voor-uw-ict-contract", "samenvatting": "Sinds 15 augustus 2026 is de Cyberbeveiligingswet (Cbw) van kracht. Daarmee is de Europese NIS2-richtlijn in Nederland geïmplementeerd. Organisaties die als essentiële of belangrijke entiteit onder de wet vallen, moeten onder meer voldoen aan een zorgplicht voor hun cyberbeveiliging.", "datum": "2026-09-17", "beeld": "https://images.squarespace-cdn.com/content/v1/57718ce22e69cfd869e2f4b4/1789633706477-IO26OODVY6H8U083Y8Z6/cyber+matrix.jpg?format=1500w", "score": 25.5, "labels": ["cyberbeveiligingswet", "nis2", "zorgplicht"]}, {"id": 13, "bron": "NCSC", "site": "https://www.ncsc.nl", "titel": "Cybersecuritybeeld 2026: AI versnelt en vergroot de dreiging", "url": "https://www.ncsc.nl/nieuws/cybersecuritybeeld-2026-ai-versnelt-en-vergroot-de-dreiging", "samenvatting": "De capaciteiten en activiteiten van statelijke actoren en cybercriminelen nemen verder toe, terwijl de digitale weerbaarheid van Nederlandse organisaties hierbij achterblijft. Dat concludeert de Nationaal Coördinator Terrorismebestrijding en Veiligheid (NCTV) in het vandaag verschenen Cybersecuritybeeld Nederland (CSBN) 2026.", "datum": "2026-11-06", "beeld": "https://www.ncsc.nl/images/NCSC-logo.png", "score": 24.5, "labels": ["kunstmatige intelligentie", "cyberaanvallen", "weerbaarheid", "ai"]}, {"id": 14, "bron": "NCSC", "site": "https://www.ncsc.nl", "titel": "Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys", "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550", "samenvatting": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET.", "datum": "2026-12-09", "beeld": "", "score": 24.5, "labels": ["kwetsbaarheid", "kwetsbaarheden", "microsoft"]}, {"id": 15, "bron": "NCTV", "site": "https://www.nctv.nl", "titel": "Terugkijken: Webinar 9 de Cyberbeveiligingswet en complexe bedrijfsmodellen", "url": "https://www.nctv.nl/actueel/nieuws/2026/12/09/terugkijken-webinar-9-de-cyberbeveiligingswet-en-complexe-bedrijfsmodellen", "samenvatting": "Op dinsdag 1 december 2026 organiseerden het NCSC en de NCTV een negende webinar over de Cyberbeveiligingswet én complexe bedrijfsmodellen. Heeft je organisatie meerdere bedrijfsonderdelen of vestigingen in verschillende landen? Dan kan het lastig", "datum": "2026-12-09", "beeld": "https://www.nctv.nl/openGraphImage/%2Factueel%2Fnieuws%2F2026%2F12%2F09%2Fterugkijken-webinar-9-de-cyberbeveiligingswet-en-complexe-bedrijfsmodellen.png", "score": 24.5, "labels": ["cyberbeveiligingswet"]}], "cga": [{"naam": "VIP Congres", "url": "https://www.vipcongres.nl", "titel": "Ben jij ook van de partij op het VIP Congres re:Invent op 7 september 2027?", "samenvatting": "Meld je aan - Het AFAS Theater in Leusden opent opnieuw haar deuren voor dé ontmoetingsplek van het jaar: het VIP Congres - lees meer", "beeld": "https://www.vipcongres.nl/images/layout/vipcongres-open_graph.png"}, {"naam": "Pitchstraat", "url": "https://www.pitchstraat.nl", "titel": "Home", "samenvatting": "Pitch jouw innovatie en win € 5.000,- en maak een onvergetelijke entree op het VIP Congres", "beeld": "https://www.pitchstraat.nl/assets/files/websites-dutch-media-lab-03-02-2026-08-48.jpg"}, {"naam": "Serviceproviderscongres", "url": "https://www.serviceproviderscongres.nl", "titel": "Serviceproviders Congres 2027 - Onderhoud & Nazorg", "samenvatting": "Bezoek het Serviceproviders Congres 2027 - Onderhoud & Nazorg, op 18 maart 2027 in Zwolle. Ontdek hoe je slimmer werkt, je marge gezond houdt en direct groeit. Meld je nu kosteloos aan!", "beeld": "https://www.serviceproviderscongres.nl/assets/files/serviceproviders-congres-18-maart-2027.webp"}], "bronstatus": [{"naam": "AFM", "ok": true, "aantal": 50}, {"naam": "DNB", "ok": true, "aantal": 0}, {"naam": "Autoriteit Persoonsgegevens", "ok": true, "aantal": 10}, {"naam": "NCSC", "ok": true, "aantal": 422}, {"naam": "NCSC Beveiligingsadvies", "ok": true, "aantal": 25}, {"naam": "Digital Trust Center", "ok": true, "aantal": 310}, {"naam": "SIVI", "ok": true, "aantal": 1}, {"naam": "HDN", "ok": true, "aantal": 10}, {"naam": "Verbond van Verzekeraars", "ok": true, "aantal": 8}, {"naam": "Adfiz", "ok": true, "aantal": 5}, {"naam": "NVGA", "ok": true, "aantal": 8}, {"naam": "RDI", "ok": true, "aantal": 2}, {"naam": "NCTV", "ok": true, "aantal": 1}, {"naam": "Legalz", "ok": true, "aantal": 20}, {"naam": "Computable", "ok": true, "aantal": 10}, {"naam": "Security.NL", "ok": true, "aantal": 50}, {"naam": "InFinance", "ok": true, "aantal": 20}]}</script>
+<script>
+"use strict";
+/* ============ Vaste gegevens ============ */
+const LOGO_PNG_B64 = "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";
+const LOGO_JPG_B64 = "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkKDA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD/2wBDAQMDAwQDBAgEBAgQCwkLEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD/wAARCAB9AZIDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD9U6Kz/EP/ACANT/685v8A0A18qKilQSgzjnivSy7LPr8ZPmtbyv8AqjxM2zj+y5Rjyc3Nfrbb5M+u6K+Rdif3F/KtbwiijxZoZCgH+07Xt/01Wu+fD/JFy9pt5f8ABPLp8Ve0moex3dvi/wDtT6kooor5s+vEpa+N/wDgoqiNY+A2ZFJEupAEjpxb/wCAr4q2J/cX8q+1yjg/+1cHDF+25ea+nLfZtb8y7dj85z/xA/sLMJ4D6vz8ttee17pPblffufs7RX4xbE/uL+Vfa3/BOoAWHjsAAfvtO6f7txRm/CH9lYOeL9tzcttOW27S35n37Bw/4gf27mEMB9X5Oa+vPe1k3tyrt3Pseiiivij9GCivxC+OtlZt8dPiWzWkJJ8aa6STGOT/AGhPXEfYbL/nzg/79ivqIcNqcVL2u/8Ad/8AtjieMs7cv4/8A/fSkr8CZrGy8p/9Dg+6f+WY9K/dD4X/APJNPCX/AGArD/0nSvOzPK/7OjF8/Ne/S36s2o1/at6WOnoooryDcKrW+paddzyWtrf2000P+sjjlVmTtyAcivjrxhq/jP8AbB+PXiD4L+G/F+o+Hfhj4EzB4iuNNkCT6ndB2jaItyCC6SoqsCmIZHYOSir2d9/wT0/Z7h00f8Idaa74Z122XdZa3Y6xObiCYD5XAdinXrtVTjOCvUeq8DQoKMcVUcZNJ2Ub2vtzaq3ornGsRUqtujG8Vpdu1/TR/jY+m6K8U/ZB8RfFHxH8FrKb4wQaoniKxvbmxdtTtGt7mSGNh5bOGUFzg4EmPnABJYksTxx+2Z+zd8PNfm8MeI/iRCdRtZDFcx2Nlc3iwOCQyO8MbJvBBBQEsCMECuZ4Gu68qFKLm4v7Kb+Zr9Ypqmqk3yp99D2uiue8CfEHwX8TfD0XivwF4js9a0uZjGJ7dj8kgAJjdSA0bgEEo4DDIyOa8+8L/te/s5+Mtbk8PaB8TLaS8hiuZ5TcWN3awxR26M8zvNNEkShFRiSWHANZxwtefMowb5d9Hp69i3WpxteS12139D2Glrwzw/8Att/syeJvEkXhbS/ibD9rnm+zwy3FhdW9tJJnAHnyRrGMnoWYA8YJyK9O+InxH8GfCjwpc+N/H+sjStFs5Iopro28s2xpZFjQbIlZzlmUcDjPPFOeDxFKapzptSeyad36LqKNelOLnGSaW7utDpaK+Kv2XP2ytL1jxZ4j8NfF/wCKUt3d694jgsPBsEmlsPMimmaOKMNBAAoLPCMzEEZ5IwTX1D8S/jN8L/g9p8epfEjxlYaKk4YwQyFpLicL94xwRhpJAMjJVTjIz1rbE5biMLW9hKLbe1k9fTTW3UiliqVWn7ROyW+q09TtKK8V8A/tk/s5fErxBB4W8MfEWH+07txFbQ3tncWYnkY4VEeZFQuTgBN24kgAGvZbm6trK2lvLy4igt7dGllllcKkaKMszMeAAASSa562GrYeXJWg4vs00aU6tOquanJNeTuS0V4Df/t3/ssadrDaNL8TllkR/LM9tpd5Pbk+qyJEVdf9pSV969Nv/jB8M9O+HVx8WpfGNhP4RtYvPl1WzLXUSrvCHiEMxIYhSoGQcggYNXUwWJpcvPTkuba6evoTHEUZ35Zp231Wh2NFfEHwL/bX0Sf4veP7X4o/FeSXwvqerrB4Hjk0l9phe6nCKvkweYuY2tx++wenfdX2D438d+D/AIb+HbjxZ458QWmjaTakLJc3LYBY/dRVGWdz2VQWPYGtMXl2IwdVUpx1drWT1ulotNWr2fmTRxVKvBzi9t9tP6/I3qK8R8Kftpfs1+Mm1GLSPiRFHLpdlPqE8V5YXNs7W8MbSSNGskYMrKiO2xMvhSdtdXe/tAfCPT/hXD8a73xb5Xgu4ZUj1M2F1yWn8gDyfL80fvRt5T36c1nPA4mnJRnTkm2ls93svV9Co4ijNc0Zpr1XQ9Dorxd/2xv2cV8HT+O1+I8TaTBf/wBmZ/s67WeS58tZCkcDRCVwEdSWVSozyRXoMfxL8D/8K+tfind+Ibaw8L3mnwapHqN9m2QW8yq0bMJACpYOuFI3EsBjJxUzwmIp254NXdtU9+3qONanP4ZJ9d+h09FeDaF+3N+y94h1xNAs/idFbzyv5aTX2nXVpbk5x800sapGPdyo9694VldQ6MGVhkEHIIpV8NXwzSrQcb901+Y6danWV6ck/R3ForxLxv8Atnfs2/D3xFP4V8R/EiE6jaSGK5jsbG5vEgcHDIzwxsu8EEFQSykYIBr0jRPiR4G8S+C3+Inh7xNZ6l4djt5bp7+1JlRY4gTJlVG4Mu05TG4EYxninUwmIpRU5waT2bTs/QUa1KcnGMk2t9TpaK8X0D9sj9mnxNa6lfaV8U7P7PpNn9vu5bqyu7VFh3rGCpmiXexd0UImWJYAA1N8OP2u/wBnz4reIo/Cng3x/HNqlwSLaC7srizNycE7YjMih2wCdgO7AJxxWksvxcU5SpSSW/uvT10JWJoNpKa121Wp7FRRRXGbhRRRQAUlLRQAUUUUAZ/iH/kAan/15zf+gGvlZQQoB6gV9U+IQToGpgf8+c3/AKAa+XfsV9/z43P/AH5b/CvqOH2lCd+6Pi+K4t1KVuz/AEIa1fCX/I2aH/2E7X/0atUPsV9/z43P/flv8K1fCdnejxXojNZXAA1K1JJiYAASrz0r3a0l7OWvRnzGHhL20NOq/M+nKKWivzo/Wz45/wCCin/Hh4E/67aj/wCg29fFVfb3/BQXS9U1Sz8DRaXpl5eMkmos4t7d5doxb9doOPx96+N/+EQ8W/8AQq6x/wCAEv8A8TX7NwlUhHKKSk0vi/8ASmfzvx7Qq1M/ryhFte7sn/JEya+1f+Cdf/Hh47/67ad/6DcV8gf8Ih4t/wChV1j/AMAJf/ia+yf+CfWk6rpVl44XVNMu7NpJdOKC4gaMsALjONwGaOLasJZRVSa+z/6Ug4Cw9Wnn9GU4tL3uj/kkfXdFLRX4yf0QfiR8dP8AkufxK/7HPXf/AE4T1xFemfG7wl4tuPjb8Rri38Ka1LFL4x1uSORNOmZXU38xDAhcEEEEEda4v/hDPGX/AEJ+u/8Agsn/APia/TaM4+zjr0R48k7sxZv9U/8Aun+VfuT8L/8AkmnhL/sBWH/pOlfidL4M8ZmJwPB2vElT/wAwyf8A+Jr9s/hpHJD8OPCkM0bJImiWKsrDBUiBMgjsa+e4kknCnZ9X+h1YRNNnS0UUV8mdx8d/8E8Cij4tW95gatH4p/0wN/rAP3gG7/gazfjmvsSvkLx34J+I37MXxy1j4+fC/wAH33i3wV4yBbxVoWmoWu7WcsWa4iQAlhvLyA4IBkmVtisrrs3X7f3gLVbNrH4dfDbx94l8TSqUg0ePSNjpLjgTMrOVUHglFc+2Oa97HYSrmFb61hlzRkl8nZJp9reeljzsPWhhoeyquzV/nro13PS/2rPG+sfDv9nvxp4q0C5kttRhso7S2uIm2vA9zPHbiVT2ZPO3A+qiuW/Y2+EXgrwl+z74Xv4tA0+4v/E+mx6rqN3NbI8s/njzEiYkfcRGVAvT5SerMTg/Cb9nrx1qv7IesfCL4qXJt/EXiYXd2GuZzcPaTuyyW5mIJBKyRo7KpIA4BzXE/B79qc/s8eBrT4NftA+APFml694WD2FhNaaeJ4NRtlJ8oRPuVWKqQgZSUYKp3AllWo4eUsLUwuFlzSU9bfajaya7pO/33E6iVaNasrJx0v0d9V5O35Fj4WaVb/BL9vHxJ8MfB6Cz8K+MdG/tMaXEMQW0wjEilF6KFZLgKBgBZguMKuMr4y+CPCfi/wD4KH+AvCPiDQ7W60i+8OpcXlkUCxXLRJqUyiRR98F4U3BuGC7TkcV1n7NvhDx58Uvj54n/AGrPH3hW/wDDOnXdp/ZfhnS9QjMdwYNqJ5zIQGUCOM8nh2nkK5VVLeV+NPjfo9/+2f4W+ONn4H8dS+GfDmkvpd1jQJRcPL5V/GXjj/iTN1GckgkBsDgbvRpqpLEz5HecaVm1/PbTXq+nqjlm4qlG+kXO6v8Ay37dj2n9vj4e+CX/AGbdY1tPC+mQ32hXOnmwnhtY43hWW7igkjBUZ2MkrAr0yFPUCvX/AIG3Mni/4CfDzUvEqR6jPqPhbSbq6a4QSCWVrWNmcg5ySxJ+teIftyfE/StW+Cknw50nw54nvtW8YWem6tYm20mSSGGBLyGYidx/q32xMNmCc4yAOR6D+yB8RNL8XfB3w/4SttG13TtR8FaJpej6imp6c9qrzJbhC0Jbh0JibkcjjIGcV5dSnV/sqMpp6Tb9E0l91/xOuMo/XWk94r77v9DyT9gPS9Mude+MEtxp1rK9p4rBt2eFWMWJLjGwkfLjA6elejftE6F+zv4c+IvhP43/ABy8YJZSeH7Wa20/R7iFLmG/+8fMNsInlkMbSqwK/KrBCe1eF/AX4q2n7MPxc+Jfw7+J3hDxOl54m8SfaNKlsdP85LiMzyhZBllJRkljcMu7jcDtZcHd/aghvPhv+1l4P+O3jnwHqfijwHZaVHbb7S1Fwtlcxm4wCrEIrK8scy7yoYklTuj476tCdTMnO7UZRurNXl7qTSb01MIVIxwqVrtPW/TXdo4n9sv42/s/fF74YWj+ArC8/wCEk0++hmsr9tBns8WxVg6iZkUFSCrBc9VUjkV6b+3J478SWv7LPhDT7S/ZLjxpcada6lNkgyxG0ed1JHZpEj3diu5TkE1xP7VHxw8R/tG/Bm5g+GHwl8VL4Rsr61nv9c1Oz8o3EpYrFFaQxs5mG5gzv0QLggbga9O+Lvw3u/2nP2PvDn/CE2F9HrWiw299p1lewm0nnntY5LWeAiTG0sDLsJwrMIzkKdw1iqeGWGdWPLGM3e7UuW6Vr6K3e3zIk5VXVUHduK2Vr73tvfse7+Evgx8NfCHgK0+HNj4P0i40aC1W2nhubKOQXh24eSYMD5jucli2ck1yH7OH7Otv8A/CfiPwbPrlvr+n63rsurQI9l5YgiaKKNIXDO/mMBCuX4z6DFeY6L+3zoWmeGrbRfG/ww8dRfEO3tlgudCj0gq1zdquC0e4hljZueV3KMgK+Bu9W/Zll+O2o+BLrxF8fbzbrGsX8l1YaYbSGB9MsSFEcTiJVO4ne2HJcKUDENuA8avRxuGo1HXlZSa0b1k+69Or0O6nUoVZx9mrtL7vJ/5Hhf7IOkaTdftK/tCW1zpVnLFa683kI8CssWL++A2gj5eAOnoKd+1JZx/Fn9r/AOEfwJ15nfw4lo2t3VsHwtwzfaXdWA65jsTGD1AmkwRk1yvhT4m237KH7TXxgm+JvhDxLPbeNdQa/wBHm0uw8/7ShuJ50EYZlEmVuNvyk7XQqcV6F+1p4Q8c+Gfij8P/ANqv4c+GrrxCfC8Qs9YsLaN2n+x5kIcIoLbTHc3KMwBKFo2KlQ2315XjmCrbKcLQfTm5Et/XT1OFWeG5P5Ze8vLmud3+1r8L/h5efs5+LJX8G6RFJ4c0iW90l7e0SFrKWFcp5RQAqvGCo4K5BBFWP2LLeC7/AGWPBFvdQRzRPBeBo5FDKw+3T9QeDXjfxo/bD0P4xfBTxb4W+F/w28Y3k95pM66vd6hYpBaaPaBf3zyyrIwMgXIRAeWPU42t6B+zd8QtG+F37GHhDxnr1hqt7aWiXEbQaZZtc3DtJqEyKFjXk8sMnoBkngVxVcNiaeXKlVT5nUVl1+F/mdMKtKeK54PTl3+Z5Z+wZ8K/h34uvviR4l8V+DtK1q8sNefT7MahaR3EVtEdzN5cbgqrMcAsBnCgcDOeg/a206Lxz8d/gv8As6N/oXhK4kW/vLC1/cxSxozKsYC42hYYJkXbjb5xx0GMD9gr4g2vhfxL4l8B674U8VWd94012XUNOnm0eRbZY1idyssh4jbCnrxnAzk16V+2N8M/H0mv+B/2gvhZor6zrnw+ujJeaXEpaa8s96vhFUFmxiRGVQWKzMV5XB6605wzd+0la6fK29E3Gyf3/iYQjF4L3VfXW29r3f4Hqfxd+CXw/wDHHwj1jwG/hbSrO2i02UaW1tZxxnT50jJhkhwBsKsBwMAjKnIJB+Wvhj8cPF9j/wAE6/Eev2eozjVfDVx/wi9lebyJYYJ5rZI2VuoMUV4FQ9vKT0zXY+Of249O8ceCb/wV8Ivhx43vfH2tWj2EWnyaVg6dLKpRpJCrNnZkkYGCQNxQZI6nwP8AsnXGn/sfX3wF1q7trfXtdgk1C6mDF4bfUjIksAJX7yxmKBGK/eEbEdRXPRi8HQjDH9akWk97L4n6NW9TWo/b1G8N/K1fzey9fyPFv2c/jl8C/hN8JNO8LXfwK8eaxqV/b+drWoQ+F4LmG/kfJwrvKN8KqQiDAG0ZxlmJ6z9g+9ktvih8VdG8O+Gte0TwRqs0esaPYarZNb/ZiZXXYFOVz5bRocM3ywx5PFSfB39qxfgD4HsPg5+0H4B8WaJrvhVP7Ns57fT/AD7e+tk/1IjcMAxVMJuUsjBQwbJKr9C/A/4yar8Z7HWNcm+F/iTwlpNrcxx6Tca3GsUmpwsmWkEXVNrAjgshBUhydyprmM6lOFd+y92f2nK6et00uvy2RGFjGUqa59Y9LWa01T/4O58z+HfAng7xV/wUj8caZ4h8N2F9ZaRpEOqWdrNApgjuls9NVZDH91iPOkIyD8xDfeAI6j/goN8LvDkHwstPi14d0220jxJ4V1SzMWoWUSwzNFJKEVSy4JKStFIhPKlTjG41wWr+P9S+GX/BQj4i+LbLwTrHii1g0a2j1O10iMS3dvZtY6buuY4iR5uxxEGUEHazN/DVr4+fHLUf2vLHTfgR8BPBniG4S+1KCbWtV1CyMFvaRxnKh+TsVWxIzNtP7tVQOz4HRGniPrWGrp+5GELu+iVtb+q+8xc6fsa1N/E5Ssurd9D7N+G/iaXxr8O/C3jKZAkmvaLY6m64xtM8CSEY/wCBV0VZnhXw9ZeEvDGkeFNNz9j0Wwt9Pt8jny4Y1jX9FFalfIVHFzbhtfQ9uN1Fc24lLRRUFBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABXFfF/XPid4c8Ez6r8I/Btp4o8QxXEG3Trq5WBZIN484hmdBu2Ahfm6kHDY2ntaKunNQmpNXt0ez+4mS5otJ2Pi/wCJfjT9r39oHwnc/CXS/wBnB/BEGsslvqur6jrKyRLb7gWCkxphW2gMUErFSwC5OR9S/Cn4f2Xws+HHh74e2FybmLQ7GO1acrtM8vWSTb23OWbHbOK6uiuvEY321NUYQUIp3sr6vu222Y0qHs5OcpOTemttvkkFFFFcJ0BRRRQAVU1e6u7HSr2+0/T2v7q3t5JYLRXCNcSKpKxhjwpYgDJ6Zq3RTTswPg7wtB+1Bov7TmvftD3H7LupsniSwTTJdJHiGzH2WPy7SPzBN/GQLQHbsX75GeMn7xoortxuNeNcW4KPKraX2W27e3/DnPh8P9XTSk3d31tv12SCiiiuE6AooooAKKKKACiiigDO8Raq2heH9T1tYRMdPs57oRltocxoW257ZxjNfGQ/4KJ68Rn/AIVXp/P/AFFn/wDjVfX3xB/5ELxL/wBgi8/9EvX5Br90fSvu+D8owWZ06ssVDmcWratd+zR+ZeIOf5jktShHA1ORSUr6J3ta26fc+v8A/h4lr/8A0SzT/wDwbP8A/Gq2vA/7eOt+LvGvh7wnL8NrG2TW9VtNNaddTdjEJpljLhfLGSN2cZGcV8T12XwX/wCSx+Av+xo0r/0rir6vE8L5TTozlGjqk+su3qfCYLjfPquJp0517pySfux2bX90/Wmiiivxk/og+fP2tf2odV/Zqg8LzaZ4MtPEH/CQveK4nv2tvJ8gQkEbY33Z80+mMV87f8PS/FX/AERXSv8Awfyf/I9bn/BU3/jy+G3/AF11b+VpXwDX2GVZbhcRhI1KsLt36vu/M4K9acJtRZ9xf8PS/FX/AERXSv8Awfyf/I9fRP7JX7UOqftLW/iifUvBlr4fPh2SzjRYL5rnzvOWUkksibceWPXrX5KV9+/8EsP+PD4l/wDXzpP/AKBc0ZrluFw+ElUpQs1bq+68woVpzmlJn3jRRRXx53nk2s/G2+0vWL/TE8PQSLZ3UtuHNyQWCOVzjbxnFU/+F96h/wBCzb/+BTf/ABNcD4s/5GvW/wDsJXX/AKNasqvtqWVYOUItw6Lq/wDM/N62eZhGpKKqaJvov8j1M/HzUACT4Zt+Of8Aj6b/AOJr1zTro32n2t6yBDcQpKVBzjcoOP1r5OfO1sdcHFfVXh//AJAOm/8AXpD/AOgCvJznB0MLGDoxte/c9/h3MMTjZ1FXleyVtF59kaFFFFfPn1IV81fD79svTPHX7SerfA5NBtYNKhlvLLS9XW7LSXl3bAF0Me0KEOy5KsGOQif3uPSP2kviinwe+CvifxvHOIr+G0Nppnf/AE2b93CcdwrMHYf3Uavj7xd8ENZ+Dn7J/wAMvjHoNm0fjLwVq0HirUC2Q7pfSRZilxknZsso3zkbUl7E17eWYOjWpt195vkh5Ste/wAnZfM8/F16lOSVP7K5pel9vzfyP0OormbLWU+JPw3i13wTr7ab/wAJNov2jS9TWFZWtGnhzFN5bcMyFlbYepXBr54/ZB+Ifxa8QfFf4sfD34m/ES48WJ4LuYbC1uJLGC1VnW4uY5JQkSgrv8pTtLNjHXqTwU8HKpSqVbpclrp3vq7drb+Z0yrxjOMLfFs+m1z6trn/AB/458P/AA08H6n458UzTRaVpESzXTwxGV1UuFGFHJ5YdK+XP2qvGHx1+EvxZ8H6v4d+M10vhnxprttZx6AukWoWxjjNskq+eys8okLu38JXcQDwMdT+3Z4W+IGp/CbWPEehfEk6T4a0vTSNX0AaZHN/arNPFsJnY7odv+yDmumjl0ZToc81y1PXvZrbe+na/W2pnPFNRqcsXePp9++3Xv8AM998DeM9D+IfhHSvG/hqWaTS9ZtlurVpojG7Rt0JU8qfY1u18zfsS+DPibpXw78OeK/EHxZbWPCmo+H0TS/DR0iKEaa5kDBvtCtvlwqsuGA+/wC1clpnxB+PP7WfxF8Uad8H/iNH8Pfh34TuTYDVoLBLu61OcMQHXcQdrBS4Cum1Hj3By2FJ5anXqRhNckN5O9lrZLa7fTRfgKOKfs4OUXzS2Wn372t6s+xqK+R/DvxQ+NX7O/xu8O/CD47eNYPG3hfxwwg0HxE1mlrcQXJZYxE6r1HmPGrBi5HnRsHwGQZ/7ZvjL4+fBHxBpnxE8I/GK6bw/r2r29lb+F00i1UW/l24Z1+0urs4laJycgFTLwcAU4ZTOpWjRjOPvq8XraXltdPfdK1vQJY2Mabm4vR2a0uvx/K59kUV8g/FfwL+2hovg7V/jAv7QlpbalpNrJq83hXStHjWztYI18ySGKaTcbgogbHmxkuRjIyKrfDfxX+05+1z4Qg8SeHviRZfC7RdMjTT5rix0sXlxrOpIoM8o3upggBZQqqxOd4O7AwLK06ftlWjyJ2b97R9rWu/kn92ofXPe5OSV+i01/HT52Pseivl39lf4w/FOf4m+Nv2dPjVqsGteIvCKfbLTVY41Rrm2DRhg+1VBG2e3dGwGxIwbJGa1/jrqn7S3ib4xaH8I/g/fyeEvDd5ow1PUvF39iNdJDL5sytb+a6mIPtjiIjBWQ+ZncBWUstnCu6EpJac3NfS1r3Wl/wuUsVGVP2iT3tbrft2/E+i6yfFvifSvBPhbWPGOuvKmm6HYz6jeNFGXdYIULuVUcsdqngcmvjn4r+IP2l/2Om0H4heIPjS3xM8JX2orp+p6ff6VHayqxR5MRkM7AmOKXawcKGChkYHj1z9sHwz8QPFPwf1jxB4J+J7eHND0rw5q93rmmDS47n+3LZrdWWHzWIaD5ElXcoJ/e/7IrSOWpVKXNUThN2UlfpurWun8ra9iXim4TtF80emnXrva3zPWPhp8R/C/wAWvBdh4+8G3FxNpGpNOsDzwNC5MUzxPlG5Hzxt9RzXLeN9I+Pl38YPCGp+B/FGl2fw+tYyPEmnzrEbi6fL4MZaBm6FOkidD17+J/sB+DviXF8OPDvjSf4rNP4KuIdUgt/CR0iJRbzi9kUzfagd7ZdJX2kY/e4/hFVfEvin48/DT9rbwL8PNY+N154h8N+ML2a++wHRrW1W3tWebZallVncLtUbwyk45HWuj6hGni6tGjOL5VLSSb0V7r4bcyXXa+zM1iHOhCdSLV+Xa3l57P77bo+x6K+d/wBsL45+NfhRpvhLwh8Nvslr4l8eak2nWmp3iK0NiqtEhfDAruLzxYLKyhQ5KnAFcJ8QPht+2X8JPCVz8RfDX7SN942vtLVJ7vQX8NowuE3AOsSgyF8Ak4VUYqCVIOBXLQy11acJzqRjz3Ub31tp0TS101NqmKUJOMYt8u9rafe1+B9h0leIfFH9oyb4Tfs46R8X/EmhKniHWdNsPs+kSo8CjUrmASNE6v8AOix4lZlJ3bYyPvV5jYfDD9uHxD4LX4mzftEf2X4ourX+0bfwomiW4togV3pbNIcor4wp3RvhuC7cvU0sulOHtKs1BXsr31a3tZPRdXsOeJSlywi5O19LaL5tfdufX1FeAfAb4ueJ/wBp/wDZ7u9T0zX08I+Mo3l0e71G1sxOlpeIqOtxHBIcMrRyRtsY4BZlydua8I+GHjP9sT4g+PfiN8EdD+Ldncz+Hb9bS68Vahp9vG1hFBNPEwt7eOPmS4YL98sEWFsMGYGtIZVUk6kZzjF03qnfa9r6Jq34votiJY2KUHGLalta33bn2x49tvFt54H8Q2ngG/gsfE02l3UejXNwFMUF8YmEDuGVgVEm0nKsMDoelY3wY0/4p6X8OdLsfjTrdjq/jCN7o395ZKghkU3EhhChI414hMSnCDkHr1PkvxW8KfHzwN+zmms6f8f7m18R+BNJ1TV9Zv10iG5OuLGrzJFmX/U7VXaGCt7g1p/s1eJfiP8AGP8AZT0/WdU8ez2vi7WY9Xto/EBsYZJLaRL64ihl8kBI32KifKQAdvPUmlLC8uEc1KLjz2vZ8y0fW3wta2XlpcFWTr8jTUuW9rq3Tz3voe/UV8K/DHxr+114p+K3xC+A2m/Fuzv59FkSGfxXqOlW6/2XDG7qz29pGoEk0xdAFkZkVYnOckVp+IPFv7R37KnxW8EW3xB+Lg+IngrxlqC6dctc6cltLbuXRGZQCzIyiUOuJCrhXUqp2tWssmkp+yVWLla6Wuqtftpp0dn8iVjk48/I7Xs3po727/lc+16K8f8A2qfjp/wz98JbzxlZW9vcaxdzppukxXGTF9pdWbzJAMEokccjkAjdtC5XdkeV+Efhb+3CNBtPiPe/tCWj+IpoVvm8I6jo0TWUmRuFrNMm3ymIIVjHGNpyA+BuPLRwDqUfb1JqEW7K99Wu1k9PN6Gs8Soz9nGLk1q7W0+9r7j60pK+af2Hvi78QPjD4b8a654/1iW8mtfETxWcDxxKLGBolcW6mNF3BSxAZsk4619L1ji8NPB1pUJvVdjSjVVeCqR2YUUUVzGpz/xB/wCRC8S/9ge8/wDRL1+Qa/dH0r9j9a0uHXNGv9FuJHji1C2ltZHTG5VkQqSM8Zwa+Yh/wT1+G4AH/CdeJ+P+vf8A+N19twnneDymnVjim1zNWsm9rn5xx3w1j8/qUJYKKfIpXu0t7f5HwdXZfBf/AJLH4C/7GjSv/SuKvr//AId7fDf/AKHrxP8A+S//AMbrV8KfsK+APCXinRvFdn4z8RTXGi6hbajFFL5Gx3hlWRVbEYOCVAODnFfUYji/KqlGcIyd2mvhfY+Jwfh9ndHE06s4RspJv3l0Z9K0UUV+Qn76fB//AAVM/wCPL4bf9ddW/laV8A1+xP7Rf7MXhb9pGLQIfE3iXWdIHh9rloTpvk5l84R7t/mI3TyhjGOprxX/AIdefCn/AKKX40/8k/8A4xX1mWZrhcNhY0qj1V+nmzhrUJzm5I/OCvv7/gliCLD4lE97jSiP++Lmuh/4defCn/opfjT/AMk//jFe1/s5/sxeFf2bYNfg8MeI9Z1YeIJLaSc6j5OYzCJAu3y0Xr5hznPQUZnmuFxOFlSpvV26eaCjQnCakz2SiiivkzuPlzxZ/wAjXrf/AGErr/0a1ZVe56n8FdE1TUrvU5dY1BHvJ5LhlXy8KXYsQMrnGTVb/hQ+gf8AQc1L8o//AImvsqec4SMFFt6Lsz89rcPY+dSUlFWbfVHicn3G+hr6q8P/APIB03/rzh/9AFcCfgNoBBB1zUsH2j/+Jr0eytVsbK3so2LLbxJEpbqQoAyfyrys3x1HGRgqTva57mQZZiMBOcq6tdK2tyeikorwj6Y+Lv2yIte+PHxq8D/sv+D7+CA28M3iDVp54vNgt5PLcQmVR12xrJ8pGCbmP1rd8R/s6ftjeLtC1Hwx4l/ak0m/0rVreS0vbV/DduqzQupVlysYK5BPKkEdQQa6bwX+xRoXgv4kWfxUg+NPxL1HXoJo5Ly4vtUhkfUo02fuLlxEHliYRxgoWxhFH8Ix9GSJ5kbR72XeCu5TgjPce9e9WzKOGhSo4RqUYrdwTfNe7a5k/wAOx51PCurKc66abfST2tpsz5a/YE8YalH4K8TfBDxQ+zXfhtrM9i0RYki2klkxgnlgsyXCjsF8vsRWF+ycy6d+1j+0JpF6wivLrUzeRQscM0IvLht4HpieI/8AAx613Hw9/Yr0L4dfEK1+JenfGb4k3+rpMst+19qkTjVVHWO7ZYg8yEgEhmPKg9hWn8Xv2RfC/wAS/HS/FLw3428SeBPF7RLBc6noNz5TXShQgZ8YYOEVU3K65UAMGwuNauKwc61ZKdo1UtbPSV09uzaf3kQo1406bcdYPa+6s1+B5f8At/3tp/wmfwT00XURuh4jM5hDjeI/PtV3leuM8Z9QfSvY/wBskE/sy+PcDP8AxL4//SiKuH1j9gfwBr+lWn9sfEbxxe+JYb1b648UXWoJcanOVUiOISSo3lxISWVVwQ3JYmvbV+GGk3/wqb4TeLdX1XxLp9xpbaVe32pXJe9u0ZSpkklGD5vOd4wQQDWFTE4anHDqnJy9m9dLX1vdf19xrClVk6jkrcy018rHI/spoZ/2ZPAMUcm1n0GNAw7H5h+leMf8E0bq30j4eeNfh1qKJbeItB8TO9/ZkjfEpt4YOfpLazr7FfevTfgZ+yofgb4hTUdL+MvjbWNFtoJ4LTw/fXQ/s+LzWDFzCvyeZkE7kVOWb1IJ8T/2QvCXjjxxJ8T/AAd408TfD7xZcoY7zUPDt15AvAcAmVRg7iFXO1lDYBYMcGqliMK5V6Ln7tRqSlZ6NNuzW+z3JVKtanU5dY3Vr7ppa3+R5j+3Hdw+Ifi58Dvh7ouLjXpPEC3pjiOZLeBri3UOwHIU+XK2fSBj2qX/AIKT/wDIj/D/AP7Gtf8A0nlr1b4OfsqeDfhT4qufiHqniPXvGvjK6QxHXPEFz580KFdrCLPKkqNpZizbcqCFJU5Hxn/Y60X44eLLnxN4o+Lfjy3tZZIpbXRre+ibT7B0hSItBFJGwjZtpZmHJZ25wcVrh8bhaNejHm9yknrZ6tvoui1/AmrQrTp1Hb3ptaX2SPVvi8CfhN41AH/Mu6l/6TSV4t/wTx/5Nn0v/sKah/6ONdTrX7M13r3wwsfhjf8Ax4+JrRWt3PcXGq/2wDfX8MqsptbiQqfMhAfhSOgAOap/CH9kyx+DMWq2Xhr4w+P5tP1LS7rT49Pnv4xa2cs5U/bIYkRVS4XadrgfxNnNckZ4aOCnQ9pq5JrR7K6/G9zZqq68anLpZrddbf5HmfwyH/Gyr4p8/wDMsJ/6I0itn4w/FH4x+PP2krT9mj4UeMLfwTa22nLqGra2bRLi6kUx+YyxLIMYCtGBtKsWLEsAuDZ0r9g7StG8WHx1ZftAfFRfEEpX7Tqf9qxfa7pBs/dzTCPfIhEaAqxIIVR2GOz+N/7KPhP4x+KtP+IVn4s8QeD/ABbpsAtotW0WcRu8Y3bdw4YModwHRlOGIYsAoHZLFYJ4iE3K6UFG7jdKSSSdnv8Aic8KOIVOSta8r77pva/Q+Xv26Phb4i+HHws0u48R/H7xX4xl1DV1ji0nWZofLwttMXuI0UBsoSqk9B5wzyRX178dGCfsv+PGPbwNqX/pC9eZ6n+wF8OfEnhy4sfGPj3xn4h8R3k0MkviXU75bq9SKPf/AKPF5quqREuSwO5icZbAAHu/h/4f2OmfDmH4a+INW1HxRY/2dJpd5c6xL5txfQOrK4mcYySjFcjHFZYrHUZU6KjLmcJNv3eW6dtktOlu5dHD1FKo2rKSS3v3/wAzyj9gv/k1jwh/131X/wBOVzXn37Qf/J8/wQ/69m/9Dnrvvg9+yFB8F/GVprvhr4z+Op/D9jNcTQ+GZ70CwkaWJ4yZo1wkhG8MGCK25FJPHOR4r/Yb0rxh40k8e6p8ePif/a6XMtxYzrqkZfTVeRnEVs5j3Qou4hQpGB+NXHEYRY6riPae7NS6PeV9PlcTp1vq8KfLrHl6rpb8zs/2ldN+Avi6y8MfDP43yywzeLNTFn4dlgjlEyX5KoNkqKyxkmVFxJ8jbgCDXjHxN+HP7QP7K3gy7+JHw1/aJ1TxF4d0DymuNB8VwLd7oWkWMBZSeQC6/JGITgHa2cKfbPiT+zD4O+LHgPwz4N8aeJvE11f+E4USw8QLfAai0oRFaaVmUpI7+WrMSucjKlTXAyfsM2/iF7ew+Jf7QHxM8YaDbSLKNIvtWfyZCvTeSWPTI3LtYZ4YVOCxWHo04wnV91N80XHmT1+z2uvTUeIo1Kkm4w1to07NevfU81/ba8R3/wAWf2T/AIb/ABZg0aS3t7u/tNQv7RH3i2M9pMuN2BlfMIQMQM714GcV6HoX7INn4l0aw8R6F+1f8Z7rTtTto7y0nj8TZWSGRQyMCF7gg19Eal4A8Gav4Jf4cah4bspfDL2K6b/Znl7YVtlUKiKBgrtCrtK4KlQQQQDXz1a/sLnQYpdE8FftHfFLw94alkd/7HtNWKxxhySyoU2qAcnqhJ/iLHJNUMxpugqMJ+z5W2tOZNPp11X4iqYWXtPaSjz3SvrbVfoz0/8AZ6+APhf9n7w7q2g+FfEmq6zBq2om+mm1B4mZJVRYmUeWijjy+c5Oc/SvEf2QP+Tn/wBoz/sOf+317XvHhv4C+HPBHwfuvg74G8SeJNDs7lJ8atBqLHUYppn3yTxykYjcsSfkVVBJIUEmvNvAX7Eek/DvxtD460P44fEo3zahDf6kr6lEF1YpL5hjvCsYadHJYNuJJ3scgnNY08TRnDEe2qtynZJtb2ad3ba9rFypTjKlyQ0jvr3Vv1PTf2lQT+zt8TwBknwdrH/pHLXB/sC/8mq+Ef8Ar61j/wBOl1XcfHL4JJ8cNEtfD138RPFfhiwi85buHQrxYE1GKVQpiuFZWEkeAflIwdxzmuP+GX7Jlv8ACrQNd8M+G/jX8Rf7P1nS59Ot4H1KNY9Lklfc11aIiBYp8ljuA6sSQTWVOrh3l7w8p2k5KWz6Jr9blSp1PraqqOnLbfzT/wCAeefsyf8AJ4nx8/67p/6Pamf8FDc/8Wl/7Gof+066rwZ+w/pXgfxrF480f46/E3+03vYbzUHbU4wdU2SCQxXbLGGmRyCGDE5DHkHmtH4v/sbaP8Z/GFx4r8S/F/x/DG06XFlpcF9E1lpzrGiZto3jbyidgYkcliTnpXcsVhFj4Yj2nuqKWz3UVH/gmPsazwzpcurb6rq7/wDAOF/4KSwzW/gTwJ4gltZJ9N03xQhvFRd3BhdgCPcRuPqQO9fW1tq2mXmlRa7a6hbyadPbrdx3SyDymhZdwkDdNpU5z0xXnb/BnwnD8FL34WfE/wAU6z4w0IQzy32q+I77zLzYJDMJGn4KmIgFH6qEXnivnyz/AGavgv4W8JSatrP7V/irVfhbZxtcPokfiaMaddwj5vJbyGCSK/TbGisxOFwSK5Y+wxWHhQlJpwbs1FvmT7dnpszV+1pVXUUU+ZLra1v0Ln/BNSWOfwN48mhcPHJ4m3owPDA26EEV9jV8h/8ABNXSb+D4SeJvEU9g1pZ6z4jleyU9HjjhjRip7qH3x/70bDtX13WOdtPMKtu/6IvAf7tAWik5oryjsDNGaZNLFbxPcTypHHGpd3cgKqjkkk9BjvWCPiJ8P2GV8c+HmHtqcH/xVUoSlshNpbnQ5ozXPD4h/D84H/CdeHjn/qJwf/FVJb+PfA15cR2lp400KeeaRYo4o9RhZ3djhVADZJJIAHc1Xs59mHMu5u5ozRij6VmMM0ZqC6v7Gw2/bb23t9+dvmyKm7HXGT7iq/8Ab+g/9Buw/wDAlP8AGrUJPVIh1IRdm0X80Zqh/b+g/wDQbsP/AAJT/Gp7W/sL7cbK9guNmN3lSB9uemcH/OKHCSV2gVSEnZNFjNGaMGjFQWGaM1jT+M/B9tPJbXPizRopoXaOSN7+JWRwcFSC2QQQQR2pn/CdeCf+hx0P/wAGMP8A8VWvsaj+y/uM/bU/5l95uZozWH/wnXgn/ocdD/8ABhD/APFVtRyJLGs0Lq6OAyspyGB6EEdRUyhKHxKw41IT+F3HZozR9BRUFhmjNFGKADNGaKMUAGaM+1HtRzQAZozRRigAzRmjFHNABmjNGKMUAGaM0Yo/CgAzRmijFABmjNHNFABmjNFFABmjNGKKADNGaKMUAGaM0YoxQAZozRijFAFPWdI0vxDpF7oGuWEF9pupW8lpd2s6ho54ZFKujA9VZSQR6GvBh+wN+yyNVGqj4eXAIfzPs/8AbV75Wc56ebnH+znbjjGOK+hcUYrooYvEYZNUZuN+za/IyqUKVWzqRTt3VyloujaP4c0m00HQNMtdO02whWC1tLWJYooY1GFVFUAKB6CruaKKwbbd2apW0QZHrRSc+/5UUgOa+J//ACTTxb/2Ar//ANJ3r8Q4oIREg8pPuj+EV+3fxP8A+SaeLf8AsBX/AP6TvX4jxY8tMf3RX3PCP8Or6r9T5/Ovih8/0E8mH/nkn/fIrtvgZDCPjj8NyIkyPGOhkfKP+f8AhrjK7b4G/wDJcPhv/wBjjon/AKXw19VX/hS9H+R41NLnXqftPmjNBzRX44fcnknx9AaPQwQD81z1/wC2deQ7E/uL+Vev/Hz/AFeh/W5/9p15FX3GT/7lD5/mz814g/5GNT5f+kobsT+4v5V698AgFj1zAA+a26f9tK8jr134B/c1z623/tSjOP8Acp/L80HD/wDyMafz/wDSWetZozRijvXw5+lH5K/GdV/4XH49+Uf8jRqvb/p7lrjtq/3R+Vdl8Z/+Sx+PP+xo1X/0rlrjq/oXB/7vT/wr8j+TMy/3yt/il+bGsq7T8o6elfr78Pj/AMUF4a/7A9n/AOiVr8g2+6fpX6+fD7/kQvDX/YIs/wD0SlfDcf8A8Kh6y/Q/TfCr+NivSP5yN/NGaKBX5mfswZozSc0tABmjNGDRQAZozRRg0AGaM0c0c0AGaM0YooAM0Zo5o5oAM0Zoo5oAM0ZopMGgBc0Zo5o5oAM0Zo5oAoAM0ZpOaXFABmjNHOaOaADNGaPrRg0AGaM0Uc0AGaM0c9qKADNGaOaDQAZoo5ooA574jWt1ffD3xPZWVtLcXFxo17FFFEhd5HaBwqqo5JJIAA5NfjzH8CfjkI1H/ClPH4wB/wAyxff/ABqv2nxRj3r2crzmeVxlGEU+a34HDjMDHGNNu1j8Wv8AhRPxy/6Ip4//APCYvv8A41XYfBv4L/GXTPjH4A1LUvhB44tLOz8V6PcXNxP4dvI4oIkvYmeR3aMBVVQSWJwACTxX664PrRj3r058V1ZxcfZrXzZyRyaEWnzsKM0YoxXyZ7J5h8bdJ1bVY9G/svS7y88o3HmfZ4Hl258vGdoOM4P5V5Z/wiXiz/oVtZ/8AJf/AImvqLHvR+NezhM4nhaSoqKdv8z5/HcP08dXlXlNpu3TsrHy7/wiXiz/AKFbWf8AwAl/+Jr1P4JaTq2lR6x/aml3ln5pt9n2iB4t+PMzjcBnGR+den496Me9GLzieLoui4pX/wA7hgeH6eBrxrxm21fp3VgzRmjFGK8Y+gPzD+LXwj+LGpfFbxrqOnfC/wAXXVpdeI9Tngnh0O6eOWNrqQq6MEwykEEEcEEEVyf/AApb4yf9Ek8af+CC7/8AjdfrRj3ox7191S46xFKnGmqMdElu+h+Y4jwxwmIqyquvJczb2XV3PyWb4LfGQqf+LSeNOn/QAu//AI3X6neBre4s/BPh+0u4JIZ4NKtI5YpFKujiFQVYHkEEYINbffrRj3rxs74hq53GEakFHlvt5n0XDXCdHhqVSVKo589t0tLX7eoZozRijFfPH1gZozRj3oxQAZPpRRijHvQAZozRijFABmjNGKMUAGaM0Y96MUAGaM0Y96MUAGTRmjHvRigAzRmjFGKADNGaMUY96ADNGTRijFABmjNGKMUAGTRmjHvRigAzRmjHFGPegAzRmjFGPegAzRmjFGOKADNGaMe9GKADmijaKKAP/9k=";
+const LOGO_URL = "https://mcusercontent.com/20beb436c155b831599459e50/images/012f476c-3d44-7bcd-194e-483c9fc49071.png";
+const WD = {"n":[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584,556,556,278,222,556,333,1000,556,556,333,1000,667,333,1000,278,611,278,278,222,222,333,333,350,556,1000,333,1000,500,333,944,278,500,667,278,333,556,556,556,556,260,556,333,737,370,556,584,333,737,552,400,549,333,333,333,576,537,333,333,333,365,556,834,834,834,611,667,667,667,667,667,667,1000,722,667,667,667,667,278,278,278,278,722,722,778,778,778,778,778,584,778,722,722,722,722,667,667,611,556,556,556,556,556,556,889,500,556,556,556,556,278,278,278,278,556,556,556,556,556,556,556,549,611,556,556,556,556,500,556,500],"b":[278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584,556,556,278,278,556,500,1000,556,556,333,1000,667,333,1000,278,611,278,278,278,278,500,500,350,556,1000,333,1000,556,333,944,278,500,667,278,333,556,556,556,556,280,556,333,737,370,556,584,333,737,552,400,549,333,333,333,576,556,333,333,333,365,556,834,834,834,611,722,722,722,722,722,722,1000,722,667,667,667,667,278,278,278,278,722,722,778,778,778,778,778,584,778,722,722,722,722,667,667,611,556,556,556,556,556,556,889,556,556,556,556,556,278,278,278,278,611,611,611,611,611,611,611,549,611,611,611,611,611,556,611,556]}; // tekenbreedtes Helvetica (normaal/vet) voor de PDF
+const CGA = {
+  naam: "Stichting Contactgroep Automatisering",
+  adres: "De Wel 14-16, 3871 MV Hoevelaken", post: "Postbus 44, 3870 CA Hoevelaken",
+  kaart: "https://www.google.com/maps/place/Contactgroep+Automatisering/@52.1668573,5.4656206,15z",
+  tel: "033 - 258 04 60", mail: "secretariaat@contactgroepautomatisering.nl", kvk: "67863094",
+  web: "https://www.contactgroepautomatisering.nl",
+  aanmelden: "https://contactgroepautomatisering.us5.list-manage.com/subscribe?u=20beb436c155b831599459e50&id=1c1a3e21a4",
+  sites: [["www.vipcongres.nl", "https://www.vipcongres.nl"], ["www.pitchstraat.nl", "https://www.pitchstraat.nl"], ["www.serviceproviderscongres.nl", "https://www.serviceproviderscongres.nl"]],
+  slot: "CGA Signalen is een initiatief van de Stichting Contactgroep Automatisering, CGA, en is bedoeld om aanbieders van advies- en bemiddelingssoftware kort te attenderen op voor hen mogelijk relevante ontwikkelingen."
+};
+const MAANDEN = ["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"];
+
+/* ============ Toestand (alleen in het geheugen, geen localStorage) ============ */
+const DATA = JSON.parse(document.getElementById("cga-data").textContent || "{}");
+let volgnr = 0;
+const state = {
+  items: [],
+  nr: "", jaar: String(new Date().getFullYear()),
+  onderwerp: "Ontwikkelingen digitalisering, toezicht en cybersecurity",
+  intro: "In deze editie leest u over de meest recente ontwikkelingen op het gebied van digitalisering, automatisering, toezicht en cybersecurity binnen de financiële en publieke sector. Alle artikelen zijn maximaal drie maanden oud en speciaal geselecteerd voor u.",
+  deel: true, beeld: false
+};
+(DATA.artikelen || []).forEach(a => state.items.push({uid: ++volgnr, groep: "nieuws", gekozen: false, open: false, bron: a.bron, site: a.site, titel: a.titel, samenvatting: a.samenvatting, url: a.url, beeld: a.beeld || "", datum: a.datum || "", labels: a.labels || []}));
+(DATA.cga || []).forEach(a => state.items.push({uid: ++volgnr, groep: "cga", gekozen: false, open: false, bron: a.naam, site: a.url, titel: a.titel || a.naam, samenvatting: a.samenvatting || "", url: a.url, beeld: a.beeld || "", datum: "", labels: []}));
+
+/* ============ Hulpfuncties ============ */
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const veilig = u => /^https?:\/\//i.test(String(u || "").trim()) ? String(u).trim() : "";
+const datumNL = iso => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(iso || ""); return m ? `${+m[3]} ${MAANDEN[+m[2]-1]} ${m[1]}` : ""; };
+const vandaagNL = () => { const d = new Date(); return `${d.getDate()} ${MAANDEN[d.getMonth()]} ${d.getFullYear()}`; };
+const deelLinks = (url, titel) => ({
+  li: "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url),
+  fb: "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url),
+  wa: "https://wa.me/?text=" + encodeURIComponent(titel + " " + url)
+});
+const ICOON = {
+  li: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.05c.53-1 1.83-1.75 3.65-1.75 3.9 0 4.5 2.4 4.5 5.6v5.65h-4v-5c0-1.2 0-2.75-1.7-2.75s-1.95 1.3-1.95 2.65v5.1h-4v-11z"/></svg>',
+  fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5H16l.5-3.25h-3V8.3c0-.9.3-1.55 1.6-1.55h1.6V3.85c-.3-.05-1.25-.1-2.35-.1-2.35 0-3.85 1.4-3.85 4v2.5H8v3.25h2.5V21h3z"/></svg>',
+  wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.75 13.6L3 21l4.55-1.2A9 9 0 1 0 12 3zm0 1.7a7.3 7.3 0 1 1-3.75 13.55l-.3-.15-2.55.65.7-2.45-.2-.3A7.3 7.3 0 0 1 12 4.7zM8.9 7.9c-.2 0-.45 0-.65.3-.25.3-.9.85-.9 2.1s.9 2.45 1.05 2.6c.1.2 1.75 2.8 4.35 3.8 2.15.85 2.6.7 3.05.65.5-.05 1.5-.6 1.7-1.2.2-.6.2-1.1.15-1.2-.05-.1-.25-.2-.5-.3l-1.75-.85c-.25-.1-.4-.15-.6.15l-.8 1c-.15.15-.3.2-.55.05-.25-.1-1.1-.4-2.05-1.3-.75-.65-1.25-1.5-1.4-1.75-.15-.25 0-.4.1-.5l.4-.45c.1-.15.15-.25.25-.4.1-.2.05-.3 0-.45l-.8-1.9c-.2-.45-.4-.4-.55-.4l-.5.05z"/></svg>'
+};
+function meld(t, fout) { const m = $("melding"); m.textContent = t; m.className = "melding" + (fout ? " fout" : ""); }
+function bestandsnaam(ext) { return `CGA-Signalen-${state.nr ? state.nr + "-" : ""}${state.jaar || ""}`.replace(/-$/, "") + "." + ext; }
+function download(inhoud, naam, type) {
+  const blob = inhoud instanceof Blob ? inhoud : new Blob([inhoud], {type});
+  const url = URL.createObjectURL(blob), a = document.createElement("a");
+  a.href = url; a.download = naam; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+  meld(naam + " is gedownload.");
+}
+function b64bytes(b64) { const s = atob(b64), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return u; }
+
+/* ============ Model van de nieuwsbrief ============ */
+function model() {
+  const titel = "CGA Signalen" + (state.nr ? " " + state.nr : "") + (state.jaar ? " – " + state.jaar : "");
+  return {
+    titel, onderwerp: state.onderwerp.trim(), datum: vandaagNL(), intro: state.intro.trim(),
+    kop: "Nieuwsbrief " + titel + (state.onderwerp.trim() ? " | " + state.onderwerp.trim() : ""),
+    items: state.items.filter(i => i.gekozen && i.titel.trim()).map(i => ({bron: i.bron.trim(), titel: i.titel.trim(), samenvatting: i.samenvatting.trim(), url: veilig(i.url), beeld: veilig(i.beeld)}))
+  };
+}
+const kopregel = i => (i.bron ? i.bron + " – " : "") + i.titel;
+
+/* ============ Lijst met kaarten ============ */
+function kaartHTML(i, nr) {
+  const url = veilig(i.url), d = url ? deelLinks(url, i.titel) : null, site = veilig(i.site);
+  const fav = site ? `<img src="${esc(new URL("/favicon.ico", site).href)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
+  return `<article class="kaart${i.gekozen ? " gekozen" : ""}" data-uid="${i.uid}">
+    <input type="checkbox" data-a="kies" ${i.gekozen ? "checked" : ""} aria-label="Opnemen in nieuwsbrief: ${esc(i.titel)}">
+    <div>
+      <div class="meta">${i.gekozen ? `<span class="nr">${nr}</span>` : ""}<span class="fav">${fav || esc((i.bron || "?")[0])}</span><span class="bron">${esc(i.bron)}</span>${i.datum ? `<span>${esc(datumNL(i.datum))}</span>` : ""}${i.labels.map(l => `<span class="label">${esc(l)}</span>`).join("")}</div>
+      <h3>${esc(i.titel) || "<em>Nog geen titel</em>"}</h3>
+      <p class="sam">${esc(i.samenvatting)}</p>
+      <div class="acties">
+        ${url ? `<a class="knop klein" href="${esc(url)}" target="_blank" rel="noopener">Artikel openen</a>` : ""}
+        <button type="button" class="klein" data-a="bewerk">${i.open ? "Sluiten" : "Bewerken"}</button>
+        <button type="button" class="klein" data-a="op" aria-label="Omhoog">↑</button>
+        <button type="button" class="klein" data-a="neer" aria-label="Omlaag">↓</button>
+        ${i.groep === "eigen" ? `<button type="button" class="klein" data-a="weg">Verwijderen</button>` : ""}
+        ${d ? `<span class="deel"><a class="li" href="${esc(d.li)}" target="_blank" rel="noopener" title="Delen op LinkedIn" aria-label="Delen op LinkedIn">${ICOON.li}</a><a class="fb" href="${esc(d.fb)}" target="_blank" rel="noopener" title="Delen op Facebook" aria-label="Delen op Facebook">${ICOON.fb}</a><a class="wa" href="${esc(d.wa)}" target="_blank" rel="noopener" title="Delen via WhatsApp" aria-label="Delen via WhatsApp">${ICOON.wa}</a></span>` : ""}
+      </div>
+    </div>
+    ${veilig(i.beeld) ? `<img class="thumb" src="${esc(veilig(i.beeld))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "<span></span>"}
+    ${i.open ? `<div class="bewerk">
+      <label class="veld">Bron<input type="text" data-f="bron" value="${esc(i.bron)}"></label>
+      <label class="veld">Titel<input type="text" data-f="titel" value="${esc(i.titel)}"></label>
+      <label class="veld">Samenvatting (2–3 zinnen, sluit af met wat het betekent voor IT en automatisering)<textarea data-f="samenvatting">${esc(i.samenvatting)}</textarea></label>
+      <label class="veld">Link<input type="url" data-f="url" value="${esc(i.url)}" placeholder="https://"></label>
+    </div>` : ""}
+  </article>`;
+}
+function tekenLijst() {
+  const groepen = [["nieuws", "Nieuwe artikelen"], ["cga", "Van de CGA"], ["eigen", "Eigen artikelen"]];
+  let nr = 0, html = "";
+  const nrs = new Map(); state.items.forEach(i => { if (i.gekozen) nrs.set(i.uid, ++nr); });
+  if (!(DATA.artikelen || []).length) html += `<div class="leeg">Er is nog geen artikelselectie. Start in GitHub de workflow <strong>Verzamel artikelen</strong> (Actions → Run workflow) of draai <code>python3 scripts/verzamel.py --forceer</code>.</div>`;
+  for (const [g, naam] of groepen) {
+    const rij = state.items.filter(i => i.groep === g);
+    if (rij.length) html += `<div class="groep">${naam}</div>` + rij.map(i => kaartHTML(i, nrs.get(i.uid))).join("");
+  }
+  $("lijst").innerHTML = html;
+  $("teller").textContent = `${nr} van ${state.items.length} gekozen`;
+  ["d-pdf", "d-word", "d-mc", "d-kopie", "d-print"].forEach(id => $(id).disabled = nr === 0);
+}
+function vind(el) { const k = el.closest(".kaart"); return k ? state.items.find(i => i.uid === +k.dataset.uid) : null; }
+$("lijst").addEventListener("click", e => {
+  const a = e.target.closest("[data-a]"); if (!a) return;
+  const i = vind(a); if (!i) return;
+  const act = a.dataset.a, idx = state.items.indexOf(i);
+  if (act === "kies") i.gekozen = a.checked;
+  else if (act === "bewerk") i.open = !i.open;
+  else if (act === "weg") state.items.splice(idx, 1);
+  else if (act === "op" || act === "neer") {
+    const stap = act === "op" ? -1 : 1; let j = idx + stap;
+    while (j >= 0 && j < state.items.length && state.items[j].groep !== i.groep) j += stap;
+    if (j < 0 || j >= state.items.length) return;
+    [state.items[idx], state.items[j]] = [state.items[j], state.items[idx]];
+  }
+  tekenLijst(); tekenVoorbeeld();
+});
+$("lijst").addEventListener("input", e => {
+  const f = e.target.dataset.f; if (!f) return;
+  const i = vind(e.target); if (!i) return;
+  i[f] = e.target.value;
+  const k = e.target.closest(".kaart");
+  if (f === "titel") k.querySelector("h3").textContent = i.titel;
+  if (f === "samenvatting") k.querySelector("p.sam").textContent = i.samenvatting;
+  if (f === "bron") k.querySelector(".bron").textContent = i.bron;
+  tekenVoorbeeld();
+});
+$("top10").onclick = () => { let n = 0; state.items.forEach(i => { i.gekozen = i.groep === "nieuws" ? n++ < 10 : i.gekozen; }); tekenLijst(); tekenVoorbeeld(); };
+$("niets").onclick = () => { state.items.forEach(i => i.gekozen = false); tekenLijst(); tekenVoorbeeld(); };
+$("eigen").onclick = () => { state.items.push({uid: ++volgnr, groep: "eigen", gekozen: true, open: true, bron: "CGA", site: CGA.web, titel: "", samenvatting: "", url: "", beeld: "", datum: "", labels: []}); tekenLijst(); tekenVoorbeeld(); const k = $("lijst").querySelector(`[data-uid="${volgnr}"] [data-f=titel]`); if (k) k.focus(); };
+
+[["f-nr", "nr"], ["f-jaar", "jaar"], ["f-onderwerp", "onderwerp"], ["f-intro", "intro"]].forEach(([id, k]) => { $(id).value = state[k]; $(id).addEventListener("input", e => { state[k] = e.target.value; tekenVoorbeeld(); }); });
+[["f-deel", "deel"], ["f-beeld", "beeld"]].forEach(([id, k]) => { $(id).checked = state[k]; $(id).addEventListener("change", e => { state[k] = e.target.checked; tekenVoorbeeld(); }); });
+
+/* ============ Mailchimp-HTML (tabellen + inline stijl, geschikt voor 'Plak je code') ============ */
+function mailchimpHTML(voorbeeld) {
+  const m = model(), F = "font-family:Helvetica,Arial,sans-serif;";
+  const tag = (t, alt) => voorbeeld ? alt : t;
+  const deel = i => { if (!state.deel || !i.url) return ""; const d = deelLinks(i.url, i.titel); const s = `${F}font-size:12px;color:#005ea9;text-decoration:underline;`;
+    return `<p style="margin:10px 0 0;${F}font-size:12px;line-height:18px;color:#707070;">Delen: <a href="${esc(d.li)}" target="_blank" style="${s}">LinkedIn</a> &nbsp;|&nbsp; <a href="${esc(d.fb)}" target="_blank" style="${s}">Facebook</a> &nbsp;|&nbsp; <a href="${esc(d.wa)}" target="_blank" style="${s}">WhatsApp</a></p>`; };
+  const art = i => `<tr><td style="padding:22px 30px 0 30px;">
+<h2 style="margin:0 0 8px;${F}font-size:18px;line-height:24px;font-weight:bold;color:#005ea9;">${esc(kopregel(i))}</h2>
+${state.beeld && i.beeld ? `<img src="${esc(i.beeld)}" alt="" width="540" style="display:block;width:100%;max-width:540px;height:auto;border:0;margin:0 0 10px;border-radius:4px;">` : ""}
+<p style="margin:0;${F}font-size:15px;line-height:23px;color:#202020;">${esc(i.samenvatting)}</p>
+${i.url ? `<p style="margin:10px 0 0;${F}font-size:15px;line-height:23px;"><a href="${esc(i.url)}" target="_blank" style="color:#005ea9;font-weight:bold;text-decoration:underline;">Lees meer</a></p>` : ""}
+${deel(i)}
+</td></tr>
+<tr><td style="padding:22px 30px 0 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #d6e2ec;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>`;
+  const wit = `${F}font-size:13px;line-height:20px;color:#ffffff;`, wl = "color:#ffffff;text-decoration:underline;";
+  return `<!DOCTYPE html>
+<html lang="nl" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>${tag("*|MC:SUBJECT|*", esc(m.kop))}</title>
+<style>body{margin:0;padding:0;background-color:#f4f4f4;}table{border-collapse:collapse;}img{border:0;}@media only screen and (max-width:620px){.cga-container{width:100% !important;}}</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f4f4;">
+<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">${esc(m.onderwerp || m.titel)}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f4f4;"><tr><td align="center" style="padding:20px 10px;">
+<table role="presentation" class="cga-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;">
+<tr><td align="center" style="padding:10px 30px;${F}font-size:12px;line-height:18px;color:#707070;background-color:#f4f4f4;"><a href="${tag("*|ARCHIVE|*", "#")}" style="color:#707070;text-decoration:underline;">Bekijk deze brief in uw browser</a></td></tr>
+<tr><td style="padding:26px 30px 18px 30px;"><a href="${CGA.web}" target="_blank"><img src="${LOGO_URL}" alt="Contactgroep Automatisering" width="230" style="display:block;width:230px;max-width:100%;height:auto;border:0;"></a></td></tr>
+<tr><td style="background-color:#005ea9;padding:18px 30px;">
+<h1 style="margin:0;${F}font-size:26px;line-height:32px;font-weight:bold;color:#ffffff;">${esc(m.titel)}</h1>
+${m.onderwerp ? `<p style="margin:4px 0 0;${F}font-size:15px;line-height:22px;color:#ffffff;">${esc(m.onderwerp)}</p>` : ""}
+</td></tr>
+${m.intro ? `<tr><td style="padding:24px 30px 0 30px;"><p style="margin:0;${F}font-size:15px;line-height:23px;color:#202020;">${esc(m.intro)}</p></td></tr>
+<tr><td style="padding:22px 30px 0 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:2px solid #26abe2;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>` : ""}
+${m.items.map(art).join("\n")}
+<tr><td style="padding:22px 30px 26px 30px;"><p style="margin:0;${F}font-size:13px;line-height:20px;font-style:italic;color:#404040;">${esc(CGA.slot)}</p>
+<p style="margin:12px 0 0;${F}font-size:13px;line-height:20px;color:#404040;">Nog geen abonnee? <a href="${esc(CGA.aanmelden)}" target="_blank" style="color:#005ea9;font-weight:bold;text-decoration:underline;">Meld u aan voor CGA Signalen</a></p></td></tr>
+<tr><td style="background-color:#16438b;padding:22px 30px;">
+<p style="margin:0;${wit}"><strong>${esc(CGA.naam)}</strong><br>Bezoekadres: <a href="${esc(CGA.kaart)}" target="_blank" style="${wl}">${esc(CGA.adres)}</a><br>Postadres: ${esc(CGA.post)}<br>Telefoon: ${esc(CGA.tel)}<br>E-mail: <a href="mailto:${CGA.mail}" style="${wl}">${CGA.mail}</a><br>Web: <a href="${CGA.web}" target="_blank" style="${wl}">www.contactgroepautomatisering.nl</a><br>KVK: ${CGA.kvk}</p>
+<p style="margin:12px 0 0;${wit}">${CGA.sites.map(s => `<a href="${s[1]}" target="_blank" style="${wl}">${s[0]}</a>`).join(" &nbsp;|&nbsp; ")}</p>
+</td></tr>
+<tr><td align="center" style="padding:14px 30px;${F}font-size:12px;line-height:18px;color:#707070;background-color:#f4f4f4;">${voorbeeld ? "Afmelden · Voorkeuren aanpassen" : `<a href="*|UNSUB|*" style="color:#707070;text-decoration:underline;">Afmelden</a> &nbsp;|&nbsp; <a href="*|UPDATE_PROFILE|*" style="color:#707070;text-decoration:underline;">Voorkeuren aanpassen</a><br>*|LIST:ADDRESSLINE|* *|REWARDS|*`}</td></tr>
+</table>
+</td></tr></table>
+</body>
+</html>`;
+}
+let wacht;
+function tekenVoorbeeld() {
+  clearTimeout(wacht);
+  wacht = setTimeout(() => {
+    const m = model();
+    $("voorbeeld").srcdoc = m.items.length ? mailchimpHTML(true).replace("<head>", '<head><base target="_blank">') : '<body style="font-family:Arial,sans-serif;color:#5c6670;padding:30px;text-align:center">Kies links één of meer artikelen om het voorbeeld te zien.</body>';
+  }, 150);
+}
+
+/* ============ PDF (zelf opgebouwd, geen externe bibliotheek) ============ */
+const CP1252 = {0x20AC:0x80,0x201A:0x82,0x0192:0x83,0x201E:0x84,0x2026:0x85,0x2020:0x86,0x2021:0x87,0x02C6:0x88,0x2030:0x89,0x0160:0x8A,0x2039:0x8B,0x0152:0x8C,0x017D:0x8E,0x2018:0x91,0x2019:0x92,0x201C:0x93,0x201D:0x94,0x2022:0x95,0x2013:0x96,0x2014:0x97,0x02DC:0x98,0x2122:0x99,0x0161:0x9A,0x203A:0x9B,0x0153:0x9C,0x017E:0x9E,0x0178:0x9F};
+function ansi(s) {
+  const uit = [];
+  for (const ch of String(s).normalize("NFC")) {
+    const c = ch.codePointAt(0);
+    if (c === 0x00A0 || c === 0x202F || c === 0x2009) uit.push(32);
+    else if (c === 0x2011 || c === 0x2010) uit.push(45);
+    else if (c >= 32 && c < 127 || c >= 0xA1 && c <= 0xFF) uit.push(c);
+    else if (CP1252[c]) uit.push(CP1252[c]);
+    else if (c > 127) uit.push(63);
+  }
+  return uit;
+}
+function maakPDF() {
+  const m = model(), W = 595.28, H = 841.89, M = 56, CW = W - 2 * M, ONDER = M + 26;
+  const NAVY = "0.086 0.263 0.545", BLAUW = "0 0.369 0.663", TEKST = "0.125 0.125 0.125", GRIJS = "0.4 0.4 0.4";
+  const hex = b => b.map(x => x.toString(16).padStart(2, "0")).join("");
+  const breed = (s, f, sz) => ansi(s).reduce((a, b) => a + WD[f][b - 32], 0) * sz / 1000;
+  const paginas = []; let p, y;
+  const nieuw = () => { p = {ops: [], links: []}; paginas.push(p); y = H - M; };
+  const breek = (s, f, sz, max) => {
+    const regels = []; let r = "";
+    for (let w of String(s).split(/\s+/).filter(Boolean)) {
+      while (breed(w, f, sz) > max) { let n = w.length; while (n > 1 && breed(w.slice(0, n), f, sz) > max) n--; if (r) { regels.push(r); r = ""; } regels.push(w.slice(0, n)); w = w.slice(n); }
+      const t = r ? r + " " + w : w;
+      if (breed(t, f, sz) <= max) r = t; else { regels.push(r); r = w; }
+    }
+    if (r) regels.push(r);
+    return regels;
+  };
+  const zet = (s, f, sz, kleur, x, yy) => p.ops.push(`BT /${f === "b" ? "F2" : "F1"} ${sz} Tf ${kleur} rg ${x.toFixed(2)} ${yy.toFixed(2)} Td <${hex(ansi(s))}> Tj ET`);
+  const alinea = (s, f, sz, kleur, lead, link) => {
+    for (const r of breek(s, f, sz, CW)) {
+      if (y - lead < ONDER) nieuw();
+      y -= lead; zet(r, f, sz, kleur, M, y);
+      if (link) { const w = breed(r, f, sz); p.ops.push(`${kleur} RG 0.6 w ${M} ${(y - 1.6).toFixed(2)} m ${(M + w).toFixed(2)} ${(y - 1.6).toFixed(2)} l S`); p.links.push([M, y - 3, M + w, y + sz, link]); }
+    }
+  };
+  const lijn = (kleur, dikte) => { y -= 12; p.ops.push(`${kleur} RG ${dikte} w ${M} ${y.toFixed(2)} m ${(W - M).toFixed(2)} ${y.toFixed(2)} l S`); };
+
+  nieuw();
+  const lw = 150, lh = lw * 125 / 402;
+  p.ops.push(`q ${lw} 0 0 ${lh.toFixed(2)} ${M} ${(y - lh).toFixed(2)} cm /Im1 Do Q`); p.links.push([M, y - lh, M + lw, y, CGA.web]);
+  y -= lh + 14;
+  alinea(m.titel, "b", 22, NAVY, 26);
+  if (m.onderwerp) alinea(m.onderwerp, "n", 12, BLAUW, 17);
+  alinea(m.datum, "n", 9.5, GRIJS, 15);
+  lijn("0.149 0.671 0.886", 1.5); y -= 4;
+  if (m.intro) { alinea(m.intro, "n", 10.5, TEKST, 15); y -= 6; }
+  for (const i of m.items) {
+    const kop = breek(kopregel(i), "b", 12.5, CW);
+    if (y - (kop.length * 17 + 14 + 3 * 15) < ONDER) nieuw();
+    y -= 12; alinea(kopregel(i), "b", 12.5, BLAUW, 17); y -= 1;
+    if (i.samenvatting) alinea(i.samenvatting, "n", 10.5, TEKST, 15);
+    if (i.url) { y -= 2; alinea("Lees meer: " + i.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "").slice(0, 78), "n", 9.5, BLAUW, 14, i.url); }
+  }
+  if (y - 150 < ONDER) nieuw();
+  y -= 8; lijn("0.84 0.886 0.925", 0.8); y -= 2;
+  alinea(CGA.slot, "n", 9.5, GRIJS, 13.5); y -= 6;
+  alinea(CGA.naam, "b", 9.5, NAVY, 13.5);
+  alinea(`${CGA.adres} · ${CGA.post}`, "n", 9.5, TEKST, 13.5);
+  alinea(`Telefoon ${CGA.tel} · ${CGA.mail} · KVK ${CGA.kvk}`, "n", 9.5, TEKST, 13.5);
+  alinea("www.contactgroepautomatisering.nl", "n", 9.5, BLAUW, 13.5, CGA.web);
+  alinea("Aanmelden voor CGA Signalen", "n", 9.5, BLAUW, 13.5, CGA.aanmelden);
+  paginas.forEach((pg, n) => { p = pg; zet(`${m.titel}  ·  pagina ${n + 1} van ${paginas.length}`, "n", 8, GRIJS, M, M - 6); p.ops.push(`0.84 0.886 0.925 RG 0.6 w ${M} ${M + 6} m ${(W - M).toFixed(2)} ${M + 6} l S`); });
+
+  // objecten samenstellen
+  const jpg = b64bytes(LOGO_JPG_B64), te = new TextEncoder(), obj = [];
+  const voeg = d => { obj.push(d); return obj.length; };
+  const pdfTekst = s => "(" + String(s).replace(/[^\x20-\x7e]/g, c => encodeURI(c)).replace(/[\\()]/g, "\\$&") + ")";
+  voeg(null); voeg(null); // 1 catalogus, 2 pagina-overzicht
+  const f1 = voeg("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>");
+  const f2 = voeg("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>");
+  const im = voeg({dict: "/Type /XObject /Subtype /Image /Width 402 /Height 125 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode", data: jpg});
+  const kids = [];
+  for (const pg of paginas) {
+    const inhoud = voeg({dict: "", data: te.encode(pg.ops.join("\n"))});
+    const annots = pg.links.map(l => voeg(`<< /Type /Annot /Subtype /Link /Rect [${l.slice(0, 4).map(v => v.toFixed(2)).join(" ")}] /Border [0 0 0] /A << /S /URI /URI ${pdfTekst(l[4])} >> >>`));
+    kids.push(voeg(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /Font << /F1 ${f1} 0 R /F2 ${f2} 0 R >> /XObject << /Im1 ${im} 0 R >> >> /Contents ${inhoud} 0 R /Annots [${annots.map(a => a + " 0 R").join(" ")}] >>`));
+  }
+  obj[0] = "<< /Type /Catalog /Pages 2 0 R /Lang (nl-NL) >>";
+  obj[1] = `<< /Type /Pages /Kids [${kids.map(k => k + " 0 R").join(" ")}] /Count ${kids.length} >>`;
+  const info = voeg(`<< /Title ${pdfTekst(ansi(m.kop).map(b => b < 127 ? String.fromCharCode(b) : "-").join(""))} /Author (Stichting Contactgroep Automatisering) /Creator (CGA Signalen redactietool) >>`);
+  const delen = []; let lengte = 0; const offsets = [];
+  const schrijf = x => { const b = typeof x === "string" ? te.encode(x) : x; delen.push(b); lengte += b.length; };
+  schrijf("%PDF-1.4\n%âãÏÓ\n");
+  obj.forEach((o, n) => {
+    offsets.push(lengte); schrijf(`${n + 1} 0 obj\n`);
+    if (typeof o === "string") schrijf(o + "\n");
+    else { schrijf(`<< ${o.dict} /Length ${o.data.length} >>\nstream\n`); schrijf(o.data); schrijf("\nendstream\n"); }
+    schrijf("endobj\n");
+  });
+  const xref = lengte;
+  schrijf(`xref\n0 ${obj.length + 1}\n0000000000 65535 f \n` + offsets.map(o => String(o).padStart(10, "0") + " 00000 n \n").join(""));
+  schrijf(`trailer\n<< /Size ${obj.length + 1} /Root 1 0 R /Info ${info} 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+  return new Blob(delen, {type: "application/pdf"});
+}
+
+/* ============ Word (.docx: zelf opgebouwd zip-bestand, geen externe bibliotheek) ============ */
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(b) { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+function zip(bestanden) {
+  const te = new TextEncoder(), delen = [], centraal = []; let pos = 0;
+  const d = new Date(), tijd = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1), dag = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+  for (const [naam, inhoud] of bestanden) {
+    const n = te.encode(naam), data = typeof inhoud === "string" ? te.encode(inhoud) : inhoud, crc = crc32(data);
+    const kop = new DataView(new ArrayBuffer(30));
+    kop.setUint32(0, 0x04034b50, true); kop.setUint16(4, 20, true); kop.setUint16(6, 0x0800, true); kop.setUint16(8, 0, true); kop.setUint16(10, tijd, true); kop.setUint16(12, dag, true);
+    kop.setUint32(14, crc, true); kop.setUint32(18, data.length, true); kop.setUint32(22, data.length, true); kop.setUint16(26, n.length, true); kop.setUint16(28, 0, true);
+    const c = new DataView(new ArrayBuffer(46));
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x0800, true); c.setUint16(10, 0, true); c.setUint16(12, tijd, true); c.setUint16(14, dag, true);
+    c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, n.length, true); c.setUint32(42, pos, true);
+    centraal.push(new Uint8Array(c.buffer), n);
+    delen.push(new Uint8Array(kop.buffer), n, data); pos += 30 + n.length + data.length;
+  }
+  const cLen = centraal.reduce((a, b) => a + b.length, 0), eind = new DataView(new ArrayBuffer(22));
+  eind.setUint32(0, 0x06054b50, true); eind.setUint16(8, bestanden.length, true); eind.setUint16(10, bestanden.length, true); eind.setUint32(12, cLen, true); eind.setUint32(16, pos, true);
+  return new Blob([...delen, ...centraal, new Uint8Array(eind.buffer)], {type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document"});
+}
+function maakDOCX() {
+  const m = model(), x = s => esc(s).replace(/&#39;/g, "&apos;"), rels = [];
+  const rel = url => { rels.push(url); return "rId" + (rels.length + 1); };
+  const run = (t, o = {}) => `<w:r><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial"/>${o.b ? "<w:b/>" : ""}${o.i ? "<w:i/>" : ""}${o.u ? '<w:u w:val="single"/>' : ""}<w:color w:val="${o.kleur || "202020"}"/><w:sz w:val="${(o.pt || 10.5) * 2}"/><w:szCs w:val="${(o.pt || 10.5) * 2}"/></w:rPr><w:t xml:space="preserve">${x(t)}</w:t></w:r>`;
+  const par = (inhoud, o = {}) => `<w:p><w:pPr>${o.bij ? "<w:keepNext/>" : ""}<w:spacing w:before="${o.voor || 0}" w:after="${o.na == null ? 120 : o.na}" w:line="${o.lijn || 276}" w:lineRule="auto"/>${o.rand ? `<w:pBdr><w:bottom w:val="single" w:sz="${o.rand[1]}" w:space="6" w:color="${o.rand[0]}"/></w:pBdr>` : ""}</w:pPr>${inhoud}</w:p>`;
+  const link = (url, t, o = {}) => `<w:hyperlink r:id="${rel(url)}" w:history="1">${run(t, {kleur: "005EA9", u: true, ...o})}</w:hyperlink>`;
+  const cx = 1905000, cy = Math.round(cx * 125 / 402);
+  const logo = `<w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="1" name="Logo" descr="Contactgroep Automatisering"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="1" name="logo.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rId1"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r>`;
+  let b = par(logo, {na: 200});
+  b += par(run(m.titel, {b: true, pt: 22, kleur: "16438B"}), {na: 40});
+  if (m.onderwerp) b += par(run(m.onderwerp, {pt: 12, kleur: "005EA9"}), {na: 40});
+  b += par(run(m.datum, {pt: 9.5, kleur: "666666"}), {na: 200, rand: ["26ABE2", 12]});
+  if (m.intro) b += par(run(m.intro), {na: 200});
+  for (const i of m.items) {
+    b += par(run(kopregel(i), {b: true, pt: 12.5, kleur: "005EA9"}), {voor: 200, na: 80, bij: true});
+    if (i.samenvatting) b += par(run(i.samenvatting), {na: 80});
+    if (i.url) b += par(link(i.url, "Lees meer", {b: true}), {na: state.deel ? 40 : 160});
+    if (state.deel && i.url) { const d = deelLinks(i.url, i.titel); b += par(run("Delen: ", {pt: 9, kleur: "666666"}) + link(d.li, "LinkedIn", {pt: 9}) + run("  |  ", {pt: 9, kleur: "666666"}) + link(d.fb, "Facebook", {pt: 9}) + run("  |  ", {pt: 9, kleur: "666666"}) + link(d.wa, "WhatsApp", {pt: 9}), {na: 160}); }
+  }
+  b += par("", {na: 120, rand: ["D6E2EC", 6]});
+  b += par(run(CGA.slot, {i: true, pt: 9.5, kleur: "404040"}), {na: 160});
+  b += par(run(CGA.naam, {b: true, pt: 9.5, kleur: "16438B"}), {na: 0});
+  b += par(run("Bezoekadres: ", {pt: 9.5}) + link(CGA.kaart, CGA.adres, {pt: 9.5}), {na: 0});
+  b += par(run("Postadres: " + CGA.post, {pt: 9.5}), {na: 0});
+  b += par(run("Telefoon: " + CGA.tel + "  ·  E-mail: ", {pt: 9.5}) + link("mailto:" + CGA.mail, CGA.mail, {pt: 9.5}), {na: 0});
+  b += par(run("Web: ", {pt: 9.5}) + link(CGA.web, "www.contactgroepautomatisering.nl", {pt: 9.5}) + run("  ·  KVK: " + CGA.kvk, {pt: 9.5}), {na: 0});
+  b += par(CGA.sites.map((s, n) => (n ? run("  |  ", {pt: 9.5}) : "") + link(s[1], s[0], {pt: 9.5})).join(""), {na: 120});
+  b += par(link(CGA.aanmelden, "Aanmelden voor CGA Signalen", {pt: 9.5, b: true}), {na: 0});
+  const doc = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${b}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
+  return zip([
+    ["[Content_Types].xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/></Types>`],
+    ["_rels/.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="${R}/officeDocument" Target="word/document.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/></Relationships>`],
+    ["docProps/core.xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>${x(m.kop)}</dc:title><dc:creator>Stichting Contactgroep Automatisering</dc:creator><dc:language>nl-NL</dc:language></cp:coreProperties>`],
+    ["word/document.xml", doc],
+    ["word/_rels/document.xml.rels", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="${R}/image" Target="media/logo.png"/>${rels.map((u, n) => `<Relationship Id="rId${n + 2}" Type="${R}/hyperlink" Target="${x(u)}" TargetMode="External"/>`).join("")}</Relationships>`],
+    ["word/media/logo.png", b64bytes(LOGO_PNG_B64)]
+  ]);
+}
+
+/* ============ Knoppen ============ */
+$("d-pdf").onclick = () => download(maakPDF(), bestandsnaam("pdf"));
+$("d-word").onclick = () => download(maakDOCX(), bestandsnaam("docx"));
+$("d-mc").onclick = () => download(mailchimpHTML(false), bestandsnaam("html").replace(".html", "-mailchimp.html"), "text/html;charset=utf-8");
+$("d-kopie").onclick = async () => {
+  const html = mailchimpHTML(false);
+  try { await navigator.clipboard.writeText(html); meld("Mailchimp-HTML staat op het klembord. Plak in Mailchimp via 'Plak je code'."); }
+  catch (e) { const t = document.createElement("textarea"); t.value = html; document.body.appendChild(t); t.select(); const ok = document.execCommand("copy"); t.remove(); meld(ok ? "Mailchimp-HTML staat op het klembord." : "Kopiëren lukt niet in deze browser; gebruik de knop Mailchimp.", !ok); }
+};
+$("d-print").onclick = () => { // altijd via window.open: window.print() werkt niet in een (Google Sites-)iframe
+  const w = window.open("", "_blank");
+  if (!w) { meld("Sta pop-ups toe om af te drukken.", true); return; }
+  w.document.open(); w.document.write(mailchimpHTML(true).replace("</head>", "<style>@media print{body,table{background:#fff !important}}</style></head>")); w.document.close();
+  w.focus(); setTimeout(() => w.print(), 500);
+};
+
+/* ============ Start ============ */
+(function start() {
+  const s = $("status");
+  if (DATA.gegenereerd) s.innerHTML = `Selectie van <strong>${esc(datumNL(DATA.gegenereerd))}</strong><br>Volgende ronde: <strong>${esc(datumNL(DATA.volgende_ronde))}</strong>`;
+  $("bronlijst").innerHTML = (DATA.bronstatus || []).map(b => `<li${b.ok ? "" : ' class="fout"'}>${esc(b.naam)}${b.ok ? "" : " – niet bereikbaar"}</li>`).join("");
+  if (!(DATA.bronstatus || []).length) $("bronnen").hidden = true;
+  tekenLijst(); tekenVoorbeeld();
+})();
+</script>
+</body>
+</html>

@@ -132,29 +132,38 @@ def lees_html(bron, maximum=8):
 def lees_sitemap(bron, maximum=8):
     """Site zonder feed en met een nieuwspagina die in de browser wordt opgebouwd: sitemap gebruiken."""
     doc = haal(bron["url"], maximum=20_000_000)
+    oud = dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc)
     rijen = []
     for blok in re.findall(r"<url>.*?</url>", doc, flags=re.S):
         loc = tekst(veld(blok, "loc"))
         if not re.search(bron["patroon"], loc):
             continue
+        # een jaartal in het pad (…/persbericht-2024/…) zegt meer dan de wijzigingsdatum van de pagina
+        jaren = [int(j) for j in re.findall(r"(?<!\d)(20\d\d)(?!\d)", urllib.parse.urlsplit(loc).path)]
+        if jaren and max(jaren) < (NU - dt.timedelta(days=CONFIG["max_leeftijd_dagen"])).year:
+            continue
         d = datum(tekst(veld(blok, "news:publication_date") or veld(blok, "lastmod")))
         if not d:
             m = re.search(r"/(20\d\d)/(\d\d)/(\d\d)/", loc)
             d = datum("-".join(m.groups())) if m else None
-        rijen.append((d or dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc), schoon_url(loc)))
+        rijen.append((d or oud, schoon_url(loc), tekst(veld(blok, "news:title"))))
     rijen.sort(reverse=True)
     grens = NU - dt.timedelta(days=CONFIG["max_leeftijd_dagen"])
     items = []
-    for d, u in rijen[:maximum]:
-        if d < grens:
+    for d, u, titel in rijen[:bron.get("max_ophalen", maximum)]:
+        if oud < d < grens:
             continue
         try:
             meta = pagina_meta(u)
         except Exception as e:
-            print(f"    overgeslagen {u}: {e}")
-            continue
+            if not bron.get("titel_uit_url"):
+                print(f"    overgeslagen {u}: {e}")
+                continue
+            # de site weigert de artikelpagina: titel uit de sitemap of uit het adres afleiden
+            slug = urllib.parse.unquote(urllib.parse.urlsplit(u).path.rstrip("/").rsplit("/", 1)[-1]).replace("-", " ")
+            meta = {"titel": titel or slug[:1].upper() + slug[1:], "samenvatting": "", "datum": None, "beeld": ""}
         if meta["titel"]:
-            meta["datum"] = meta["datum"] or d
+            meta["datum"] = meta["datum"] or (d if d > oud else None)
             items.append({"url": u, **meta})
     return items
 

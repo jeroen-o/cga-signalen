@@ -61,6 +61,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .deel{display:inline-flex;gap:4px;margin-left:auto}
 .deel a{width:28px;height:28px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none}
 .deel a svg{width:15px;height:15px;fill:#fff}
+.deel button.kop{width:28px;height:28px;padding:0;justify-content:center;border-color:var(--lijn);border-radius:6px}.deel button.kop svg{width:15px;height:15px;fill:none;stroke:var(--blauw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .li{background:#0a66c2}.fb{background:#1877f2}.wa{background:#128c4a}
 .bewerk{grid-column:1/-1;display:grid;gap:8px;border-top:1px dashed var(--lijn);padding-top:10px}
 label.veld{display:grid;gap:3px;font-size:12.5px;color:var(--grijs)}
@@ -192,6 +193,7 @@ const deelLinks = (url, titel) => ({
   wa: "https://wa.me/?text=" + encodeURIComponent(titel + " " + url)
 });
 const ICOON = {
+  link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.4"/><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07l1.33-1.3"/></svg>',
   li: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.05c.53-1 1.83-1.75 3.65-1.75 3.9 0 4.5 2.4 4.5 5.6v5.65h-4v-5c0-1.2 0-2.75-1.7-2.75s-1.95 1.3-1.95 2.65v5.1h-4v-11z"/></svg>',
   fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5H16l.5-3.25h-3V8.3c0-.9.3-1.55 1.6-1.55h1.6V3.85c-.3-.05-1.25-.1-2.35-.1-2.35 0-3.85 1.4-3.85 4v2.5H8v3.25h2.5V21h3z"/></svg>',
   wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.75 13.6L3 21l4.55-1.2A9 9 0 1 0 12 3zm0 1.7a7.3 7.3 0 1 1-3.75 13.55l-.3-.15-2.55.65.7-2.45-.2-.3A7.3 7.3 0 0 1 12 4.7zM8.9 7.9c-.2 0-.45 0-.65.3-.25.3-.9.85-.9 2.1s.9 2.45 1.05 2.6c.1.2 1.75 2.8 4.35 3.8 2.15.85 2.6.7 3.05.65.5-.05 1.5-.6 1.7-1.2.2-.6.2-1.1.15-1.2-.05-.1-.25-.2-.5-.3l-1.75-.85c-.25-.1-.4-.15-.6.15l-.8 1c-.15.15-.3.2-.55.05-.25-.1-1.1-.4-2.05-1.3-.75-.65-1.25-1.5-1.4-1.75-.15-.25 0-.4.1-.5l.4-.45c.1-.15.15-.25.25-.4.1-.2.05-.3 0-.45l-.8-1.9c-.2-.45-.4-.4-.55-.4l-.5.05z"/></svg>'
@@ -234,7 +236,7 @@ function kaartHTML(i, nr) {
         <button type="button" class="klein" data-a="op" aria-label="Omhoog">↑</button>
         <button type="button" class="klein" data-a="neer" aria-label="Omlaag">↓</button>
         ${i.groep === "eigen" ? `<button type="button" class="klein" data-a="weg">Verwijderen</button>` : ""}
-        ${d ? `<span class="deel"><a class="li" href="${esc(d.li)}" target="_blank" rel="noopener" title="Delen op LinkedIn" aria-label="Delen op LinkedIn">${ICOON.li}</a><a class="fb" href="${esc(d.fb)}" target="_blank" rel="noopener" title="Delen op Facebook" aria-label="Delen op Facebook">${ICOON.fb}</a><a class="wa" href="${esc(d.wa)}" target="_blank" rel="noopener" title="Delen via WhatsApp" aria-label="Delen via WhatsApp">${ICOON.wa}</a></span>` : ""}
+        ${d ? `<span class="deel"><a class="li" href="${esc(d.li)}" target="_blank" rel="noopener" title="Delen op LinkedIn" aria-label="Delen op LinkedIn">${ICOON.li}</a><a class="fb" href="${esc(d.fb)}" target="_blank" rel="noopener" title="Delen op Facebook" aria-label="Delen op Facebook">${ICOON.fb}</a><a class="wa" href="${esc(d.wa)}" target="_blank" rel="noopener" title="Delen via WhatsApp" aria-label="Delen via WhatsApp">${ICOON.wa}</a><button type="button" class="kop" data-a="link" title="Link kopiëren" aria-label="Link kopiëren">${ICOON.link}</button></span>` : ""}
       </div>
     </div>
     ${plaat(i) ? `<img class="thumb" src="${esc(plaat(i))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "<span></span>"}
@@ -267,6 +269,7 @@ $("lijst").addEventListener("click", e => {
   const i = vind(a); if (!i) return;
   const act = a.dataset.a, idx = state.items.indexOf(i);
   if (act === "foto") return; // bestandskiezer: afhandeling in het change-event
+  if (act === "link") { const u = veilig(i.url); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => meld("Link gekopieerd: " + u), () => { const t = document.createElement("textarea"); t.value = u; document.body.appendChild(t); t.select(); const ok = document.execCommand("copy"); t.remove(); meld(ok ? "Link gekopieerd: " + u : "Kopiëren lukt niet in deze browser.", !ok); }); return; }
   if (act === "kies") i.gekozen = a.checked;
   else if (act === "fotoweg") { i.foto = ""; i.fotoB = i.fotoH = 0; }
   else if (act === "bewerk") i.open = !i.open;

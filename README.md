@@ -33,6 +33,8 @@ Keuzes, teksten en foto's worden per ronde bewaard in de browser (IndexedDB) en 
 - **Relevantie bijsturen**: punten per trefwoord onder `trefwoorden`; woorden onder `uitsluiten` vallen altijd af.
 - **Cyclus**: `cyclus_weken` en `cyclus_startdatum` (een maandag).
 
+Deelnemers van de CGA hebben `"deelnemer": true`: van elk komt het nieuwste bericht (maximaal `aantal_deelnemers`) in het blok *Nieuws van deelnemers*, zonder trefwoordfilter. `python3 scripts/verzamel.py --alleen-deelnemers` ververst alleen dat blok en laat de lopende ronde staan.
+
 Lokaal draaien:
 
 ```bash

@@ -717,26 +717,390 @@
       "gekozen": 0
     },
     {
-      "naam": "Blinqx (deelnemer)",
+      "naam": "Blinqx",
       "ok": true,
       "aantal": 5,
       "site": "https://blinqx.ai",
       "koppeling": "rss",
       "adres": "https://www.blinqx.tech/feed/",
-      "gewicht": 1,
+      "gewicht": "–",
       "max": 1,
-      "gekozen": 0
+      "gekozen": 1,
+      "deelnemer": true
     },
     {
-      "naam": "Stiply (deelnemer)",
+      "naam": "Aplaza",
+      "ok": true,
+      "aantal": 10,
+      "site": "https://aplaza.nl",
+      "koppeling": "rss",
+      "adres": "https://aplaza.nl/feed/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "Bugs Business",
       "ok": true,
       "aantal": 8,
+      "site": "https://bugsbusiness.nl",
+      "koppeling": "rss",
+      "adres": "https://bugsbusiness.nl/feed/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "HippoLine",
+      "ok": true,
+      "aantal": 5,
+      "site": "https://hippoline.nl",
+      "koppeling": "rss",
+      "adres": "https://hippoline.nl/feed",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "Hyarchis",
+      "ok": true,
+      "aantal": 5,
+      "site": "https://hyarchis.com",
+      "koppeling": "rss",
+      "adres": "https://hyarchis.com/feed",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Netaspect",
+      "ok": true,
+      "aantal": 26,
+      "site": "https://netaspect.nl",
+      "koppeling": "rss",
+      "adres": "https://netaspect.nl/feed/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Reliforce / Bluevi",
+      "ok": true,
+      "aantal": 10,
+      "site": "https://bluevi.com",
+      "koppeling": "rss",
+      "adres": "https://bluevi.com/feed/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "VCSW",
+      "ok": true,
+      "aantal": 9,
+      "site": "https://vcsw.nl",
+      "koppeling": "rss",
+      "adres": "https://vcsw.nl/feed/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Yellowtail",
+      "ok": true,
+      "aantal": 10,
+      "site": "https://yellowtail.nl",
+      "koppeling": "rss",
+      "adres": "https://yellowtail.nl/feed/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "IG&H",
+      "ok": true,
+      "aantal": 20,
+      "site": "https://www.igh.com",
+      "koppeling": "rss",
+      "adres": "https://www.igh.com/blog-feed.xml",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Stiply",
+      "ok": true,
+      "aantal": 4,
       "site": "https://www.stiply.nl",
       "koppeling": "html",
       "adres": "https://www.stiply.nl/blog/",
-      "gewicht": 1,
+      "gewicht": "–",
       "max": 1,
-      "gekozen": 0
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "CCS",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.ccs.nl",
+      "koppeling": "html",
+      "adres": "https://www.ccs.nl/blog/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Datakeeper",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.datakeeper.nl",
+      "koppeling": "html",
+      "adres": "https://www.datakeeper.nl/blog/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Dialog Group",
+      "ok": true,
+      "aantal": 0,
+      "site": "https://dialoggroup.eu",
+      "koppeling": "html",
+      "adres": "https://dialoggroup.eu/inspiratie/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "Insurance Data",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://insurancedata.nl",
+      "koppeling": "html",
+      "adres": "https://insurancedata.nl/updates/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "Invers",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.invers.nl",
+      "koppeling": "html",
+      "adres": "https://www.invers.nl/oplossingen/kennis",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "Ockto",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://ockto.eu",
+      "koppeling": "html",
+      "adres": "https://ockto.eu/kennisbank",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Omniplan",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://omniplan.nl",
+      "koppeling": "html",
+      "adres": "https://omniplan.nl/nieuws",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "TJIP",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://tjip.com",
+      "koppeling": "html",
+      "adres": "https://tjip.com/news",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "Topicus / Akkuro",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://akkuro.com",
+      "koppeling": "html",
+      "adres": "https://akkuro.com/insights",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "WeGroup",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://wegroup.ai",
+      "koppeling": "html",
+      "adres": "https://wegroup.ai/nl-nl/blog",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "AS Support",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.assupport.nl",
+      "koppeling": "html",
+      "adres": "https://www.assupport.nl/kennisbank/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Netvice",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.netvice.nl",
+      "koppeling": "html",
+      "adres": "https://www.netvice.nl/kennisbank",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    }
+  ],
+  "deelnemers": [
+    {
+      "bron": "Topicus / Akkuro",
+      "site": "https://akkuro.com",
+      "titel": "How to speed up lending product launches",
+      "url": "https://akkuro.com/insights/how-to-speed-up-lending-product-launches",
+      "samenvatting": "Why lending product launches slow down, how to spot delays early, which dependencies to map first, and how a pre-configured setup shortens the route to launch.",
+      "datum": "2026-12-21",
+      "beeld": "https://akkuro.com/hubfs/0_Akkuro/01_Images/05_Insights/Lending/pexels-mikhail-nilov-6592702.jpg"
+    },
+    {
+      "bron": "Blinqx",
+      "site": "https://blinqx.ai",
+      "titel": "De nieuwe bottleneck heet adoptie",
+      "url": "https://blinqx.ai/industrie-inzicht/ai-native-ontwikkeling-adoptie",
+      "samenvatting": "Elke ontwikkelorganisatie heeft een bottleneck. Jarenlang zat die op dezelfde plek: bij het bouwen zelf. Wie software maakte, wist hoe dat ging. Het meeste werk zat in front-end, back-end, testen en UX. Ideeën waren er genoeg. Handen om ze te bouwen waren schaars en dus was bouwen duur. Met AI-native werken is de bottleneck verhuisd. […]",
+      "datum": "2026-12-17",
+      "beeld": "https://blinqx.ai/wp-content/uploads/2026/12/De-nieuwe-bottleneck-heet-adoptie-1024x637.png"
+    },
+    {
+      "bron": "IG&H",
+      "site": "https://www.igh.com",
+      "titel": "Hoe gebruiken consumenten AI bij hun verzekering?",
+      "url": "https://www.igh.com/nl/post/hoe-gebruiken-consumenten-ai-bij-hun-verzekering",
+      "samenvatting": "Een nulmeting onder 1.034 consumenten en zzp’ers: de methodologie en de vijf belangrijkste inzichten.",
+      "datum": "2026-12-17",
+      "beeld": "https://static.wixstatic.com/media/4e9835_653d5f3aeef44ea1819948302d2f07b5~mv2.png/v1/fit/w_1000,h_933,al_c,q_80/file.png"
+    },
+    {
+      "bron": "Ockto",
+      "site": "https://ockto.eu",
+      "titel": "Webinar Collect, Understand, Screen: van losse klantdata naar een onderbouwde beoordeling",
+      "url": "https://ockto.eu/kennisbank/webinar-collect-understand-screen",
+      "samenvatting": "Ontdek in dit Ockto webinar hoe Collect, Understand en (Pre-)screen klantdata omzetten in objectieve signalen en een onderbouwde, herleidbare uitkomst.",
+      "datum": "2026-12-15",
+      "beeld": "https://ockto.eu/hubfs/Ockto-JanMarten-Jeroen-breed-1160x656%20(1).png"
+    },
+    {
+      "bron": "Datakeeper",
+      "site": "https://www.datakeeper.nl",
+      "titel": "Wat is adresverificatie en hoe werkt het?",
+      "url": "https://www.datakeeper.nl/blog/wat-is-adresverificatie/",
+      "samenvatting": "Wat is adresverificatie? Ontdek hoe je het adres van een klant controleert, welke methoden er zijn en hoe je adresfraude kunt tegengaan.",
+      "datum": "2026-12-08",
+      "beeld": "https://www.datakeeper.nl/images/blog/og-wat-is-adresverificatie-v2.jpg"
+    },
+    {
+      "bron": "VCSW",
+      "site": "https://vcsw.nl",
+      "titel": "VCSW, Pay-Check, HR Navigator en Kijk op Verzuim bundelen hun krachten in Naventis Group",
+      "url": "https://vcsw.nl/naventis-group-all-in-one-hr-partner/",
+      "samenvatting": "Specialist en adviseur op het gebied van sociale wet- en regelgeving VCSW presenteert vandaag Naventis Group: de overkoepelende groep waarin de bedrijven VCSW, Pay-Check, HR Navigator en Kijk op Verzuim samenkomen.",
+      "datum": "2026-12-07",
+      "beeld": ""
+    },
+    {
+      "bron": "CCS",
+      "site": "https://www.ccs.nl",
+      "titel": "Een nieuwe aanpak voor schadeafhandeling",
+      "url": "https://www.ccs.nl/blog/een-nieuwe-aanpak-voor-schadeafhandeling-sneller-inzicht-en-meer-grip-op-kosten/",
+      "samenvatting": "Ontdek de voordelen van een efficiënt schadeafhandeling: verbeter de klantbeleving en verkort de doorlooptijd.",
+      "datum": "2026-12-04",
+      "beeld": "https://www.ccs.nl/wp-content/uploads/2026/12/Nieuwe-manier-van-schade.jpg"
+    },
+    {
+      "bron": "AS Support",
+      "site": "https://www.assupport.nl",
+      "titel": "Wft-zorgplicht voor adviseurs: wat uw website kan doen",
+      "url": "https://www.assupport.nl/kennisbank/zorgplicht-website-advieskantoor/",
+      "samenvatting": "Wat vraagt de Wft van financieel adviseurs tijdens de looptijd? Lees hoe uw website, nieuwsbrief, rekentools en veilige documentdeling daarbij kunnen ondersteunen.",
+      "datum": "2026-12-02",
+      "beeld": "https://www.assupport.nl/wp-content/uploads/2026/09/as-support-og-1200x630-1.jpg"
+    },
+    {
+      "bron": "Netaspect",
+      "site": "https://netaspect.nl",
+      "titel": "Netaspect past bedrijfsstrategie aan",
+      "url": "https://netaspect.nl/netaspect-past-bedrijfsstrategie-aan/",
+      "samenvatting": "The post Netaspect past bedrijfsstrategie aan appeared first on Netaspect .",
+      "datum": "2026-11-30",
+      "beeld": ""
+    },
+    {
+      "bron": "Hyarchis",
+      "site": "https://hyarchis.com",
+      "titel": "KYC remediation: zo werk je achterstanden in klantdossiers weg",
+      "url": "https://hyarchis.com/blog/kyc-remediation-zo-werk-je-achterstanden-in-klantdossiers-weg",
+      "samenvatting": "KYC remediation is het bijwerken van bestaande klantdossiers die niet meer voldoen aan wet of beleid. Gebruik je remediation om je klantdata te structureren, dan wordt elke volgende review goedkoper en komt de achterstand niet terug. Het doel is een compleet dossier dat ook laat zien wat ontbreekt. Wat is KYC remediation?",
+      "datum": "2026-11-27",
+      "beeld": "https://hyarchis.com/wp-content/uploads/2026/11/Blog_KYC-remediation_-zo-werk-je-achterstanden-in-klantdossiers-weg_02-1024x637.jpg"
+    },
+    {
+      "bron": "WeGroup",
+      "site": "https://wegroup.ai",
+      "titel": "WeGroup in AM: hoe volmachtbedrijven onze groeimotor werden",
+      "url": "https://wegroup.ai/nl-nl/blog/wegroup-in-amweb-2026",
+      "samenvatting": "Vakblad AM sprak met CEO Arvid De Coster en country manager Arjuna Bosch over de groei van WeGroup in Nederland. Grote volmachtbedrijven vormen vandaag het leeuwendeel van onze klanten, en met Erik de Voogd zit een kenner van het volmachtkanaal aan boord.",
+      "datum": "2026-11-26",
+      "beeld": "https://wegroup.ai/assets/editorial/blog/wegroup-in-amweb-2026/hero.jpg"
+    },
+    {
+      "bron": "Yellowtail",
+      "site": "https://yellowtail.nl",
+      "titel": "Als rood en groen hetzelfde lijken: toegankelijk hypotheekadvies begint bij de software",
+      "url": "https://yellowtail.nl/actueel/toegankelijk-hypotheekadvies-begint-bij-de-software/",
+      "samenvatting": "Een hypotheekadviseur gaf ons onlangs een waardevol inzicht. Door zijn kleurenblindheid kon hij in Hypact Advisor niet goed zien of een hypotheek binnen de toetsingsnormen paste. Het resultaat werd namelijk alleen met rood of groen aangegeven.",
+      "datum": "2026-11-25",
+      "beeld": ""
     }
   ]
 }

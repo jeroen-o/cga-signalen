@@ -118,7 +118,7 @@ def lees_html(bron, maximum=8):
         if u not in urls and sleutel(u) != sleutel(bron["url"]):
             urls.append(u)
     items = []
-    for u in urls[:maximum]:
+    for u in urls[:bron.get("max_ophalen", 4 if bron.get("deelnemer") else maximum)]:
         try:
             meta = pagina_meta(u)
         except Exception as e:
@@ -196,6 +196,8 @@ def pagina_meta(url):
         romp = tekst(re.sub(r"<(header|nav|footer)\b.*?</\1>", " ", doc, flags=re.S | re.I))
         m = re.search(r"\b\d{1,2} (?:%s) 20\d\d\b" % "|".join(MAANDEN), romp.lower())
         d = datum(m.group(0)) if m else None
+    if d and d > NU + dt.timedelta(days=1):
+        d = None  # een datum in de toekomst komt uit de tekst van het artikel, niet van de publicatie
     beeld = meta_tag(doc, "og:image", "twitter:image")
     if beeld:
         beeld = urllib.parse.urljoin(url, beeld)
@@ -265,6 +267,8 @@ def volgende_ronde():
 
 def main():
     forceer, droog = "--forceer" in sys.argv, "--droog" in sys.argv
+    alleen_deelnemers = "--alleen-deelnemers" in sys.argv  # huidige ronde laten staan, alleen deelnemersnieuws verversen
+    forceer = forceer or alleen_deelnemers
     if not forceer and not cyclus_actief():
         print("Geen verzamelweek (cyclus van %d weken); gebruik --forceer om toch te draaien." % CONFIG["cyclus_weken"])
         return
@@ -274,13 +278,24 @@ def main():
 
     print("Bronnen ophalen…")
     with ThreadPoolExecutor(8) as pool:
-        resultaten = list(pool.map(verzamel_bron, CONFIG["bronnen"]))
+        resultaten = list(pool.map(verzamel_bron, [b for b in CONFIG["bronnen"] if b.get("deelnemer") or not alleen_deelnemers]))
 
-    kandidaten, gezien, status = [], set(), []
+    kandidaten, gezien, status, deelnemers = [], set(), [], []
     for bron, items in resultaten:
         status.append({"naam": bron["naam"], "ok": items is not None, "aantal": len(items or []), "site": bron["site"],
                        "koppeling": bron["type"], "adres": bron["url"], "gewicht": bron.get("gewicht", 1),
                        "max": bron.get("max", CONFIG["max_per_bron"]), "gekozen": 0})
+        status[-1]["deelnemer"] = bool(bron.get("deelnemer"))
+        if bron.get("deelnemer"):
+            # deelnemers: geen trefwoordfilter, het nieuwste bericht per deelnemer
+            status[-1]["gewicht"], status[-1]["max"] = "–", 1
+            rij = [it for it in items or [] if it["titel"] and sleutel(it["url"]) not in historie
+                   and not (it["datum"] and it["datum"] < grens) and not (not it["datum"] and bron["type"] == "rss")
+                   and not any(u in (it["titel"] + " " + it["samenvatting"]).lower() for u in CONFIG["uitsluiten"])]
+            rij.sort(key=lambda it: it["datum"] or grens, reverse=True)
+            if rij:
+                deelnemers.append({**rij[0], "bron": bron["naam"], "site": bron["site"]})
+            continue
         per_bron = []
         for it in items or []:
             k = sleutel(it["url"])
@@ -348,15 +363,36 @@ def main():
             print(f"  {s['naam']}: {e}")
         cga.append(item)
 
+    deelnemers.sort(key=lambda it: it["datum"] or grens, reverse=True)
+    deelnemers = deelnemers[:CONFIG["aantal_deelnemers"]]
+    for st in status:
+        if st["deelnemer"]:
+            st["gekozen"] = sum(1 for a in deelnemers if a["bron"] == st["naam"])
+    deelnemers = [{"bron": a["bron"], "site": a["site"], "titel": a["titel"], "url": a["url"], "samenvatting": kort(a["samenvatting"]),
+                   "datum": a["datum"].date().isoformat() if a["datum"] else "", "beeld": a["beeld"]} for a in deelnemers]
+    print(f"Deelnemersnieuws: {len(deelnemers)} berichten")
+    for a in deelnemers:
+        print(f"  {a['datum'] or '(geen datum)':<12} {a['bron']:<20} {a['titel'][:70]}")
+    pad_art = ROOT / "data" / "artikelen.json"
+    if alleen_deelnemers:
+        uit = json.loads(pad_art.read_text(encoding="utf-8"))
+        uit["deelnemers"] = deelnemers
+        uit["bronstatus"] = [b for b in uit["bronstatus"] if not b.get("deelnemer") and "(deelnemer)" not in b["naam"]] + status
+        status = uit["bronstatus"]
+        if not droog:
+            schrijf(uit, [], historie, pad_hist)
+        return
+
     jaar, week, _ = dt.date.today().isocalendar()
     uit = {
         "gegenereerd": NU.isoformat(timespec="seconds"),
         "volgende_ronde": volgende_ronde().isoformat(),
         "jaar": jaar, "week": week,
-        "artikelen": artikelen, "cga": cga, "bronstatus": status,
+        "artikelen": artikelen, "deelnemers": deelnemers, "cga": cga, "bronstatus": status,
     }
     for st in status:
-        st["gekozen"] = sum(1 for a in keuze if a["bron"] == st["naam"])
+        if not st["deelnemer"]:
+            st["gekozen"] = sum(1 for a in keuze if a["bron"] == st["naam"])
     for a in artikelen:
         print(f"  {a['score']:>5}  {a['bron']:<26} {a['titel'][:70]}")
     if len(artikelen) < CONFIG["aantal_artikelen"]:
@@ -366,9 +402,14 @@ def main():
     if not artikelen:
         sys.exit("Geen artikelen gevonden; bestaande selectie blijft staan.")
 
+    schrijf(uit, artikelen, historie, pad_hist)
+
+
+def schrijf(uit, artikelen, historie, pad_hist):
+    status = uit["bronstatus"]
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data" / "artikelen.json").write_text(json.dumps(uit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    for a in artikelen:
+    for a in artikelen + uit.get("deelnemers", []):
         historie[sleutel(a["url"])] = dt.date.today().isoformat()
     pad_hist.write_text(json.dumps(historie, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     zet_in_html(ROOT / "index.html", uit)

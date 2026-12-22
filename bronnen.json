@@ -95,15 +95,119 @@
       "site": "https://www.enisa.europa.eu",
       "gewicht": 2
     },
-    {"naam": "Blinqx (deelnemer)", "type": "rss", "url": "https://www.blinqx.tech/feed/", "site": "https://blinqx.ai", "gewicht": 1, "max": 1},
+    {"naam": "Blinqx", "type": "rss", "url": "https://www.blinqx.tech/feed/", "site": "https://blinqx.ai", "deelnemer": true},
+    {"naam": "Aplaza", "type": "rss", "url": "https://aplaza.nl/feed/", "site": "https://aplaza.nl", "deelnemer": true},
+    {"naam": "Bugs Business", "type": "rss", "url": "https://bugsbusiness.nl/feed/", "site": "https://bugsbusiness.nl", "deelnemer": true},
+    {"naam": "HippoLine", "type": "rss", "url": "https://hippoline.nl/feed", "site": "https://hippoline.nl", "deelnemer": true},
+    {"naam": "Hyarchis", "type": "rss", "url": "https://hyarchis.com/feed", "site": "https://hyarchis.com", "deelnemer": true},
+    {"naam": "Netaspect", "type": "rss", "url": "https://netaspect.nl/feed/", "site": "https://netaspect.nl", "deelnemer": true},
+    {"naam": "Reliforce / Bluevi", "type": "rss", "url": "https://bluevi.com/feed/", "site": "https://bluevi.com", "deelnemer": true},
+    {"naam": "VCSW", "type": "rss", "url": "https://vcsw.nl/feed/", "site": "https://vcsw.nl", "deelnemer": true},
+    {"naam": "Yellowtail", "type": "rss", "url": "https://yellowtail.nl/feed/", "site": "https://yellowtail.nl", "deelnemer": true},
+    {"naam": "IG&H", "type": "rss", "url": "https://www.igh.com/blog-feed.xml", "site": "https://www.igh.com", "deelnemer": true},
     {
-      "naam": "Stiply (deelnemer)",
+      "naam": "Stiply",
       "type": "html",
       "url": "https://www.stiply.nl/blog/",
       "patroon": "/blog/[a-z0-9-]{15,}",
       "site": "https://www.stiply.nl",
-      "gewicht": 1,
-      "max": 1
+      "deelnemer": true
+    },
+    {
+      "naam": "CCS",
+      "type": "html",
+      "url": "https://www.ccs.nl/blog/",
+      "patroon": "/blog/[a-z0-9-]{12,}/?",
+      "site": "https://www.ccs.nl",
+      "deelnemer": true
+    },
+    {
+      "naam": "Datakeeper",
+      "type": "html",
+      "url": "https://www.datakeeper.nl/blog/",
+      "patroon": "/blog/[a-z0-9-]{12,}/?",
+      "site": "https://www.datakeeper.nl",
+      "deelnemer": true
+    },
+    {
+      "naam": "Dialog Group",
+      "type": "html",
+      "url": "https://dialoggroup.eu/inspiratie/",
+      "patroon": "/inspiratie/[a-z0-9-]{12,}/?",
+      "site": "https://dialoggroup.eu",
+      "deelnemer": true
+    },
+    {
+      "naam": "Insurance Data",
+      "type": "html",
+      "url": "https://insurancedata.nl/updates/",
+      "patroon": "/updates/[a-z0-9-]{12,}/?",
+      "site": "https://insurancedata.nl",
+      "deelnemer": true
+    },
+    {
+      "naam": "Invers",
+      "type": "html",
+      "url": "https://www.invers.nl/oplossingen/kennis",
+      "patroon": "/oplossingen/kennis/[a-z0-9-]{12,}/?",
+      "site": "https://www.invers.nl",
+      "deelnemer": true
+    },
+    {
+      "naam": "Ockto",
+      "type": "html",
+      "url": "https://ockto.eu/kennisbank",
+      "patroon": "/kennisbank/[a-z0-9-]{12,}/?",
+      "site": "https://ockto.eu",
+      "deelnemer": true
+    },
+    {
+      "naam": "Omniplan",
+      "type": "html",
+      "url": "https://omniplan.nl/nieuws",
+      "patroon": "/nieuws/[a-z0-9-]{12,}/?",
+      "site": "https://omniplan.nl",
+      "deelnemer": true
+    },
+    {
+      "naam": "TJIP",
+      "type": "html",
+      "url": "https://tjip.com/news",
+      "patroon": "/news/[a-z0-9-]{12,}/?",
+      "site": "https://tjip.com",
+      "deelnemer": true
+    },
+    {
+      "naam": "Topicus / Akkuro",
+      "type": "html",
+      "url": "https://akkuro.com/insights",
+      "patroon": "/insights/[a-z0-9-]{12,}/?",
+      "site": "https://akkuro.com",
+      "deelnemer": true
+    },
+    {
+      "naam": "WeGroup",
+      "type": "html",
+      "url": "https://wegroup.ai/nl-nl/blog",
+      "patroon": "/nl-nl/blog/[a-z0-9-]{12,}/?",
+      "site": "https://wegroup.ai",
+      "deelnemer": true
+    },
+    {
+      "naam": "AS Support",
+      "type": "html",
+      "url": "https://www.assupport.nl/kennisbank/",
+      "patroon": "/kennisbank/[a-z0-9-]{12,}/?",
+      "site": "https://www.assupport.nl",
+      "deelnemer": true
+    },
+    {
+      "naam": "Netvice",
+      "type": "html",
+      "url": "https://www.netvice.nl/kennisbank",
+      "patroon": "/kennisbank/[a-z0-9-]{12,}/?",
+      "site": "https://www.netvice.nl",
+      "deelnemer": true
     }
   ],
   "cga_sites": [
@@ -123,5 +227,6 @@
     "benoemd tot",
     "woningmarkt",
     "koopwoningmarkt"
-  ]
+  ],
+  "aantal_deelnemers": 12
 }

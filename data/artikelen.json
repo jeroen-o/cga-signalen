@@ -982,11 +982,95 @@
     },
     {
       "naam": "Netvice",
-      "ok": true,
-      "aantal": 4,
+      "ok": false,
+      "aantal": 0,
       "site": "https://www.netvice.nl",
       "koppeling": "html",
       "adres": "https://www.netvice.nl/kennisbank",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "ANVA",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.anva.nl",
+      "koppeling": "sitemap",
+      "adres": "https://www.anva.nl/sitemap.xml",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Blueriq",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.blueriq.com",
+      "koppeling": "html",
+      "adres": "https://www.blueriq.com/actueel",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Missing Piece",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.missingpiece.nl",
+      "koppeling": "html",
+      "adres": "https://www.missingpiece.nl/kennis-en-inspiratie",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "Onesurance",
+      "ok": true,
+      "aantal": 3,
+      "site": "https://www.onesurance.ai",
+      "koppeling": "html",
+      "adres": "https://www.onesurance.ai/",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
+    },
+    {
+      "naam": "OneXillium",
+      "ok": true,
+      "aantal": 0,
+      "site": "https://onexillium.nl",
+      "koppeling": "sitemap",
+      "adres": "https://onexillium.nl/news-sitemap.xml",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "Paperbox",
+      "ok": true,
+      "aantal": 3,
+      "site": "https://www.paperbox.ai",
+      "koppeling": "html",
+      "adres": "https://www.paperbox.ai/insights/articles",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 0,
+      "deelnemer": true
+    },
+    {
+      "naam": "BNDL / DatHuis",
+      "ok": true,
+      "aantal": 10,
+      "site": "https://bndl.nl",
+      "koppeling": "rss",
+      "adres": "https://bndl.nl/feed/",
       "gewicht": "–",
       "max": 1,
       "gekozen": 0,
@@ -1022,6 +1106,15 @@
       "beeld": "https://static.wixstatic.com/media/4e9835_653d5f3aeef44ea1819948302d2f07b5~mv2.png/v1/fit/w_1000,h_933,al_c,q_80/file.png"
     },
     {
+      "bron": "Blueriq",
+      "site": "https://www.blueriq.com",
+      "titel": "AFM over AI: hoe blijf je als verzekeraar of pensioenuitvoerder eindverantwoordelijk?",
+      "url": "https://www.blueriq.com/actueel/afm-over-ai-hoe-blijf-je-als-verzekeraar-of-pensioenuitvoerder-eindverantwoordelijk",
+      "samenvatting": "De AFM verwacht dat verzekeraars en pensioenuitvoerders de regie over AI houden. Zo richt je claimafhandeling en deelnemerscommunicatie uitlegbaar in.",
+      "datum": "2026-12-17",
+      "beeld": "https://www.blueriq.com/hubfs/Beeld%20headers/artikel_amazon-technology-partner.png"
+    },
+    {
       "bron": "Ockto",
       "site": "https://ockto.eu",
       "titel": "Webinar Collect, Understand, Screen: van losse klantdata naar een onderbouwde beoordeling",
@@ -1029,6 +1122,15 @@
       "samenvatting": "Ontdek in dit Ockto webinar hoe Collect, Understand en (Pre-)screen klantdata omzetten in objectieve signalen en een onderbouwde, herleidbare uitkomst.",
       "datum": "2026-12-15",
       "beeld": "https://ockto.eu/hubfs/Ockto-JanMarten-Jeroen-breed-1160x656%20(1).png"
+    },
+    {
+      "bron": "ANVA",
+      "site": "https://www.anva.nl",
+      "titel": "KVK-invoer in ANVA 6: van overtikken naar één klik",
+      "url": "https://www.anva.nl/nieuws-inzichten-klanten/kvk-koppeling-anva-6",
+      "samenvatting": "Een zakelijke klant invoeren kost in ANVA 4/5 tijd en precisie. In ANVA 6 vul je één KVK-nummer in en is alles direct goed. Bekijk de video en zie het verschil.",
+      "datum": "2026-12-14",
+      "beeld": "https://cdn.prod.website-files.com/6658357560566fe1efd4a860/6b19248c92a80a2addb0f50d_artikel%20afbeelding%20business%20insights%20(1).jpg"
     },
     {
       "bron": "Datakeeper",
@@ -1121,6 +1223,15 @@
       "beeld": ""
     },
     {
+      "bron": "Onesurance",
+      "site": "https://www.onesurance.ai",
+      "titel": "Mehr Kunden, weniger Berater: Warum der Maklermarkt neue Werkzeuge braucht",
+      "url": "https://www.onesurance.ai/blog-meer-klanten-minder-adviseurs",
+      "samenvatting": "Wanneer makelaarskantoren groeien, wordt kennis over klanten een knelpunt. Waarom data persoonlijke advisering niet vervangt, maar bij groeiende bestanden juist beheersbaar maakt.",
+      "datum": "2026-11-05",
+      "beeld": "https://www.onesurance.ai/assets/logos/onesurance/og-image.png"
+    },
+    {
       "bron": "Reliforce / Bluevi",
       "site": "https://bluevi.com",
       "titel": "Van polisadministratie tot uitbetaling: zo digitaliseer je het inkomensproces",
@@ -1164,6 +1275,15 @@
       "samenvatting": "Stacy Cashmore van Omniplan geeft een gastcollege aan De Haagse Hogeschool over verantwoord AI-gebruik, privacy, UI/UX en praktijkgerichte AI-ontwikkeling.",
       "datum": "",
       "beeld": "https://omniplan.nl/hubfs/LinkedInPost.jpg"
+    },
+    {
+      "bron": "Missing Piece",
+      "site": "https://www.missingpiece.nl",
+      "titel": "Missing Piece versterkt Windows Server-kennis met gezamenlijke AZ-802-training (1)",
+      "url": "https://www.missingpiece.nl/kennis-en-inspiratie/missing-piece-versterkt-windows-server-kennis-met-gezamenlijke-az-802-training-1",
+      "samenvatting": "Wij helpen organisaties hun werkplek continu te verbeteren, optimaliseren en te moderniseren.",
+      "datum": "",
+      "beeld": ""
     }
   ]
 }

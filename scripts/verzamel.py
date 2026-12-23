@@ -300,6 +300,8 @@ def main():
                    and not any(u in (it["titel"] + " " + it["samenvatting"]).lower() for u in CONFIG["uitsluiten"])]
             rij.sort(key=lambda it: it["datum"] or grens, reverse=True)
             if rij:
+                kern = re.escape(re.split(r"\s*/\s*|\s", bron["naam"])[0])  # ' - ANVA: Future …' achter de titel weghalen
+                rij[0]["titel"] = re.sub(r"\s+[-–—]\s+%s\b.*$" % kern, "", rij[0]["titel"], flags=re.I) or rij[0]["titel"]
                 deelnemers.append({**rij[0], "bron": bron["naam"], "site": bron["site"]})
             elif bron["naam"] in vorige:  # bron gaf nu niets (storing): het bericht van eerder deze ronde houden
                 v = vorige[bron["naam"]]

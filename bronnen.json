@@ -201,7 +201,58 @@
       "patroon": "/kennisbank/[a-z0-9-]{12,}/?",
       "site": "https://www.netvice.nl",
       "deelnemer": true
-    }
+    },
+    {
+      "naam": "ANVA",
+      "type": "sitemap",
+      "url": "https://www.anva.nl/sitemap.xml",
+      "patroon": "anva\\.nl/nieuws-inzichten-klanten/[a-z0-9-]{12,}",
+      "site": "https://www.anva.nl",
+      "deelnemer": true,
+      "max_ophalen": 4
+    },
+    {
+      "naam": "Blueriq",
+      "type": "html",
+      "url": "https://www.blueriq.com/actueel",
+      "patroon": "/actueel/[a-z0-9-]{12,}",
+      "site": "https://www.blueriq.com",
+      "deelnemer": true
+    },
+    {
+      "naam": "Missing Piece",
+      "type": "html",
+      "url": "https://www.missingpiece.nl/kennis-en-inspiratie",
+      "patroon": "/kennis-en-inspiratie/[a-z0-9-]{12,}",
+      "site": "https://www.missingpiece.nl",
+      "deelnemer": true
+    },
+    {
+      "naam": "Onesurance",
+      "type": "html",
+      "url": "https://www.onesurance.ai/",
+      "patroon": "/blog-[a-z0-9-]{10,}",
+      "site": "https://www.onesurance.ai",
+      "deelnemer": true
+    },
+    {
+      "naam": "OneXillium",
+      "type": "sitemap",
+      "url": "https://onexillium.nl/news-sitemap.xml",
+      "patroon": "onexillium\\.nl/nieuws/[a-z0-9-]{8,}/?$",
+      "site": "https://onexillium.nl",
+      "deelnemer": true,
+      "max_ophalen": 4
+    },
+    {
+      "naam": "Paperbox",
+      "type": "html",
+      "url": "https://www.paperbox.ai/insights/articles",
+      "patroon": "/articles/[a-z0-9-]{12,}",
+      "site": "https://www.paperbox.ai",
+      "deelnemer": true
+    },
+    {"naam": "BNDL / DatHuis", "type": "rss", "url": "https://bndl.nl/feed/", "site": "https://bndl.nl", "deelnemer": true}
   ],
   "cga_sites": [
     {"naam": "VIP Congres", "url": "https://www.vipcongres.nl"},

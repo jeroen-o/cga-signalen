@@ -275,6 +275,12 @@ def main():
     pad_hist = ROOT / "data" / "historie.json"
     historie = json.loads(pad_hist.read_text(encoding="utf-8")) if pad_hist.exists() else {}
     grens = NU - dt.timedelta(days=CONFIG["max_leeftijd_dagen"])
+    vorige = {}
+    if alleen_deelnemers:
+        # zelfde ronde: wat nu in het deelnemersblok staat mag blijven staan
+        for a in json.loads((ROOT / "data" / "artikelen.json").read_text(encoding="utf-8")).get("deelnemers", []):
+            vorige[a["bron"]] = a
+            historie.pop(sleutel(a["url"]), None)
 
     print("Bronnen ophalen…")
     with ThreadPoolExecutor(8) as pool:
@@ -295,6 +301,9 @@ def main():
             rij.sort(key=lambda it: it["datum"] or grens, reverse=True)
             if rij:
                 deelnemers.append({**rij[0], "bron": bron["naam"], "site": bron["site"]})
+            elif bron["naam"] in vorige:  # bron gaf nu niets (storing): het bericht van eerder deze ronde houden
+                v = vorige[bron["naam"]]
+                deelnemers.append({**v, "datum": datum(v["datum"])})
             continue
         per_bron = []
         for it in items or []:

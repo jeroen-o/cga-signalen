@@ -129,14 +129,7 @@
       "site": "https://www.datakeeper.nl",
       "deelnemer": true
     },
-    {
-      "naam": "Dialog Group",
-      "type": "html",
-      "url": "https://dialoggroup.eu/inspiratie/",
-      "patroon": "/inspiratie/[a-z0-9-]{12,}/?",
-      "site": "https://dialoggroup.eu",
-      "deelnemer": true
-    },
+    {"naam": "Dialog Group", "type": "html", "url": "https://dialoggroup.eu/inspiratie/blogs.html", "patroon": "blogs/[a-z0-9-]+\\.html", "site": "https://dialoggroup.eu", "deelnemer": true},
     {
       "naam": "Insurance Data",
       "type": "html",
@@ -228,5 +221,5 @@
     "woningmarkt",
     "koopwoningmarkt"
   ],
-  "aantal_deelnemers": 12
+  "aantal_deelnemers": 25
 }

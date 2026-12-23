@@ -737,13 +737,13 @@
       "adres": "https://aplaza.nl/feed/",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 0,
+      "gekozen": 1,
       "deelnemer": true
     },
     {
       "naam": "Bugs Business",
       "ok": true,
-      "aantal": 8,
+      "aantal": 0,
       "site": "https://bugsbusiness.nl",
       "koppeling": "rss",
       "adres": "https://bugsbusiness.nl/feed/",
@@ -761,19 +761,19 @@
       "adres": "https://hippoline.nl/feed",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 0,
+      "gekozen": 1,
       "deelnemer": true
     },
     {
       "naam": "Hyarchis",
       "ok": true,
-      "aantal": 5,
+      "aantal": 0,
       "site": "https://hyarchis.com",
       "koppeling": "rss",
       "adres": "https://hyarchis.com/feed",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 1,
+      "gekozen": 0,
       "deelnemer": true
     },
     {
@@ -797,7 +797,7 @@
       "adres": "https://bluevi.com/feed/",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 0,
+      "gekozen": 1,
       "deelnemer": true
     },
     {
@@ -875,13 +875,13 @@
     {
       "naam": "Dialog Group",
       "ok": true,
-      "aantal": 0,
+      "aantal": 4,
       "site": "https://dialoggroup.eu",
       "koppeling": "html",
-      "adres": "https://dialoggroup.eu/inspiratie/",
+      "adres": "https://dialoggroup.eu/inspiratie/blogs.html",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 0,
+      "gekozen": 1,
       "deelnemer": true
     },
     {
@@ -905,7 +905,7 @@
       "adres": "https://www.invers.nl/oplossingen/kennis",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 0,
+      "gekozen": 1,
       "deelnemer": true
     },
     {
@@ -929,7 +929,7 @@
       "adres": "https://omniplan.nl/nieuws",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 0,
+      "gekozen": 1,
       "deelnemer": true
     },
     {
@@ -941,7 +941,7 @@
       "adres": "https://tjip.com/news",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 0,
+      "gekozen": 1,
       "deelnemer": true
     },
     {
@@ -959,13 +959,13 @@
     {
       "naam": "WeGroup",
       "ok": true,
-      "aantal": 4,
+      "aantal": 3,
       "site": "https://wegroup.ai",
       "koppeling": "html",
       "adres": "https://wegroup.ai/nl-nl/blog",
       "gewicht": "–",
       "max": 1,
-      "gekozen": 1,
+      "gekozen": 0,
       "deelnemer": true
     },
     {
@@ -1060,9 +1060,9 @@
     {
       "bron": "AS Support",
       "site": "https://www.assupport.nl",
-      "titel": "Wft-zorgplicht voor adviseurs: wat uw website kan doen",
+      "titel": "Wft-zorgplicht voor adviseurs en uw website",
       "url": "https://www.assupport.nl/kennisbank/zorgplicht-website-advieskantoor/",
-      "samenvatting": "Wat vraagt de Wft van financieel adviseurs tijdens de looptijd? Lees hoe uw website, nieuwsbrief, rekentools en veilige documentdeling daarbij kunnen ondersteunen.",
+      "samenvatting": "Wat vraagt de Wft van financieel adviseurs tijdens de looptijd? Lees hoe uw website, nieuwsbrief en rekentools u daarbij helpen.",
       "datum": "2026-12-02",
       "beeld": "https://www.assupport.nl/wp-content/uploads/2026/09/as-support-og-1200x630-1.jpg"
     },
@@ -1076,24 +1076,6 @@
       "beeld": ""
     },
     {
-      "bron": "Hyarchis",
-      "site": "https://hyarchis.com",
-      "titel": "KYC remediation: zo werk je achterstanden in klantdossiers weg",
-      "url": "https://hyarchis.com/blog/kyc-remediation-zo-werk-je-achterstanden-in-klantdossiers-weg",
-      "samenvatting": "KYC remediation is het bijwerken van bestaande klantdossiers die niet meer voldoen aan wet of beleid. Gebruik je remediation om je klantdata te structureren, dan wordt elke volgende review goedkoper en komt de achterstand niet terug. Het doel is een compleet dossier dat ook laat zien wat ontbreekt. Wat is KYC remediation?",
-      "datum": "2026-11-27",
-      "beeld": "https://hyarchis.com/wp-content/uploads/2026/11/Blog_KYC-remediation_-zo-werk-je-achterstanden-in-klantdossiers-weg_02-1024x637.jpg"
-    },
-    {
-      "bron": "WeGroup",
-      "site": "https://wegroup.ai",
-      "titel": "WeGroup in AM: hoe volmachtbedrijven onze groeimotor werden",
-      "url": "https://wegroup.ai/nl-nl/blog/wegroup-in-amweb-2026",
-      "samenvatting": "Vakblad AM sprak met CEO Arvid De Coster en country manager Arjuna Bosch over de groei van WeGroup in Nederland. Grote volmachtbedrijven vormen vandaag het leeuwendeel van onze klanten, en met Erik de Voogd zit een kenner van het volmachtkanaal aan boord.",
-      "datum": "2026-11-26",
-      "beeld": "https://wegroup.ai/assets/editorial/blog/wegroup-in-amweb-2026/hero.jpg"
-    },
-    {
       "bron": "Yellowtail",
       "site": "https://yellowtail.nl",
       "titel": "Als rood en groen hetzelfde lijken: toegankelijk hypotheekadvies begint bij de software",
@@ -1101,6 +1083,69 @@
       "samenvatting": "Een hypotheekadviseur gaf ons onlangs een waardevol inzicht. Door zijn kleurenblindheid kon hij in Hypact Advisor niet goed zien of een hypotheek binnen de toetsingsnormen paste. Het resultaat werd namelijk alleen met rood of groen aangegeven.",
       "datum": "2026-11-25",
       "beeld": ""
+    },
+    {
+      "bron": "HippoLine",
+      "site": "https://hippoline.nl",
+      "titel": "EQili en HippoLine: van procesdata naar inzicht in de financiële afsluiting",
+      "url": "https://hippoline.nl/alle-blogs-hippoline/eqili-inzicht-meer-grip-op-de-maand-en-jaarafsluiting",
+      "samenvatting": "Organisaties die met EQili werken, leggen hun maand- en jaarafsluiting stap voor stap vast. Taken, bewijsstukken, bevindingen uit de verbijzonderde interne controle (VIC) en de dossiervorming voor de accountant. Daarin zit veel informatie. Over de voortgang, maar ook over waar het telkens vastloopt. Hoe maak je die informatie bruikbaar?",
+      "datum": "2026-11-17",
+      "beeld": "https://hippoline.nl/wp-content/uploads/2026/09/ChB-20260728-0060-1024x683.jpg"
+    },
+    {
+      "bron": "Aplaza",
+      "site": "https://aplaza.nl",
+      "titel": "Digitaal is de norm, ook bij schade",
+      "url": "https://aplaza.nl/schademelden-statusupdates/",
+      "samenvatting": "Al zeventien jaar zorgt Aplaza ervoor dat polissen, nota’s, berichten en transacties vanzelf in het dossier van de adviseur komen. Nu zetten we de volgende stap met schademelden en statusupdates. Ook die lopen via dezelfde veilige koppeling: van het softwarepakket van de adviseur naar de verzekeraar of serviceprovider, en weer terug.",
+      "datum": "2026-11-10",
+      "beeld": ""
+    },
+    {
+      "bron": "Reliforce / Bluevi",
+      "site": "https://bluevi.com",
+      "titel": "Van polisadministratie tot uitbetaling: zo digitaliseer je het inkomensproces",
+      "url": "https://bluevi.com/blog/inkomensproces-digitaliseren/",
+      "samenvatting": "",
+      "datum": "2026-11-04",
+      "beeld": ""
+    },
+    {
+      "bron": "TJIP",
+      "site": "https://tjip.com",
+      "titel": "Gerichte, modulaire software en behapbare stappen",
+      "url": "https://tjip.com/news/gerichte-modulaire-software-en-behapbare-stappen",
+      "samenvatting": "Hoe zorg je dat technologie financiële organisaties én hun klanten verder helpt? Door niet alles complexer te maken, maar juist te kiezen voor focus.",
+      "datum": "2026-10-30",
+      "beeld": "https://tjip.com/hubfs/Website%20NEW/Inzicht%20fotos/Nieuws/FD%20Bedrijfsoptimalisatie%20TJIP.png"
+    },
+    {
+      "bron": "Dialog Group",
+      "site": "https://dialoggroup.eu",
+      "titel": "Van matige chatbot naar goede hulp",
+      "url": "https://dialoggroup.eu/inspiratie/blogs/conversational-ai-2-0.html",
+      "samenvatting": "Veel chatbots geven alleen een standaardantwoord. Klanten verwachten inmiddels meer. Ze willen een gesprek dat hun vraag begrijpt en, waar dat veilig kan,",
+      "datum": "",
+      "beeld": "https://dialoggroup.eu/assets/images/editorial-data.webp"
+    },
+    {
+      "bron": "Invers",
+      "site": "https://www.invers.nl",
+      "titel": "Open Finance",
+      "url": "https://www.invers.nl/oplossingen/kennis/open-finance",
+      "samenvatting": "De impact van Open Finance is niet alleen zichtbaar in de kwaliteit van data, maar ook in de manier waarop processen worden ingericht. Waar traditionele onboarding vaak traag en documentgedreven is, ontstaat nu een digitale aanpak die snelheid en betrouwbaarheid combineert.",
+      "datum": "",
+      "beeld": ""
+    },
+    {
+      "bron": "Omniplan",
+      "site": "https://omniplan.nl",
+      "titel": "Stacy Cashmore geeft een gastcollege aan De Haagse Hogeschool",
+      "url": "https://omniplan.nl/nieuws/stacy-cashmore-geeft-een-gastcollege-aan-de-haagse-hogeschool",
+      "samenvatting": "Stacy Cashmore van Omniplan geeft een gastcollege aan De Haagse Hogeschool over verantwoord AI-gebruik, privacy, UI/UX en praktijkgerichte AI-ontwikkeling.",
+      "datum": "",
+      "beeld": "https://omniplan.nl/hubfs/LinkedInPost.jpg"
     }
   ]
 }

@@ -719,7 +719,7 @@
     {
       "naam": "Blinqx",
       "ok": true,
-      "aantal": 5,
+      "aantal": 0,
       "site": "https://blinqx.ai",
       "koppeling": "rss",
       "adres": "https://www.blinqx.tech/feed/",
@@ -743,7 +743,7 @@
     {
       "naam": "Bugs Business",
       "ok": true,
-      "aantal": 8,
+      "aantal": 0,
       "site": "https://bugsbusiness.nl",
       "koppeling": "rss",
       "adres": "https://bugsbusiness.nl/feed/",
@@ -755,7 +755,7 @@
     {
       "naam": "HippoLine",
       "ok": true,
-      "aantal": 5,
+      "aantal": 0,
       "site": "https://hippoline.nl",
       "koppeling": "rss",
       "adres": "https://hippoline.nl/feed",
@@ -971,7 +971,7 @@
     {
       "naam": "AS Support",
       "ok": true,
-      "aantal": 4,
+      "aantal": 2,
       "site": "https://www.assupport.nl",
       "koppeling": "html",
       "adres": "https://www.assupport.nl/kennisbank/",
@@ -982,8 +982,8 @@
     },
     {
       "naam": "Netvice",
-      "ok": false,
-      "aantal": 0,
+      "ok": true,
+      "aantal": 3,
       "site": "https://www.netvice.nl",
       "koppeling": "html",
       "adres": "https://www.netvice.nl/kennisbank",
@@ -1075,6 +1075,18 @@
       "max": 1,
       "gekozen": 0,
       "deelnemer": true
+    },
+    {
+      "naam": "Sopra Steria",
+      "ok": true,
+      "aantal": 4,
+      "site": "https://www.soprasteria.nl",
+      "koppeling": "html",
+      "adres": "https://www.soprasteria.nl/newsroom/success-stories",
+      "gewicht": "–",
+      "max": 1,
+      "gekozen": 1,
+      "deelnemer": true
     }
   ],
   "deelnemers": [
@@ -1088,15 +1100,6 @@
       "beeld": "https://akkuro.com/hubfs/0_Akkuro/01_Images/05_Insights/Lending/pexels-mikhail-nilov-6592702.jpg"
     },
     {
-      "bron": "Blinqx",
-      "site": "https://blinqx.ai",
-      "titel": "De nieuwe bottleneck heet adoptie",
-      "url": "https://blinqx.ai/industrie-inzicht/ai-native-ontwikkeling-adoptie",
-      "samenvatting": "Elke ontwikkelorganisatie heeft een bottleneck. Jarenlang zat die op dezelfde plek: bij het bouwen zelf. Wie software maakte, wist hoe dat ging. Het meeste werk zat in front-end, back-end, testen en UX. Ideeën waren er genoeg. Handen om ze te bouwen waren schaars en dus was bouwen duur. Met AI-native werken is de bottleneck verhuisd. […]",
-      "datum": "2026-12-17",
-      "beeld": "https://blinqx.ai/wp-content/uploads/2026/12/De-nieuwe-bottleneck-heet-adoptie-1024x637.png"
-    },
-    {
       "bron": "IG&H",
       "site": "https://www.igh.com",
       "titel": "Hoe gebruiken consumenten AI bij hun verzekering?",
@@ -1104,6 +1107,15 @@
       "samenvatting": "Een nulmeting onder 1.034 consumenten en zzp’ers: de methodologie en de vijf belangrijkste inzichten.",
       "datum": "2026-12-17",
       "beeld": "https://static.wixstatic.com/media/4e9835_653d5f3aeef44ea1819948302d2f07b5~mv2.png/v1/fit/w_1000,h_933,al_c,q_80/file.png"
+    },
+    {
+      "bron": "Blinqx",
+      "site": "https://blinqx.ai",
+      "titel": "De nieuwe bottleneck heet adoptie",
+      "url": "https://blinqx.ai/industrie-inzicht/ai-native-ontwikkeling-adoptie",
+      "samenvatting": "Elke ontwikkelorganisatie heeft een bottleneck. Jarenlang zat die op dezelfde plek: bij het bouwen zelf. Wie software maakte, wist hoe dat ging. Het meeste werk zat in front-end, back-end, testen en UX. Ideeën waren er genoeg. Handen om ze te bouwen waren schaars en dus was bouwen duur. Met AI-native werken is de bottleneck verhuisd.",
+      "datum": "2026-12-17",
+      "beeld": "https://blinqx.ai/wp-content/uploads/2026/12/De-nieuwe-bottleneck-heet-adoptie-1024x637.png"
     },
     {
       "bron": "Blueriq",
@@ -1162,9 +1174,9 @@
     {
       "bron": "AS Support",
       "site": "https://www.assupport.nl",
-      "titel": "Wft-zorgplicht voor adviseurs en uw website",
-      "url": "https://www.assupport.nl/kennisbank/zorgplicht-website-advieskantoor/",
-      "samenvatting": "Wat vraagt de Wft van financieel adviseurs tijdens de looptijd? Lees hoe uw website, nieuwsbrief en rekentools u daarbij helpen.",
+      "titel": "Meer leads met rekentools op uw website",
+      "url": "https://www.assupport.nl/kennisbank/leads-uit-rekentools/",
+      "samenvatting": "Een bezoeker die zelf rekent, heeft vaak een concrete vraag. Lees hoe u rekentools plaatst en opvolgt, zodat meer bezoekers een adviesgesprek aanvragen.",
       "datum": "2026-12-02",
       "beeld": "https://www.assupport.nl/wp-content/uploads/2026/09/as-support-og-1200x630-1.jpg"
     },
@@ -1284,6 +1296,15 @@
       "samenvatting": "Wij helpen organisaties hun werkplek continu te verbeteren, optimaliseren en te moderniseren.",
       "datum": "",
       "beeld": ""
+    },
+    {
+      "bron": "Sopra Steria",
+      "site": "https://www.soprasteria.nl",
+      "titel": "Balancing energy, so everything keeps moving",
+      "url": "https://www.soprasteria.nl/newsroom/success-stories/details/nl-some-things-simply-have-to-stay-cool",
+      "samenvatting": "It’s the end of the match. A girl reaches for a cold drink. Just like that, she cools down and gets ready for the next game. She doesn’t need to think about where the electricity came from, or what it took to keep it flowing.",
+      "datum": "",
+      "beeld": "https://www.soprasteria.nl/images/librariesprovider2/sopra-steria-benelux-images/banner-inner-carousel-single-line-card-headquarters-(1560x515)/corp_landingpage_1560x515px_energy.jpg?sfvrsn=479b17db_1"
     }
   ]
 }

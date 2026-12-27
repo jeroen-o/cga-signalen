@@ -252,7 +252,15 @@
       "site": "https://www.paperbox.ai",
       "deelnemer": true
     },
-    {"naam": "BNDL / DatHuis", "type": "rss", "url": "https://bndl.nl/feed/", "site": "https://bndl.nl", "deelnemer": true}
+    {"naam": "BNDL / DatHuis", "type": "rss", "url": "https://bndl.nl/feed/", "site": "https://bndl.nl", "deelnemer": true},
+    {
+      "naam": "Sopra Steria",
+      "type": "html",
+      "url": "https://www.soprasteria.nl/newsroom/success-stories",
+      "patroon": "/newsroom/success-stories/details/[a-z0-9-]{8,}",
+      "site": "https://www.soprasteria.nl",
+      "deelnemer": true
+    }
   ],
   "cga_sites": [
     {"naam": "VIP Congres", "url": "https://www.vipcongres.nl"},

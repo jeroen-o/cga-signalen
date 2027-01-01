@@ -259,7 +259,9 @@
       "url": "https://www.soprasteria.nl/newsroom/success-stories",
       "patroon": "/newsroom/success-stories/details/[a-z0-9-]{8,}",
       "site": "https://www.soprasteria.nl",
-      "deelnemer": true
+      "deelnemer": true,
+      "kaart": "contents-list-item",
+      "kaart_bevat": "result-sectors.*?<div>(Financial Services|Insurance|Health Insurance|Banking)</div>"
     }
   ],
   "cga_sites": [

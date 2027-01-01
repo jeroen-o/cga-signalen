@@ -112,6 +112,9 @@ def lees_rss(bron):
 def lees_html(bron, maximum=8):
     """Nieuwspagina zonder feed: artikellinks zoeken en per artikel de metadata lezen."""
     doc = haal(bron["url"])
+    if bron.get("kaart") and bron.get("kaart_bevat"):
+        # overzichtspagina met kaarten: alleen de kaarten houden die bij het onderwerp horen (bijv. een sector)
+        doc = " ".join(k for k in doc.split(bron["kaart"])[1:] if re.search(bron["kaart_bevat"], k, flags=re.S))
     urls = []
     for m in re.finditer(r'href="((?:https?://[^"/]+)?(?:%s))["?#]' % bron["patroon"], doc):
         u = schoon_url(urllib.parse.urljoin(bron["url"], m.group(1)))

@@ -719,7 +719,7 @@
     {
       "naam": "Blinqx",
       "ok": true,
-      "aantal": 0,
+      "aantal": 5,
       "site": "https://blinqx.ai",
       "koppeling": "rss",
       "adres": "https://www.blinqx.tech/feed/",
@@ -742,7 +742,7 @@
     },
     {
       "naam": "Bugs Business",
-      "ok": true,
+      "ok": false,
       "aantal": 0,
       "site": "https://bugsbusiness.nl",
       "koppeling": "rss",
@@ -755,7 +755,7 @@
     {
       "naam": "HippoLine",
       "ok": true,
-      "aantal": 0,
+      "aantal": 5,
       "site": "https://hippoline.nl",
       "koppeling": "rss",
       "adres": "https://hippoline.nl/feed",
@@ -971,7 +971,7 @@
     {
       "naam": "AS Support",
       "ok": true,
-      "aantal": 2,
+      "aantal": 4,
       "site": "https://www.assupport.nl",
       "koppeling": "html",
       "adres": "https://www.assupport.nl/kennisbank/",
@@ -982,8 +982,8 @@
     },
     {
       "naam": "Netvice",
-      "ok": true,
-      "aantal": 3,
+      "ok": false,
+      "aantal": 0,
       "site": "https://www.netvice.nl",
       "koppeling": "html",
       "adres": "https://www.netvice.nl/kennisbank",
@@ -1093,11 +1093,29 @@
     {
       "bron": "Topicus / Akkuro",
       "site": "https://akkuro.com",
-      "titel": "How to speed up lending product launches",
-      "url": "https://akkuro.com/insights/how-to-speed-up-lending-product-launches",
-      "samenvatting": "Why lending product launches slow down, how to spot delays early, which dependencies to map first, and how a pre-configured setup shortens the route to launch.",
-      "datum": "2026-12-21",
-      "beeld": "https://akkuro.com/hubfs/0_Akkuro/01_Images/05_Insights/Lending/pexels-mikhail-nilov-6592702.jpg"
+      "titel": "Indonesia home finance report",
+      "url": "https://akkuro.com/insights/indonesia-home-finance-report",
+      "samenvatting": "How home loans (KPR) are originated in Indonesia: why approval takes 6–8 weeks, how FLPP and Shariah home finance work, and what can change by 2030.",
+      "datum": "2026-12-30",
+      "beeld": "https://akkuro.com/hubfs/Akkuro%20-%20Indonesia%20Report%20-%20Website%20Image.png"
+    },
+    {
+      "bron": "Yellowtail",
+      "site": "https://yellowtail.nl",
+      "titel": "Minder compliancetheater, meer regie. Mijn 2026",
+      "url": "https://yellowtail.nl/actueel/minder-compliancetheater-meer-regie-mijn-2026/",
+      "samenvatting": "Wat blijft hangen, zijn de mensen Uiteindelijk zijn goede mensen het belangrijkste. We hebben nu een team waarin iedereen goed op zijn plek zit. Een team dat ervoor gaat en groeit. Mensen die elke dag keihard werken voor onze klanten. Er gaan ook dingen fout.",
+      "datum": "2026-12-28",
+      "beeld": ""
+    },
+    {
+      "bron": "Blinqx",
+      "site": "https://blinqx.ai",
+      "titel": "De nieuwe bottleneck heet adoptie",
+      "url": "https://blinqx.ai/industrie-inzicht/ai-native-ontwikkeling-adoptie",
+      "samenvatting": "Elke ontwikkelorganisatie heeft een bottleneck. Jarenlang zat die op dezelfde plek: bij het bouwen zelf. Wie software maakte, wist hoe dat ging. Het meeste werk zat in front-end, back-end, testen en UX. Ideeën waren er genoeg. Handen om ze te bouwen waren schaars en dus was bouwen duur. Met AI-native werken is de bottleneck verhuisd. […]",
+      "datum": "2026-12-17",
+      "beeld": "https://blinqx.ai/wp-content/uploads/2026/12/De-nieuwe-bottleneck-heet-adoptie-1024x637.png"
     },
     {
       "bron": "IG&H",
@@ -1107,15 +1125,6 @@
       "samenvatting": "Een nulmeting onder 1.034 consumenten en zzp’ers: de methodologie en de vijf belangrijkste inzichten.",
       "datum": "2026-12-17",
       "beeld": "https://static.wixstatic.com/media/4e9835_653d5f3aeef44ea1819948302d2f07b5~mv2.png/v1/fit/w_1000,h_933,al_c,q_80/file.png"
-    },
-    {
-      "bron": "Blinqx",
-      "site": "https://blinqx.ai",
-      "titel": "De nieuwe bottleneck heet adoptie",
-      "url": "https://blinqx.ai/industrie-inzicht/ai-native-ontwikkeling-adoptie",
-      "samenvatting": "Elke ontwikkelorganisatie heeft een bottleneck. Jarenlang zat die op dezelfde plek: bij het bouwen zelf. Wie software maakte, wist hoe dat ging. Het meeste werk zat in front-end, back-end, testen en UX. Ideeën waren er genoeg. Handen om ze te bouwen waren schaars en dus was bouwen duur. Met AI-native werken is de bottleneck verhuisd.",
-      "datum": "2026-12-17",
-      "beeld": "https://blinqx.ai/wp-content/uploads/2026/12/De-nieuwe-bottleneck-heet-adoptie-1024x637.png"
     },
     {
       "bron": "Blueriq",
@@ -1174,9 +1183,9 @@
     {
       "bron": "AS Support",
       "site": "https://www.assupport.nl",
-      "titel": "Meer leads met rekentools op uw website",
-      "url": "https://www.assupport.nl/kennisbank/leads-uit-rekentools/",
-      "samenvatting": "Een bezoeker die zelf rekent, heeft vaak een concrete vraag. Lees hoe u rekentools plaatst en opvolgt, zodat meer bezoekers een adviesgesprek aanvragen.",
+      "titel": "Wft-zorgplicht voor adviseurs en uw website",
+      "url": "https://www.assupport.nl/kennisbank/zorgplicht-website-advieskantoor/",
+      "samenvatting": "Wat vraagt de Wft van financieel adviseurs tijdens de looptijd? Lees hoe uw website, nieuwsbrief en rekentools u daarbij helpen.",
       "datum": "2026-12-02",
       "beeld": "https://www.assupport.nl/wp-content/uploads/2026/09/as-support-og-1200x630-1.jpg"
     },
@@ -1206,15 +1215,6 @@
       "samenvatting": "Vakblad AM sprak met CEO Arvid De Coster en country manager Arjuna Bosch over de groei van WeGroup in Nederland. Grote volmachtbedrijven vormen vandaag het leeuwendeel van onze klanten, en met Erik de Voogd zit een kenner van het volmachtkanaal aan boord.",
       "datum": "2026-11-26",
       "beeld": "https://wegroup.ai/assets/editorial/blog/wegroup-in-amweb-2026/hero.jpg"
-    },
-    {
-      "bron": "Yellowtail",
-      "site": "https://yellowtail.nl",
-      "titel": "Als rood en groen hetzelfde lijken: toegankelijk hypotheekadvies begint bij de software",
-      "url": "https://yellowtail.nl/actueel/toegankelijk-hypotheekadvies-begint-bij-de-software/",
-      "samenvatting": "Een hypotheekadviseur gaf ons onlangs een waardevol inzicht. Door zijn kleurenblindheid kon hij in Hypact Advisor niet goed zien of een hypotheek binnen de toetsingsnormen paste. Het resultaat werd namelijk alleen met rood of groen aangegeven.",
-      "datum": "2026-11-25",
-      "beeld": ""
     },
     {
       "bron": "HippoLine",
@@ -1300,11 +1300,11 @@
     {
       "bron": "Sopra Steria",
       "site": "https://www.soprasteria.nl",
-      "titel": "Balancing energy, so everything keeps moving",
-      "url": "https://www.soprasteria.nl/newsroom/success-stories/details/nl-some-things-simply-have-to-stay-cool",
-      "samenvatting": "It’s the end of the match. A girl reaches for a cold drink. Just like that, she cools down and gets ready for the next game. She doesn’t need to think about where the electricity came from, or what it took to keep it flowing.",
+      "titel": "How CZ Zorgverzekeringen Improved Customer Experience with Flutter",
+      "url": "https://www.soprasteria.nl/newsroom/success-stories/details/cz-zorgverzekeringen-transforming-customer-experience-with-flutter",
+      "samenvatting": "Discover how CZ Zorgverzekeringen enhanced its mobile experience using Flutter, improving app performance, customer satisfaction, and development efficiency.",
       "datum": "",
-      "beeld": "https://www.soprasteria.nl/images/librariesprovider2/sopra-steria-benelux-images/banner-inner-carousel-single-line-card-headquarters-(1560x515)/corp_landingpage_1560x515px_energy.jpg?sfvrsn=479b17db_1"
+      "beeld": "https://www.soprasteria.nl/images/librariesprovider2/sopra-steria-benelux-images/banner-inner-carousel-single-line-card-headquarters-(1560x515)/flutter-cz-header-1560x515.png?sfvrsn=397d22db_1"
     }
   ]
 }
